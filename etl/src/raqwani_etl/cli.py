@@ -9,6 +9,7 @@ import pymysql
 from pymysql.cursors import DictCursor
 
 from raqwani_etl.auditing.batch_logger import configure_logging
+from raqwani_etl.alerting.email_alerts import send_failure_alert
 from raqwani_etl.auditing.load_state import audit_table, ensure_audit_tables, get_state
 from raqwani_etl.config.settings import Settings
 from raqwani_etl.divisions import DivisionConfig
@@ -34,7 +35,12 @@ def load_dictionary(path: Path, division: DivisionConfig | None = None) -> dict[
             existing_names = {col["column_name"] for col in existing}
             for column in extra_columns:
                 if column["column_name"] not in existing_names:
-                    existing.append(dict(column))
+                    resolved = dict(column)
+                    position = resolved.pop("position", None)
+                    if position is None:
+                        existing.append(resolved)
+                    else:
+                        existing.insert(int(position), resolved)
         for table_name, entity_columns in division.supplemental_entities.items():
             result.setdefault(table_name, [dict(col) for col in entity_columns])
 
@@ -329,7 +335,7 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--division",
         default=None,
-        help="Division key to run (e.g., metro_construction, ecotech).",
+        help="Division key to run (e.g., metro_construction, ecotech, heavy_equipment_rental, healthcare_medical_supplies).",
     )
     return parser.parse_args(argv)
 
@@ -391,6 +397,7 @@ def main(argv: list[str] | None = None, default_division: str | None = None) -> 
         for source in sources:
             outcomes.append(process_file(connection, run_id, source, dictionary, settings, logger))
         failed = [outcome for outcome in outcomes if not outcome["ok"]]
+        failure_errors = [outcome["error"] for outcome in failed if outcome.get("error")]
         with connection.cursor() as cursor:
             cursor.execute(
                 f"UPDATE {audit_table('etl_batch_logs', settings.audit_db_name)} "
@@ -401,9 +408,13 @@ def main(argv: list[str] | None = None, default_division: str | None = None) -> 
             )
         connection.commit()
         logger.info("Run %s %s", run_id, "FAILED" if failed else "SUCCESS")
+        if failed:
+            send_failure_alert(settings, run_id, failure_errors, logger)
         return 1 if failed else 0
     except Exception as exc:
         connection.rollback()
+        logger.exception("Pipeline run failed")
+        send_failure_alert(settings, run_id, [str(exc)[:60000]], logger)
         with connection.cursor() as cursor:
             cursor.execute(
                 f"UPDATE {audit_table('etl_batch_logs', settings.audit_db_name)} "
@@ -411,7 +422,6 @@ def main(argv: list[str] | None = None, default_division: str | None = None) -> 
                 (utcnow(), str(exc)[:60000], run_id),
             )
         connection.commit()
-        logger.exception("Pipeline run failed")
         return 1
     finally:
         connection.close()
@@ -419,6 +429,14 @@ def main(argv: list[str] | None = None, default_division: str | None = None) -> 
 
 def main_ecotech() -> int:
     return main(default_division="ecotech")
+
+
+def main_heavy_equipment_rental() -> int:
+    return main(default_division="heavy_equipment_rental")
+
+
+def main_healthcare_medical_supplies() -> int:
+    return main(default_division="healthcare_medical_supplies")
 
 
 if __name__ == "__main__":

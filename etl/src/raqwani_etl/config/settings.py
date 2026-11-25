@@ -19,6 +19,15 @@ class Settings:
     processed_root: Path
     division: DivisionConfig
     chunk_size: int = 5000
+    alert_email_enabled: bool = False
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_user: str = ""
+    smtp_password: str = ""
+    smtp_from: str = ""
+    alert_email_to: str = ""
+    smtp_use_tls: bool = True
+    smtp_use_ssl: bool = False
 
     @classmethod
     def load(cls, division: str | None = None) -> "Settings":
@@ -48,4 +57,13 @@ class Settings:
             processed_root=Path(processed_override or division_config.default_processed_root).resolve(),
             division=division_config,
             chunk_size=int(os.getenv("CHUNK_SIZE", "5000")),
+            alert_email_enabled=os.getenv("ALERT_EMAIL_ENABLED", "false").lower() in {"1", "true", "yes", "on"},
+            smtp_host=os.getenv("SMTP_HOST", ""),
+            smtp_port=int(os.getenv("SMTP_PORT", "587")),
+            smtp_user=os.getenv("SMTP_USER", ""),
+            smtp_password=os.getenv("SMTP_PASSWORD", ""),
+            smtp_from=os.getenv("SMTP_FROM", ""),
+            alert_email_to=os.getenv("ALERT_EMAIL_TO", ""),
+            smtp_use_tls=os.getenv("SMTP_USE_TLS", "true").lower() in {"1", "true", "yes", "on"},
+            smtp_use_ssl=os.getenv("SMTP_USE_SSL", "false").lower() in {"1", "true", "yes", "on"},
         )
