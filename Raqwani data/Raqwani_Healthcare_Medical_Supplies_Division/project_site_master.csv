@@ -1,0 +1,19 @@
+project_site_id,project_name,client_id,epc_contractor_id,site_type,region,nearest_city,gps_coordinates,operating_yard_id,project_lead_manager,status
+PRJ-001,Ras Tanura Refinery Clean Fuels Project,CLI-001,CLI-022,Refinery & Petrochemical Processing,Eastern Province,Ras Tanura,"26.6433, 50.1581",YRD-001,Eng. Khalid Al-Subaie,Active
+PRJ-002,Jafurah Unconventional Gas Basin Project - Phase 1,CLI-001,CLI-024,Gas Processing & Gathering Facility,Eastern Province,Al-Ahsa / Haradh,"24.9810, 49.5412",YRD-001,Eng. Tariq Al-Mansoor,Active
+PRJ-003,Amiral Petrochemical Complex (SATORP Jubail Expansion),CLI-006,CLI-022,Mega Petrochemical Cracker Complex,Eastern Province,Jubail Industrial City 2,"27.0125, 49.5841",YRD-002,Eng. Mansoor Al-Khaldi,Active
+PRJ-004,Berri Gas Plant Increment & Sulfur Recovery,CLI-001,CLI-012,Gas Plant & Sulfur Processing,Eastern Province,Jubail,"27.0450, 49.6210",YRD-002,Eng. Faisal Al-Hussaini,Active
+PRJ-005,Marjan Offshore & Onshore Oilfield Increment Project,CLI-001,CLI-020,Oilfield Processing & Offshore Hookup,Eastern Province,Tanajib,"27.8120, 48.8890",YRD-002,Eng. Saeed Al-Ghamdi,Active
+PRJ-006,Waad Al Shamal Phosphate Industrial City Development,CLI-005,CLI-024,Phosphate Mining & Chemical Processing,Northern Borders,Turaif,"31.6780, 38.6540",YRD-004,Eng. Saad Al-Enazi,Active
+PRJ-007,Yanbu Export Refinery Operations & Expansion,CLI-017,CLI-025,Full-Conversion Petroleum Refinery,Medina Province,Yanbu Al-Sinaiyah,"23.9850, 38.2540",YRD-003,Eng. Fahad Al-Harbi,Active
+PRJ-008,Ghawar Field Deep Gas & Oil Rig Move Operations,CLI-015,CLI-016,Onshore Oil & Gas Rig Movements,Eastern Province,Haradh / Uthmaniyah,"25.1200, 49.2500",YRD-001,Eng. Bander Al-Otaibi,Active
+PRJ-009,SABIC Petrokemya & Kemya Turnaround Maintenance,CLI-002,CLI-002,Petrochemical Plant Turnaround,Eastern Province,Jubail Industrial City 1,"27.0250, 49.5210",YRD-002,Eng. Abdullah Al-Dossari,Active
+PRJ-010,Marafiq Yanbu Reverse Osmosis Desalination Plant 5,CLI-007,CLI-024,Water Desalination & Power Generation,Medina Province,Yanbu,"24.0150, 38.1980",YRD-003,Eng. Salem Al-Johani,Active
+PRJ-011,Sipchem Jubail Complex Modernization & Utility Upgrades,CLI-008,CLI-025,Chemical & Polymers Processing Facility,Eastern Province,Jubail,"27.0050, 49.5600",YRD-002,Eng. Ibrahim Al-Hajri,Active
+PRJ-012,NEOM - The Line Logistics & Mountain Spine Tunneling,CLI-004,CLI-022,Giga-Project Deep Excavation & Civil Lifting,Tabuk Province,Sharma / Tabuk,"28.0820, 35.2510",YRD-005,Eng. Majed Al-Omari,Active
+PRJ-013,NEOM - Sindalah Island Luxury Maritime Infrastructure,CLI-004,CLI-021,Island Development & Marine Lifting,Tabuk Province,Sindalah / Duba,"27.8500, 35.1500",YRD-005,Eng. Ahmed Al-Qarni,Active
+PRJ-014,Ras Al Khair Aluminum Smelter & Marine Terminal,CLI-005,CLI-020,Heavy Metals Smelting & Port Berth,Eastern Province,Ras Al Khair,"27.5240, 49.1820",YRD-002,Eng. Yousef Al-Mutawa,Active
+PRJ-015,SEC Eastern Province 380kV Substation Transmission Line,CLI-003,CLI-024,High-Voltage Power Transmission & Grid,Eastern Province,Al Khobar / Dammam,"26.3500, 50.0500",YRD-001,Eng. Hani Al-Shehri,Active
+PRJ-016,Dhahran Technology Center & Well Services Base,CLI-009,CLI-009,Oilfield Research & Technology Facility,Eastern Province,Dhahran / Dammam 2nd Ind.,"26.3100, 50.1200",YRD-001,Eng. Nabeel Al-Zahrani,Active
+PRJ-017,Tanajib Oilfield Base & Support Facility,CLI-010,CLI-013,Remote Oilfield Logistic Staging Base,Eastern Province,Tanajib,"27.8400, 48.8600",YRD-002,Eng. Mohsen Al-Yami,Active
+PRJ-018,KCA Deutag Drilling Rig Compound (Rigs T-700 & T-701),CLI-019,CLI-014,Deep Exploration Desert Drilling Camp,Eastern Province,Shaybah / Rub' Al Khali,"22.5100, 53.9800",YRD-001,Eng. Sultan Al-Khalidi,Active

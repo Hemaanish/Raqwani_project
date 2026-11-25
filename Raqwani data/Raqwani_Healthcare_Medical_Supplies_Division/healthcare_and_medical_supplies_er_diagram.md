@@ -1,5 +1,5 @@
 # Yahya Ahmed Raqwani Co. Ltd. - Healthcare and Medical Supplies
-## Entity-Relationship (ER) Diagram
+## Entity-Relationship (ER) Diagram (Fully Normalized with Polymorphic Bridge)
 
 Visualizes table relationships, cardinalities, primary keys (PK), and foreign keys (FK) for **Healthcare and Medical Supplies**.
 
@@ -9,18 +9,22 @@ erDiagram
     MEDICAL_PRODUCT_CATALOG ||--o{ MEDICAL_BATCH_INVENTORY : "batches"
     MEDICAL_PRODUCT_CATALOG ||--o{ MEDICAL_BIOMEDICAL_SERVICE_LOG : "calibrated_in"
     
+    MEDICAL_SERVICE_CATALOG ||--o{ MEDICAL_AMBULANCE_CLINIC_FLEET : "defines_tariff"
+
     CLIENT_MASTER ||--o{ MEDICAL_CONTRACT_HEADER : "signs_contract"
     CLIENT_MASTER ||--o{ MEDICAL_DISPATCH_DELIVERY_NOTE : "consignee"
     CLIENT_MASTER ||--o{ MEDICAL_SALES_INVOICE : "billed_to"
     
     PROJECT_SITE_MASTER ||--o{ MEDICAL_CONTRACT_HEADER : "location_deployed"
+    PROJECT_SITE_MASTER ||--o{ MEDICAL_DISPATCH_DELIVERY_NOTE : "delivery_site"
+    PROJECT_SITE_MASTER ||--o{ MEDICAL_SALES_INVOICE : "site_ref"
     
-    MEDICAL_CONTRACT_HEADER ||--|{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "contains"
-    MEDICAL_CONTRACT_HEADER ||--o{ MEDICAL_DISPATCH_DELIVERY_NOTE : "dispatches"
-    MEDICAL_CONTRACT_HEADER ||--o{ MEDICAL_SALES_INVOICE : "invoices"
+    MEDICAL_CONTRACT_HEADER ||--|{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "order_lines"
+    MEDICAL_CONTRACT_HEADER ||--o{ MEDICAL_DISPATCH_DELIVERY_NOTE : "dispatched_via"
+    MEDICAL_CONTRACT_HEADER ||--o{ MEDICAL_SALES_INVOICE : "billed_in"
     
-    MEDICAL_AMBULANCE_CLINIC_FLEET ||--o{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "deployed_in"
-    MEDICAL_PRODUCT_CATALOG ||--o{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "supplied_in"
+    MEDICAL_PRODUCT_CATALOG ||--o{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "supplies_ordered"
+    MEDICAL_AMBULANCE_CLINIC_FLEET ||--o{ MEDICAL_ORDER_AND_DEPLOYMENT_LINES : "fleet_deployed"
 
     MEDICAL_CATEGORY_MASTER {
         string category_id PK
@@ -31,18 +35,9 @@ erDiagram
     MEDICAL_SERVICE_CATALOG {
         string service_code PK
         string service_name
+        string service_category
         string compliance_standard
         decimal standard_rate_sar
-    }
-
-    MEDICAL_AMBULANCE_CLINIC_FLEET {
-        string unit_id PK
-        string unit_type
-        string make_model_or_size
-        string plate_or_serial_no
-        string compliance_rating
-        decimal monthly_rate_sar
-        string rental_status
     }
 
     MEDICAL_PRODUCT_CATALOG {
@@ -50,23 +45,30 @@ erDiagram
         string category_id FK
         string product_name
         string sfda_mdma_number
-        string storage_condition
+        decimal unit_cost_sar
         decimal unit_price_sar
         decimal quantity_on_hand
-        decimal quantity_allocated
-        decimal quantity_available
-        decimal quantity_sold_ytd
+        string stock_status
     }
 
     MEDICAL_BATCH_INVENTORY {
         string batch_id PK
         string product_id FK
-        string warehouse_id FK
         string batch_lot_number
-        date manufacture_date
         date expiry_date
-        int batch_quantity
-        string sfda_release_status
+        decimal batch_quantity
+        string storage_temp_verified_celsius
+    }
+
+    MEDICAL_AMBULANCE_CLINIC_FLEET {
+        string unit_id PK
+        string service_code FK
+        string unit_type
+        string make_model_or_size
+        string plate_or_serial_no
+        decimal daily_rate_sar
+        decimal monthly_rate_sar
+        string rental_status
     }
 
     MEDICAL_CONTRACT_HEADER {
@@ -75,6 +77,8 @@ erDiagram
         string assigned_project_site_id FK
         string contract_number
         string contract_type
+        date start_date
+        date end_date
         decimal total_contract_value_sar
         string contract_status
     }
@@ -83,29 +87,31 @@ erDiagram
         string order_line_id PK
         string contract_id FK
         string line_type
-        string reference_id
-        string batch_lot_number
+        string reference_id FK
+        string item_description
         decimal quantity_or_duration
+        decimal unit_rate_sar
         decimal line_total_sar
+        string deployment_location
     }
 
     MEDICAL_DISPATCH_DELIVERY_NOTE {
         string delivery_note_id PK
         string contract_id FK
         string client_id FK
-        string dispatch_depot_id FK
+        string destination_site_name
         date delivery_date
-        string temperature_datalogger_check
+        decimal temperature_datalogger_check
         string handover_inspection_status
     }
 
     MEDICAL_BIOMEDICAL_SERVICE_LOG {
         string service_log_id PK
         string product_id FK
+        string device_name
         string serial_number
         date calibration_date
-        date next_calibration_due
-        string test_equipment_used
+        string inspection_result
         string sfda_cert_number
     }
 
@@ -113,11 +119,10 @@ erDiagram
         string invoice_id PK
         string contract_id FK
         string client_id FK
+        string invoice_number
         decimal subtotal_amount_sar
         decimal vat_15_percent_sar
         decimal total_invoice_amount_sar
-        string client_ses_or_po_reference
-        string zatca_qr_uuid
+        string payment_status
     }
-
 ```
