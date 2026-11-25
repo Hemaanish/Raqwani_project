@@ -30,6 +30,8 @@ class DivisionConfig:
 
 def get_division(name: str) -> DivisionConfig:
     from raqwani_etl.divisions.ecotech.entities import DIVISION_CONFIG as ECOTECH_CONFIG
+    from raqwani_etl.divisions.heavy_equipment_rental.entities import DIVISION_CONFIG as RENTAL_CONFIG
+    from raqwani_etl.divisions.healthcare_medical_supplies.entities import DIVISION_CONFIG as HEALTHCARE_CONFIG
     from raqwani_etl.divisions.metro_construction.entities import DIVISION_CONFIG as METRO_CONFIG
 
     registry = {
@@ -37,6 +39,12 @@ def get_division(name: str) -> DivisionConfig:
         "metro": METRO_CONFIG,
         ECOTECH_CONFIG.key: ECOTECH_CONFIG,
         "ecotech_shutdown": ECOTECH_CONFIG,
+        RENTAL_CONFIG.key: RENTAL_CONFIG,
+        "heavy_equipment": RENTAL_CONFIG,
+        "equipment_rental": RENTAL_CONFIG,
+        HEALTHCARE_CONFIG.key: HEALTHCARE_CONFIG,
+        "healthcare": HEALTHCARE_CONFIG,
+        "medical_supplies": HEALTHCARE_CONFIG,
     }
     normalized = name.strip().lower().replace("-", "_")
     if normalized not in registry:

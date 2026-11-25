@@ -58,10 +58,17 @@ def ensure_bronze_table(connection, target: str, columns: list[dict]) -> None:
         for column in columns:
             field = column["column_name"]
             current = next((kind for name, kind in existing_types if name == field), "")
-            if not current.upper().startswith("VARCHAR("):
+            desired = mysql_type(column["data_type"])
+            current_match = re.fullmatch(r"VARCHAR\((\d+)\)", current, re.IGNORECASE)
+            desired_match = re.fullmatch(r"VARCHAR\((\d+)\)", desired, re.IGNORECASE)
+            needs_widening = bool(
+                current_match and desired_match
+                and int(current_match.group(1)) < int(desired_match.group(1))
+            )
+            if not current_match or needs_widening:
                 nullable = "NULL" if column["is_nullable"].upper() == "YES" else "NOT NULL"
                 cursor.execute(
-                    f"ALTER TABLE {quote(target)} MODIFY COLUMN {quote(field)} VARCHAR(1024) {nullable}"
+                    f"ALTER TABLE {quote(target)} MODIFY COLUMN {quote(field)} {desired} {nullable}"
                 )
 
 

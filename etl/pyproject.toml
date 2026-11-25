@@ -11,6 +11,8 @@ dev = ["pytest>=8.0", "ruff>=0.6"]
 [project.scripts]
 metro-construction-etl = "raqwani_etl.cli:main"
 ecotech-etl = "raqwani_etl.cli:main_ecotech"
+heavy-equipment-rental-etl = "raqwani_etl.cli:main_heavy_equipment_rental"
+healthcare-medical-supplies-etl = "raqwani_etl.cli:main_healthcare_medical_supplies"
 
 [build-system]
 requires = ["hatchling"]
