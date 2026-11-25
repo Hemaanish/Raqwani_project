@@ -1,0 +1,26 @@
+item_id,item_category,item_name,technical_grade_or_spec,un_hazmat_code,unit_of_measure,unit_cost_sar,unit_price_sar,quantity_on_hand,quantity_allocated,quantity_available,quantity_consumed_ytd,reorder_level_qty,stock_status
+ECO-CHM-001,Chemical,Inhibited Hydrochloric Acid (HCl 28%),Heavy Mill-Scale & Iron Oxide Removal,UN 1789 Class 8,Liter,3.8,6.5,28000,7000,21000,95000,8000,In Stock
+ECO-CHM-002,Chemical,Citric Acid Anhydrous Powder (99.5%),Organic Descaling & Stainless Steel Passivation,Non-Haz,KG,8.2,14,14000,3500,10500,48000,4000,In Stock
+ECO-CHM-003,Chemical,Sodium Nitrite (NaNO2) Technical Grade,Carbon Steel Surface Passivating Agent,UN 1500 Class 5.1,KG,11.5,18.5,9000,2200,6800,31000,2500,In Stock
+ECO-CHM-004,Chemical,Heavy-Duty Alkaline Degreaser (Bio-Solv),Hydrocarbon & Heavy Oil Sludge Emulsifier,UN 1760 Class 8,Liter,7.4,12.8,22000,5000,17000,72000,6000,In Stock
+ECO-CHM-005,Chemical,Rodine 213 Acid Corrosion Inhibitor,High-Efficiency Metal Base Protection Inhibitor,UN 1993 Class 3,Liter,65,110,1800,450,1350,5800,500,In Stock
+ECO-CHM-006,Chemical,Hydrofluoric Acid Inhibited (HF 5%),Silica Scale Dissolver for High-Pressure Boilers,UN 1790 Class 8/6.1,Liter,14.5,24,4500,1000,3500,12000,1200,In Stock
+ECO-CHM-007,Chemical,Caustic Soda Flakes (NaOH 99%),Post-Acid Neutralization & Alkaline Boilout,UN 1823 Class 8,KG,4.2,7.2,16000,4000,12000,54000,5000,In Stock
+ECO-CHM-008,Chemical,Disodium Phosphate Anhydrous (Passivator),Boiler Water Wall Alkaline Passivation,Non-Haz,KG,9.8,16.5,8000,2000,6000,26000,2500,In Stock
+ECO-CHM-009,Pigging Consumable,Cross-Linked Polymer Pipeline Cleaning Gel,High-Viscosity Debris Carrying Suspension Gel,Non-Haz,Cubic Meter,520,850,45,12,33,160,15,In Stock
+ECO-CHM-010,Pigging Consumable,16-Inch Bi-Directional Magnetic Cleaning Pig,Rare-Earth Neodymium Magnets for Ferrous Debris,Non-Haz,Unit,3100,4800,24,6,18,65,8,In Stock
+ECO-CHM-011,Pigging Consumable,24-Inch Bi-Directional Magnetic Cleaning Pig,Rare-Earth Magnets & Heavy PU Discs,Non-Haz,Unit,4600,7200,18,5,13,48,6,In Stock
+ECO-CHM-012,Pigging Consumable,16-Inch Carbon Steel Wire Brush Pig,Heavy Mill-Scale & Rust Scraping Disc Assembly,Non-Haz,Unit,2200,3500,32,8,24,95,10,In Stock
+ECO-CHM-013,Pigging Consumable,24-Inch Carbon Steel Wire Brush Pig,High-Density Steel Wire Scratch Brushes,Non-Haz,Unit,3400,5400,22,6,16,68,8,In Stock
+ECO-CHM-014,Pigging Consumable,30-Inch Multi-Disc Batching & De-watering Pig,Four-Sealing Disc Polyurethane Dewatering Unit,Non-Haz,Unit,5200,8200,14,3,11,35,5,In Stock
+ECO-CHM-015,Pigging Consumable,12-Inch Foam Density Cleaning Pig (Criss-Cross),Flexible Polyurethane Foam Debris Sweeper,Non-Haz,Unit,480,780,60,15,45,180,20,In Stock
+ECO-CHM-016,Gas Consumable,Industrial Tracer Grade Helium Gas (99.999%),Grade 5.0 High Purity Leak Detection Tracer,UN 1046 Class 2.2,Cylinder (50L),380,620,120,30,90,450,35,In Stock
+ECO-CHM-017,Gas Consumable,Cryogenic Liquid Nitrogen (LIN 99.999%),High-Purity Inert Purging & Pressure Testing LIN,UN 1977 Class 2.2,Metric Ton,1450,2400,85,20,65,310,25,In Stock
+ECO-CHM-018,Flushing Consumable,Absolute 3-Micron Microglass Filter Element 40-Inch,High-Beta Ratio (Beta > 1000) Turbine Lube Filter,Non-Haz,Piece,180,290,450,110,340,1400,120,In Stock
+ECO-CHM-019,Flushing Consumable,Absolute 5-Micron Microglass Filter Element 40-Inch,High-Dirt Holding Capacity HVOF Circulation Core,Non-Haz,Piece,150,245,600,150,450,1950,150,In Stock
+ECO-CHM-020,Flushing Consumable,Stainless Steel 316 Wire Mesh Strainer Basket 100-Mesh,Pre-Filter Basket for HVOF Suction Protection,Non-Haz,Piece,320,510,85,20,65,240,25,In Stock
+ECO-CHM-021,Flushing Consumable,Millipore 0.8 Micron Gravimetric Analysis Patch Filter,Laboratory Patch Membrane for Oil Cleanliness Test,Non-Haz,Box/100,240,390,110,25,85,380,30,In Stock
+ECO-CHM-022,Flange Consumable,Molykote 1000 High-Temperature Anti-Seize Paste,Bolting Friction Coefficient Stabilizer (CoF 0.11),Non-Haz,Can (1 KG),110,175,350,80,270,1100,100,In Stock
+ECO-CHM-023,Flange Consumable,Spiral Wound Gasket 24-Inch Class 600 316SS / Graphite,ANSI B16.20 Critical Flanged Joint Replacement,Non-Haz,Piece,280,450,75,18,57,220,25,In Stock
+ECO-CHM-024,Flange Consumable,Spiral Wound Gasket 16-Inch Class 900 316SS / Graphite,ANSI B16.20 Severe Service Hydrocarbon Flange,Non-Haz,Piece,340,540,65,15,50,190,20,In Stock
+ECO-CHM-025,Flange Consumable,"Heavy Hex Bolting Studs & Nuts B7/2H 1-1/2"" x 12""",ASTM A193 B7 / A194 2H Flange Stud Replacement,Non-Haz,Set,65,105,500,120,380,1600,150,In Stock

@@ -1,0 +1,32 @@
+# Metro Construction Bronze ingestion
+
+This package appends the ten configured CSV entities from `Raqwani data/Raqwani_Metro_Construction_Division/` to matching `metro_*_bronze` tables in the MySQL `bronze` database. It uses the Metro data dictionary for business column names and nullability, stores business values as `VARCHAR` so dates and formatted amounts retain their source text, and adds five lineage columns: `_source_file_name`, `_source_system`, `_division_name`, `_load_id`, and `_ingested_at`. Business keys are not declared as database constraints, so repeated source rows are retained. The audit/control tables are stored separately in `bronze_stagging` by default (`AUDIT_DB_NAME` in `.env`).
+
+## Setup
+
+Install [uv](https://docs.astral.sh/uv/), then from this directory run:
+
+```powershell
+uv venv .venv
+.venv\Scripts\Activate.ps1
+Copy-Item .env.example .env
+uv sync --extra dev
+```
+
+Edit `.env` with the local MySQL credentials. `DB_NAME` should be `bronze`; `AUDIT_DB_NAME` defaults to `bronze_stagging`. The defaults expect this project directory to be inside the extracted data folder. Override `SOURCE_ROOT` and `PROCESSED_ROOT` if your layout differs.
+
+
+## Initialize and run
+
+```powershell
+uv run python scripts/init_database.py
+uv run metro-construction-etl
+```
+
+Initialization creates the database if needed and installs the shared audit tables. The runner creates each Bronze table from the dictionary on first use. Every transaction commits a 5,000-row batch together with its batch log and checkpoint. A failed batch rolls back, gets a failure record in a separate transaction, and stops that file. A rerun resumes after the last committed source row. On full load success, the source is moved directly into the shared `processed_data/Raqwani_Metro_Construction_Division/` folder. If a filename already exists there, the new archive gets a UTC timestamp suffix. A failed archival retains the successful checkpoint and reports `archive_failed`; rerunning retries archival without inserting those rows again.
+
+Audit tables are `etl_batch_logs`, `etl_control_log`, `etl_load_detail`, and `etl_load_state` in `bronze_stagging`. `etl_batch_logs` summarizes each pipeline run; every file attempt gets a new `load_id` in `etl_load_detail` and shares the run's `batch_id`. The detail row records its last successful batch and failed batch, if any. `etl_load_state` stores the latest committed batch and source row per file, so a rerun resumes at the next uncommitted batch. `etl_control_log` records validation and batch outcomes linked to both IDs. Rows are loaded as-is, so there is no rejected-row count. Initialization creates the tables and upgrades the previous audit schema in place. A text log is written to `logs/metro_construction_etl.log`.
+
+## Scope
+
+This is raw Bronze ingestion only. It does not create Silver/Gold models, cleanse values, enforce business keys, reject duplicates, or apply checksum based skipping. Business column names follow `Raqwani_Metro_Construction_Division/metro_construction_and_maintenance_data_dictionary.csv`; their Bronze storage types are `VARCHAR` to preserve source text.

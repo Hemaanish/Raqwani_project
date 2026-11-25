@@ -1,0 +1,38 @@
+type_id,category_id,type_name,type_code,typical_applications
+TYP-001,CAT-001,Terrain Mobile Cranes,CR-TMC,"Highway, plant turnaround, all-terrain heavy hoisting"
+TYP-002,CAT-001,Rough Terrain Cranes,CR-RTC,Off-road desert and uneven industrial construction sites
+TYP-003,CAT-001,Lattice Boom Crawler Cranes,CR-LCC,"Ultra-heavy lifts, wind turbine erection, refinery columns"
+TYP-004,CAT-001,Telescopic Crawler Cranes,CR-TCC,Pick-and-carry lifting in confined industrial yards
+TYP-005,CAT-001,Truck Mounted Cranes,CR-TMC-RD,Quick site mobilization and utility crane services
+TYP-006,CAT-002,Telescopic Boom Truck,BT-TEL,Dual cargo hauling and crane offloading
+TYP-007,CAT-003,Crawler Pipelayer Side Boom,SB-PIPE,Cross-country oil & gas pipeline stringing and lowering
+TYP-008,CAT-004,High-Capacity Forklifts,FL-HCF,Heavy industrial yard handling (10T to 16T)
+TYP-009,CAT-004,Electric Forklifts,FL-ELF,Indoor warehousing and clean room food/pharma handling
+TYP-010,CAT-004,Hand Pallet Jacks,FL-HPJ,Manual short-distance pallet moving
+TYP-011,CAT-004,Internal Combustion Forklifts,FL-ICF,Outdoor diesel/LPG warehouse and dock operations
+TYP-012,CAT-004,Reach Trucks,FL-RTR,High-bay narrow aisle pallet racking
+TYP-013,CAT-004,Order Pickers,FL-OPK,E-commerce and distribution center case picking
+TYP-014,CAT-004,Electric Hand Pallet Jacks & Stackers,FL-EPS,Powered pallet lifting and mezzanine stacking
+TYP-015,CAT-004,Electric Rider Pallet Jacks,FL-ERP,High-speed horizontal pallet transport across warehouses
+TYP-016,CAT-004,Container Handlers and Port Equipment,FL-CHP,Intermodal shipping container stacking and port logistics
+TYP-017,CAT-005,Articulated Manlifts,ML-ART,Up-and-over reach for plant piping and maintenance
+TYP-018,CAT-005,Telescopic Manlifts,ML-TEL,Maximum horizontal outreach for structural steel erection
+TYP-019,CAT-005,Scissorlifts,ML-SCI,"Vertical platform work for MEP, ducting, and lighting"
+TYP-020,CAT-006,Motor Graders (CAT 14G & Above),GR-MTR,"Precision site grading, road base leveling, and ditching"
+TYP-021,CAT-007,Articulated Wheel Loader,WL-ART,Bulk aggregate loading and hopper feeding
+TYP-022,CAT-008,Skid Steer Loader,SL-SKD,Confined-space site clearing and utility excavation
+TYP-023,CAT-009,Heavy Crawler Excavator (20T - 50T),EX-CRW,"Deep foundation trenching, rock breaking, and mass excavation"
+TYP-024,CAT-010,4x4 Backhoe Loader,BH-4X4,"Utility trenching, backfilling, and light material handling"
+TYP-025,CAT-011,"Heavy Crawler Dozer (D8R, D9R & Above)",DZ-CRW,"Heavy earth pushing, ripping rock, and mass bulk grading"
+TYP-026,CAT-012,Vibratory Soil & Asphalt Compactor,RC-VIB,"Sub-grade, aggregate base, and asphalt compaction"
+TYP-027,CAT-013,Flat Bed Trailer,TR-FBT,"General structural steel, pipes, and container hauling"
+TYP-028,CAT-013,Hydraulic Low Bed Trailer,TR-LBT,"Heavy equipment mobilization (crawlers, excavators, dozers)"
+TYP-029,CAT-013,Dump Truck,TR-DMP,"Bulk soil, aggregate, and demolition debris hauling"
+TYP-030,CAT-013,Water Tanker,TR-WTK,"Site dust suppression, compaction watering, and potable supply"
+TYP-031,CAT-013,Diesel Tanker,TR-DTK,Mobile on-site refueling for project equipment fleet
+TYP-032,CAT-013,"Buses (Hiace, Coaster, etc.)",TR-BUS,Site workforce and engineer personnel transit
+TYP-033,CAT-013,4X4 Pick-up Truck,TR-PKU,"Site inspection, safety officer, and rapid response transit"
+TYP-034,CAT-013,Vacuum Truck,TR-VAC,"Sludge extraction, hydro-excavation, and chemical fluid removal"
+TYP-035,CAT-014,Heavy Industrial Diesel Generator,GN-DSL,Prime project site power and plant shutdown utility power
+TYP-036,CAT-015,Industrial Cryogenic / Ambient Vaporizer,IV-CRYO,"Nitrogen purging, pipeline hydro-testing, and chemical drying"
+TYP-037,CAT-016,SRCA Approved Site Emergency Ambulance,AM-SRCA,Remote oilfield emergency response and site medical evacuation

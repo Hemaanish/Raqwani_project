@@ -1,0 +1,3 @@
+boq_code,trade_code,item_description,unit_of_measure,standard_unit_rate_sar,engineering_spec_reference
+BOQ-CIV-003,TRD-CIV-STR,"High-Yield Deformed Steel Rebar Grade 60 (Cutting, Bending & Placing)",Metric Ton (MT),4950.0,ASTM A615 Gr.60 / Sabic
+BOQ-CIV-031,TRD-CIV-STR,Supply & Installation of PVC Ribbed Waterstop 230mm for Construction Joints,Linear Meter (LM),58.0,DIN 18541 / Aramco SAES-Q-001

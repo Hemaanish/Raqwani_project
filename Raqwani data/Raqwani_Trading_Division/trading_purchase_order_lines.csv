@@ -1,0 +1,1414 @@
+po_line_id,po_id,item_sku,item_name,ordered_quantity,received_quantity,unit_cost_sar,line_total_sar
+POL-00001,PO-2024-0001,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),6,6,24000.00,144000.00
+POL-00002,PO-2024-0001,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,5,5,16000.00,80000.00 SAR
+POL-00003,PO-2024-0001,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,34,34,3400.00,115600.00
+POL-00004,PO-2024-0001,SKU-014-054,1000V High Voltage Insulation Tester (Megger),34,34,3400.00,"SAR 115,600.00"
+POL-00005,PO-2024-0001,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,6,6,32000.00,192000.00
+POL-00006,PO-2024-0002,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,36,36,1850.00,"SAR 66,600.00"
+POL-00007,PO-2024-0002,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,351,351,42.00,14742.00
+POL-00008,PO-2024-0002,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),70,70,145.00,10150.00
+POL-00009,PO-2024-0002,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,56,56,320.00 SAR,17920.00
+POL-00010,PO-2024-0003,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,19,19,650.00,12350.00 SAR
+POL-00011,PO-2024-0003,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),247,247,78.00,19266.00
+POL-00012,PO-2024-0003,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),334,334,65.00 SAR,21710.00
+POL-00013,PO-2024-0003,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",172,172,45.00,"SAR 7,740.00"
+POL-00014,PO-2024-0003,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),69,69,220.00,15180.00
+POL-00015,PO-2024-0003,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,10,10,3400.00,34000.00
+POL-00016,PO-2024-0003,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,4,4,5200.00,20800.00
+POL-00017,PO-2024-0004,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,5,5,22000.00,110000.00
+POL-00018,PO-2024-0004,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),80,80,480.00,38400.00
+POL-00019,PO-2024-0004,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,97,97,340.00,32980.00
+POL-00020,PO-2024-0004,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),232,232,85.00,"19,720.00"
+POL-00021,PO-2024-0004,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",37,37,2800.00 SAR,103600.00
+POL-00022,PO-2024-0004,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),83,83,185.00,15355.00
+POL-00023,PO-2024-0004,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),6,6,24000.00,144000.00
+POL-00024,PO-2024-0005,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",340,340,48.00,16320.00
+POL-00025,PO-2024-0005,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,172,172,35.00,6020.00
+POL-00026,PO-2024-0005,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),25,25,SAR 520.00,13000.00
+POL-00027,PO-2024-0005,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),217,217,48.00,10416.00
+POL-00028,PO-2024-0005,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,45,45,380.00,17100.00
+POL-00029,PO-2024-0005,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,88,88,165.00,14520.00
+POL-00030,PO-2024-0005,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,5,5,16000.00,"SAR 80,000.00"
+POL-00031,PO-2024-0005,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",32,32,2800.00,89600.00
+POL-00032,PO-2024-0006,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),55,55,480.00,"SAR 26,400.00"
+POL-00033,PO-2024-0006,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),250,250,42.00,10500.00
+POL-00034,PO-2024-0006,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),64,64,185.00,11840.00
+POL-00035,PO-2024-0006,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",104,104,55.00,5720.00 SAR
+POL-00036,PO-2024-0006,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),11,11,1850.00,20350.00
+POL-00037,PO-2024-0006,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",14,14,1150.00,"16,100.00"
+POL-00038,PO-2024-0007,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",85,85,220.00 SAR,18700.00
+POL-00039,PO-2024-0007,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,34,34,310.00,10540.00
+POL-00040,PO-2024-0007,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,67,67,120.00,"8,040.00"
+POL-00041,PO-2024-0007,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),262,262,38.00 SAR,9956.00
+POL-00042,PO-2024-0007,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,24,24,650.00,15600.00
+POL-00043,PO-2024-0007,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,42,42,340.00,14280.00 SAR
+POL-00044,PO-2024-0008,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",38,38,2800.00,"SAR 106,400.00"
+POL-00045,PO-2024-0008,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",355,355,SAR 55.00,19525.00
+POL-00046,PO-2024-0008,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,77,77,SAR 145.00,"SAR 11,165.00"
+POL-00047,PO-2024-0008,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,149,149,SAR 55.00,8195.00
+POL-00048,PO-2024-0008,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,16,16,1150.00,18400.00
+POL-00049,PO-2024-0009,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,40,40,480.00,19200.00
+POL-00050,PO-2024-0009,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),55,55,145.00,7975.00 SAR
+POL-00051,PO-2024-0009,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,3,3,22000.00 SAR,66000.00
+POL-00052,PO-2024-0009,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,2,2,"8,200.00",16400.00
+POL-00053,PO-2024-0010,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,92,92,240.00,22080.00
+POL-00054,PO-2024-0010,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,47,47,480.00,22560.00
+POL-00055,PO-2024-0010,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,27,27,850.00,22950.00
+POL-00056,PO-2024-0010,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,58,58,380.00,"SAR 22,040.00"
+POL-00057,PO-2024-0010,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,5,5,22000.00,110000.00
+POL-00058,PO-2024-0010,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,6,6,32000.00,"SAR 192,000.00"
+POL-00059,PO-2024-0011,SKU-014-054,1000V High Voltage Insulation Tester (Megger),35,35,3400.00,119000.00
+POL-00060,PO-2024-0011,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,69,69,380.00,26220.00
+POL-00061,PO-2024-0011,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),359,359,65.00,23335.00
+POL-00062,PO-2024-0011,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,82,82,320.00,26240.00
+POL-00063,PO-2024-0012,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,75,75,320.00,24000.00
+POL-00064,PO-2024-0012,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,33,33,165.00,5445.00
+POL-00065,PO-2024-0012,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),33,33,420.00 SAR,13860.00
+POL-00066,PO-2024-0012,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),361,361,65.00,"SAR 23,465.00"
+POL-00067,PO-2024-0012,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),25,25,520.00,13000.00
+POL-00068,PO-2024-0012,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,4,4,8400.00,33600.00
+POL-00069,PO-2024-0012,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),255,255,42.00 SAR,10710.00 SAR
+POL-00070,PO-2024-0013,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,5,5,32000.00,160000.00
+POL-00071,PO-2024-0013,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,6,6,16000.00,96000.00
+POL-00072,PO-2024-0013,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),73,73,145.00,"10,585.00"
+POL-00073,PO-2024-0013,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,88,88,240.00,21120.00
+POL-00074,PO-2024-0013,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,6,6,11500.00,69000.00 SAR
+POL-00075,PO-2024-0013,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),219,219,48.00,10512.00
+POL-00076,PO-2024-0013,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),38,38,115.00,4370.00
+POL-00077,PO-2024-0014,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",54,54,110.00,5940.00
+POL-00078,PO-2024-0014,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),347,347,42.00,"14,574.00"
+POL-00079,PO-2024-0014,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,2,2,"SAR 8,200.00",16400.00
+POL-00080,PO-2024-0014,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),14,14,520.00,7280.00
+POL-00081,PO-2024-0014,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),97,97,145.00,14065.00
+POL-00082,PO-2024-0015,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,15,15,1150.00,17250.00
+POL-00083,PO-2024-0015,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",21,21,2800.00,58800.00
+POL-00084,PO-2024-0015,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,3,3,5200.00,15600.00
+POL-00085,PO-2024-0015,SKU-014-054,1000V High Voltage Insulation Tester (Megger),18,18,3400.00,61200.00
+POL-00086,PO-2024-0015,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),337,337,32.00,10784.00
+POL-00087,PO-2024-0015,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),93,93,420.00,39060.00
+POL-00088,PO-2024-0015,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),34,34,1250.00,"SAR 42,500.00"
+POL-00089,PO-2024-0016,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),148,148,48.00,"7,104.00"
+POL-00090,PO-2024-0016,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",209,209,55.00,"SAR 11,495.00"
+POL-00091,PO-2024-0016,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),218,218,75.00,16350.00
+POL-00092,PO-2024-0016,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,102,102,14.50,1479.00
+POL-00093,PO-2024-0016,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,41,41,145.00,"SAR 5,945.00"
+POL-00094,PO-2024-0016,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,88,88,160.00,"SAR 14,080.00"
+POL-00095,PO-2024-0017,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,6,6,16500.00,99000.00
+POL-00096,PO-2024-0017,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),375,375,65.00,24375.00 SAR
+POL-00097,PO-2024-0017,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,16,16,3400.00,54400.00
+POL-00098,PO-2024-0017,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,156,156,85.00,13260.00 SAR
+POL-00099,PO-2024-0018,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,13,13,2100.00,27300.00
+POL-00100,PO-2024-0018,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,5,5,"18,500.00",92500.00
+POL-00101,PO-2024-0018,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,15,15,"1,150.00",17250.00
+POL-00102,PO-2024-0018,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,43,43,SAR 380.00,16340.00
+POL-00103,PO-2024-0018,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,31,31,3400.00,105400.00
+POL-00104,PO-2024-0018,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,130,130,35.00 SAR,4550.00
+POL-00105,PO-2024-0018,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,282,282,42.00,11844.00
+POL-00106,PO-2024-0018,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,53,53,310.00,16430.00
+POL-00107,PO-2024-0019,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,62,62,145.00,"SAR 8,990.00"
+POL-00108,PO-2024-0019,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,23,23,2100.00,"SAR 48,300.00"
+POL-00109,PO-2024-0019,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,40,40,850.00,34000.00
+POL-00110,PO-2024-0019,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),107,107,65.00,6955.00
+POL-00111,PO-2024-0019,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,37,37,310.00,11470.00
+POL-00112,PO-2024-0019,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,13,13,"2,200.00",28600.00
+POL-00113,PO-2024-0019,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,60,60,320.00,19200.00
+POL-00114,PO-2024-0019,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,10,10,2100.00,"21,000.00"
+POL-00115,PO-2024-0020,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),306,306,SAR 42.00,12852.00
+POL-00116,PO-2024-0020,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,4,4,38000.00,"SAR 152,000.00"
+POL-00117,PO-2024-0020,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),210,210,65.00,"13,650.00"
+POL-00118,PO-2024-0020,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,336,336,55.00,18480.00
+POL-00119,PO-2024-0020,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,5,5,18500.00,92500.00
+POL-00120,PO-2024-0020,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),161,161,95.00,15295.00
+POL-00121,PO-2024-0021,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,19,19,"2,100.00","39,900.00"
+POL-00122,PO-2024-0021,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,2,2,"16,500.00",33000.00
+POL-00123,PO-2024-0021,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,68,68,280.00 SAR,"19,040.00"
+POL-00124,PO-2024-0021,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",34,34,1150.00,39100.00
+POL-00125,PO-2024-0021,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,23,23,1450.00,33350.00
+POL-00126,PO-2024-0021,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,20,20,1850.00,37000.00
+POL-00127,PO-2024-0021,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,28,28,650.00,"SAR 18,200.00"
+POL-00128,PO-2024-0022,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,75,75,280.00,21000.00
+POL-00129,PO-2024-0022,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),254,254,85.00,21590.00
+POL-00130,PO-2024-0022,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),114,114,65.00,7410.00
+POL-00131,PO-2024-0022,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,5,5,16000.00,"SAR 80,000.00"
+POL-00132,PO-2024-0022,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,396,396,14.50,"5,742.00"
+POL-00133,PO-2024-0022,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),164,164,95.00 SAR,"SAR 15,580.00"
+POL-00134,PO-2024-0022,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,282,282,35.00,9870.00
+POL-00135,PO-2024-0022,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),312,312,48.00,14976.00
+POL-00136,PO-2024-0023,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,377,377,35.00,13195.00
+POL-00137,PO-2024-0023,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,80,80,420.00,33600.00
+POL-00138,PO-2024-0023,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,4,4,8200.00,32800.00
+POL-00139,PO-2024-0023,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,35,35,1450.00,50750.00
+POL-00140,PO-2024-0023,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),175,175,14.00,2450.00
+POL-00141,PO-2024-0024,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",191,191,55.00,10505.00
+POL-00142,PO-2024-0024,SKU-014-054,1000V High Voltage Insulation Tester (Megger),27,27,3400.00,91800.00
+POL-00143,PO-2024-0024,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,34,34,310.00,10540.00
+POL-00144,PO-2024-0024,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,30,30,850.00,25500.00
+POL-00145,PO-2024-0024,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,95,95,320.00,30400.00
+POL-00146,PO-2024-0024,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),235,235,65.00 SAR,15275.00
+POL-00147,PO-2024-0024,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,4,4,"11,500.00","46,000.00"
+POL-00148,PO-2024-0024,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),96,96,220.00 SAR,21120.00
+POL-00149,PO-2024-0025,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,37,37,850.00,31450.00
+POL-00150,PO-2024-0025,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,49,49,280.00,"SAR 13,720.00"
+POL-00151,PO-2024-0025,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",304,304,48.00,14592.00 SAR
+POL-00152,PO-2024-0025,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),284,284,45.00,"12,780.00"
+POL-00153,PO-2024-0025,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,40,40,650.00,26000.00 SAR
+POL-00154,PO-2024-0026,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,35,35,3600.00,126000.00 SAR
+POL-00155,PO-2024-0026,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,5,5,16500.00,82500.00
+POL-00156,PO-2024-0026,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),397,397,SAR 42.00,16674.00
+POL-00157,PO-2024-0026,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),259,259,78.00,20202.00
+POL-00158,PO-2024-0026,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),54,54,480.00,25920.00
+POL-00159,PO-2024-0027,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,3,3,16500.00,49500.00
+POL-00160,PO-2024-0027,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),143,143,48.00,6864.00
+POL-00161,PO-2024-0027,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,19,19,"SAR 2,100.00",39900.00
+POL-00162,PO-2024-0027,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),290,290,95.00,27550.00 SAR
+POL-00163,PO-2024-0028,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,6,6,"5,200.00","SAR 31,200.00"
+POL-00164,PO-2024-0028,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),35,35,185.00,6475.00
+POL-00165,PO-2024-0028,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,5,5,"22,000.00","SAR 110,000.00"
+POL-00166,PO-2024-0028,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),22,22,1250.00,27500.00
+POL-00167,PO-2024-0029,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,63,63,185.00,11655.00
+POL-00168,PO-2024-0029,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),69,69,420.00,"28,980.00"
+POL-00169,PO-2024-0029,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,11,11,650.00,7150.00 SAR
+POL-00170,PO-2024-0029,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),54,54,SAR 480.00,"SAR 25,920.00"
+POL-00171,PO-2024-0030,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,91,91,320.00 SAR,29120.00
+POL-00172,PO-2024-0030,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),84,84,420.00 SAR,35280.00
+POL-00173,PO-2024-0030,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",75,75,140.00,10500.00
+POL-00174,PO-2024-0030,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),375,375,65.00 SAR,24375.00
+POL-00175,PO-2024-0030,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,51,51,320.00 SAR,"16,320.00"
+POL-00176,PO-2024-0030,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,6,6,38000.00,228000.00 SAR
+POL-00177,PO-2024-0031,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,34,34,1450.00,49300.00 SAR
+POL-00178,PO-2024-0031,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),101,101,85.00,"8,585.00"
+POL-00179,PO-2024-0031,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,36,36,650.00,23400.00
+POL-00180,PO-2024-0031,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,77,77,380.00,29260.00
+POL-00181,PO-2024-0031,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),132,132,SAR 42.00,5544.00
+POL-00182,PO-2024-0032,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,4,4,18500.00,"SAR 74,000.00"
+POL-00183,PO-2024-0032,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),254,254,95.00,24130.00
+POL-00184,PO-2024-0032,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,160,160,SAR 35.00,5600.00
+POL-00185,PO-2024-0032,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,74,74,165.00,12210.00
+POL-00186,PO-2024-0032,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),342,342,28.00,9576.00
+POL-00187,PO-2024-0032,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,93,93,120.00,11160.00
+POL-00188,PO-2024-0032,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),161,161,65.00,"SAR 10,465.00"
+POL-00189,PO-2024-0032,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,6,6,"9,200.00","55,200.00"
+POL-00190,PO-2024-0033,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,3,3,8400.00,25200.00
+POL-00191,PO-2024-0033,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),186,186,32.00,5952.00 SAR
+POL-00192,PO-2024-0033,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,71,71,145.00,"SAR 10,295.00"
+POL-00193,PO-2024-0033,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),85,85,220.00,18700.00
+POL-00194,PO-2024-0033,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,94,94,340.00,31960.00
+POL-00195,PO-2024-0033,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),27,27,1250.00,33750.00 SAR
+POL-00196,PO-2024-0033,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,72,72,310.00,22320.00
+POL-00197,PO-2024-0033,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),265,265,14.00,3710.00
+POL-00198,PO-2024-0034,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),295,295,38.00,11210.00
+POL-00199,PO-2024-0034,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",208,208,48.00,9984.00
+POL-00200,PO-2024-0034,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,3,3,"8,400.00",25200.00
+POL-00201,PO-2024-0034,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,24,24,2100.00,50400.00
+POL-00202,PO-2024-0034,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,6,6,11500.00,69000.00
+POL-00203,PO-2024-0035,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,14,14,850.00,11900.00
+POL-00204,PO-2024-0035,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,27,27,"1,150.00",31050.00 SAR
+POL-00205,PO-2024-0035,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),237,237,75.00,17775.00 SAR
+POL-00206,PO-2024-0035,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,59,59,310.00,"18,290.00"
+POL-00207,PO-2024-0036,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,27,27,"SAR 2,100.00",56700.00
+POL-00208,PO-2024-0036,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,4,4,"SAR 32,000.00",128000.00
+POL-00209,PO-2024-0036,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),309,309,42.00,"12,978.00"
+POL-00210,PO-2024-0036,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),272,272,SAR 78.00,21216.00
+POL-00211,PO-2024-0036,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),13,13,1850.00,24050.00
+POL-00212,PO-2024-0036,SKU-001-003,12-Piece Industrial Combination Wrench Set,31,31,620.00,19220.00
+POL-00213,PO-2024-0037,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),236,236,42.00,9912.00
+POL-00214,PO-2024-0037,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,27,27,650.00 SAR,17550.00
+POL-00215,PO-2024-0037,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,62,62,280.00,"SAR 17,360.00"
+POL-00216,PO-2024-0037,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),14,14,1850.00,"SAR 25,900.00"
+POL-00217,PO-2024-0037,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,20,20,780.00,"15,600.00"
+POL-00218,PO-2024-0037,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,83,83,320.00,26560.00 SAR
+POL-00219,PO-2024-0038,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",237,237,48.00 SAR,11376.00
+POL-00220,PO-2024-0038,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),267,267,78.00,20826.00
+POL-00221,PO-2024-0038,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,109,109,14.50,1580.50
+POL-00222,PO-2024-0038,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),207,207,14.00,2898.00
+POL-00223,PO-2024-0039,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,13,13,3400.00,44200.00
+POL-00224,PO-2024-0039,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",49,49,140.00,6860.00
+POL-00225,PO-2024-0039,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,4,4,5200.00,20800.00
+POL-00226,PO-2024-0039,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,58,58,SAR 320.00,18560.00
+POL-00227,PO-2024-0040,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),386,386,32.00,12352.00
+POL-00228,PO-2024-0040,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,3,3,18500.00,55500.00
+POL-00229,PO-2024-0040,SKU-014-054,1000V High Voltage Insulation Tester (Megger),13,13,3400.00,"SAR 44,200.00"
+POL-00230,PO-2024-0040,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),114,114,48.00 SAR,5472.00
+POL-00231,PO-2024-0040,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,238,238,85.00,"20,230.00"
+POL-00232,PO-2024-0040,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,5,5,11500.00 SAR,57500.00
+POL-00233,PO-2024-0041,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),350,350,14.00,"4,900.00"
+POL-00234,PO-2024-0041,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",267,267,45.00,12015.00
+POL-00235,PO-2024-0041,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,4,4,8400.00,33600.00
+POL-00236,PO-2024-0041,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,11,11,850.00,"9,350.00"
+POL-00237,PO-2024-0041,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,5,5,38000.00,190000.00
+POL-00238,PO-2024-0041,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",168,168,55.00,9240.00
+POL-00239,PO-2024-0041,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,10,10,2200.00,"22,000.00"
+POL-00240,PO-2024-0042,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,16,16,3600.00,57600.00
+POL-00241,PO-2024-0042,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,36,36,160.00,5760.00
+POL-00242,PO-2024-0042,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,36,36,SAR 650.00,"SAR 23,400.00"
+POL-00243,PO-2024-0042,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),23,23,1850.00,"42,550.00"
+POL-00244,PO-2024-0042,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,2,2,14500.00,29000.00
+POL-00245,PO-2024-0043,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,4,4,"SAR 18,500.00",74000.00
+POL-00246,PO-2024-0043,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),73,73,220.00,16060.00
+POL-00247,PO-2024-0043,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,21,21,SAR 650.00,13650.00
+POL-00248,PO-2024-0043,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),192,192,48.00,9216.00
+POL-00249,PO-2024-0043,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),2,2,24000.00,48000.00
+POL-00250,PO-2024-0043,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),387,387,SAR 28.00,10836.00
+POL-00251,PO-2024-0043,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,52,52,120.00,6240.00
+POL-00252,PO-2024-0044,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),46,46,185.00 SAR,8510.00
+POL-00253,PO-2024-0044,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,26,26,1450.00,37700.00
+POL-00254,PO-2024-0044,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),208,208,38.00,7904.00 SAR
+POL-00255,PO-2024-0044,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",64,64,280.00,17920.00
+POL-00256,PO-2024-0044,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),92,92,115.00,"10,580.00"
+POL-00257,PO-2024-0044,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",14,14,2800.00,39200.00 SAR
+POL-00258,PO-2024-0044,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,27,27,SAR 650.00,17550.00
+POL-00259,PO-2024-0044,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,71,71,145.00,10295.00
+POL-00260,PO-2024-0045,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,6,6,38000.00,228000.00
+POL-00261,PO-2024-0045,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),37,37,SAR 480.00,"17,760.00"
+POL-00262,PO-2024-0045,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,34,34,SAR 240.00,8160.00
+POL-00263,PO-2024-0045,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,65,65,185.00,"SAR 12,025.00"
+POL-00264,PO-2024-0045,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,253,253,SAR 35.00,8855.00
+POL-00265,PO-2024-0046,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),178,178,SAR 42.00,7476.00
+POL-00266,PO-2024-0046,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),82,82,145.00,11890.00
+POL-00267,PO-2024-0046,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,92,92,420.00 SAR,38640.00 SAR
+POL-00268,PO-2024-0046,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),39,39,SAR 520.00,20280.00
+POL-00269,PO-2024-0046,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,379,379,SAR 85.00,32215.00 SAR
+POL-00270,PO-2024-0047,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),35,35,220.00,"7,700.00"
+POL-00271,PO-2024-0047,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),341,341,38.00,12958.00 SAR
+POL-00272,PO-2024-0047,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,103,103,85.00,8755.00
+POL-00273,PO-2024-0047,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,11,11,2100.00,23100.00
+POL-00274,PO-2024-0047,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,42,42,240.00,10080.00
+POL-00275,PO-2024-0047,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),280,280,28.00,7840.00
+POL-00276,PO-2024-0047,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,62,62,185.00,"SAR 11,470.00"
+POL-00277,PO-2024-0047,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,20,20,SAR 650.00,13000.00
+POL-00278,PO-2024-0048,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",36,36,"2,800.00",100800.00
+POL-00279,PO-2024-0048,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),187,187,14.00,2618.00
+POL-00280,PO-2024-0048,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",17,17,"SAR 1,150.00",19550.00
+POL-00281,PO-2024-0048,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",58,58,220.00,12760.00
+POL-00282,PO-2024-0049,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",29,29,2800.00,81200.00
+POL-00283,PO-2024-0049,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),346,346,42.00 SAR,14532.00
+POL-00284,PO-2024-0049,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,12,12,"4,200.00",50400.00
+POL-00285,PO-2024-0049,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),57,57,SAR 115.00,6555.00
+POL-00286,PO-2024-0049,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),33,33,1250.00,41250.00
+POL-00287,PO-2024-0049,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),200,200,65.00,13000.00
+POL-00288,PO-2024-0049,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),159,159,75.00 SAR,"11,925.00"
+POL-00289,PO-2024-0049,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,34,34,3400.00,115600.00
+POL-00290,PO-2024-0050,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,16,16,780.00,"SAR 12,480.00"
+POL-00291,PO-2024-0050,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),84,84,115.00,9660.00
+POL-00292,PO-2024-0050,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),115,115,42.00,"SAR 4,830.00"
+POL-00293,PO-2024-0050,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",27,27,1150.00,31050.00
+POL-00294,PO-2024-0051,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,47,47,320.00,15040.00
+POL-00295,PO-2024-0051,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",155,155,55.00 SAR,8525.00
+POL-00296,PO-2024-0051,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),173,173,SAR 48.00,8304.00
+POL-00297,PO-2024-0051,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),386,386,42.00,"SAR 16,212.00"
+POL-00298,PO-2024-0051,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,17,17,1150.00,19550.00
+POL-00299,PO-2024-0051,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,4,4,16500.00,66000.00
+POL-00300,PO-2024-0051,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,88,88,120.00,10560.00
+POL-00301,PO-2024-0052,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),371,371,28.00,10388.00
+POL-00302,PO-2024-0052,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,40,40,2200.00,88000.00
+POL-00303,PO-2024-0052,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,150,150,85.00,12750.00
+POL-00304,PO-2024-0052,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),241,241,32.00,7712.00
+POL-00305,PO-2024-0052,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),251,251,38.00,9538.00 SAR
+POL-00306,PO-2024-0052,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,2,2,8400.00 SAR,16800.00
+POL-00307,PO-2024-0052,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,2,2,"SAR 8,200.00",16400.00
+POL-00308,PO-2024-0052,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,35,35,145.00,5075.00
+POL-00309,PO-2024-0053,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),178,178,42.00,"SAR 7,476.00"
+POL-00310,PO-2024-0053,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,4,4,32000.00,128000.00
+POL-00311,PO-2024-0053,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),168,168,42.00,7056.00
+POL-00312,PO-2024-0053,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,2,2,18500.00,37000.00
+POL-00313,PO-2024-0053,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",153,153,55.00,8415.00 SAR
+POL-00314,PO-2024-0053,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,5,5,8200.00,"41,000.00"
+POL-00315,PO-2024-0053,SKU-001-003,12-Piece Industrial Combination Wrench Set,12,12,SAR 620.00,7440.00
+POL-00316,PO-2024-0054,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),271,271,65.00,17615.00 SAR
+POL-00317,PO-2024-0054,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,3,3,38000.00,114000.00
+POL-00318,PO-2024-0054,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),257,257,48.00,12336.00
+POL-00319,PO-2024-0054,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,341,341,14.50,4944.50
+POL-00320,PO-2024-0055,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),11,11,1850.00 SAR,20350.00
+POL-00321,PO-2024-0055,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",92,92,SAR 280.00,25760.00
+POL-00322,PO-2024-0055,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,17,17,650.00 SAR,"SAR 11,050.00"
+POL-00323,PO-2024-0055,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,29,29,SAR 850.00,24650.00
+POL-00324,PO-2024-0055,SKU-014-054,1000V High Voltage Insulation Tester (Megger),15,15,"3,400.00",51000.00 SAR
+POL-00325,PO-2024-0056,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,22,22,850.00,"SAR 18,700.00"
+POL-00326,PO-2024-0056,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,2,2,11500.00 SAR,23000.00 SAR
+POL-00327,PO-2024-0056,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,6,6,9200.00,55200.00
+POL-00328,PO-2024-0056,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",338,338,55.00,18590.00
+POL-00329,PO-2024-0056,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,47,47,145.00,6815.00 SAR
+POL-00330,PO-2024-0056,SKU-001-003,12-Piece Industrial Combination Wrench Set,19,19,620.00,11780.00
+POL-00331,PO-2024-0056,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,60,60,SAR 340.00,20400.00
+POL-00332,PO-2024-0056,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),96,96,185.00,"SAR 17,760.00"
+POL-00333,PO-2024-0057,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,4,4,38000.00,152000.00 SAR
+POL-00334,PO-2024-0057,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),211,211,48.00,10128.00
+POL-00335,PO-2024-0057,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),39,39,145.00,5655.00
+POL-00336,PO-2024-0057,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,100,100,145.00 SAR,14500.00
+POL-00337,PO-2024-0057,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,187,187,14.50 SAR,2711.50
+POL-00338,PO-2024-0057,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,5,5,18500.00 SAR,92500.00
+POL-00339,PO-2024-0058,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,64,64,SAR 480.00,30720.00
+POL-00340,PO-2024-0058,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),291,291,95.00,"SAR 27,645.00"
+POL-00341,PO-2024-0058,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",40,40,220.00 SAR,8800.00
+POL-00342,PO-2024-0058,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),18,18,520.00,9360.00
+POL-00343,PO-2024-0058,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,51,51,310.00,15810.00
+POL-00344,PO-2024-0058,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),34,34,145.00,4930.00
+POL-00345,PO-2024-0058,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,57,57,145.00,8265.00
+POL-00346,PO-2024-0059,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),346,346,38.00,13148.00
+POL-00347,PO-2024-0059,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,11,11,650.00,"SAR 7,150.00"
+POL-00348,PO-2024-0059,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),249,249,65.00 SAR,16185.00
+POL-00349,PO-2024-0059,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),146,146,95.00,13870.00
+POL-00350,PO-2024-0059,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",51,51,140.00 SAR,"SAR 7,140.00"
+POL-00351,PO-2024-0059,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,133,133,55.00,7315.00
+POL-00352,PO-2024-0060,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),364,364,42.00 SAR,15288.00
+POL-00353,PO-2024-0060,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",99,99,110.00,10890.00
+POL-00354,PO-2024-0060,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,17,17,850.00,"SAR 14,450.00"
+POL-00355,PO-2024-0060,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,93,93,310.00,"28,830.00"
+POL-00356,PO-2024-0060,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),127,127,65.00,8255.00
+POL-00357,PO-2024-0060,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,6,6,8200.00,49200.00
+POL-00358,PO-2024-0060,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),75,75,145.00,10875.00
+POL-00359,PO-2024-0060,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),59,59,480.00,28320.00
+POL-00360,PO-2024-0061,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),145,145,95.00,13775.00
+POL-00361,PO-2024-0061,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,86,86,320.00,27520.00
+POL-00362,PO-2024-0061,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,31,31,"2,100.00",65100.00
+POL-00363,PO-2024-0061,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),52,52,420.00,"21,840.00"
+POL-00364,PO-2024-0061,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,15,15,3400.00,51000.00
+POL-00365,PO-2024-0062,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",109,109,45.00,4905.00
+POL-00366,PO-2024-0062,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),21,21,1850.00 SAR,38850.00
+POL-00367,PO-2024-0062,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,39,39,160.00,6240.00
+POL-00368,PO-2024-0062,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),166,166,42.00,6972.00
+POL-00369,PO-2024-0062,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,390,390,55.00 SAR,21450.00
+POL-00370,PO-2024-0062,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),96,96,145.00,13920.00 SAR
+POL-00371,PO-2024-0062,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),224,224,38.00 SAR,"8,512.00"
+POL-00372,PO-2024-0062,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),90,90,220.00,19800.00
+POL-00373,PO-2024-0063,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),390,390,85.00,33150.00
+POL-00374,PO-2024-0063,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,73,73,320.00,23360.00
+POL-00375,PO-2024-0063,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,95,95,480.00,45600.00
+POL-00376,PO-2024-0063,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,4,4,9200.00,36800.00
+POL-00377,PO-2024-0063,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),40,40,220.00,8800.00
+POL-00378,PO-2024-0063,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,32,32,340.00,10880.00
+POL-00379,PO-2024-0063,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),229,229,65.00,14885.00
+POL-00380,PO-2024-0063,SKU-014-054,1000V High Voltage Insulation Tester (Megger),17,17,3400.00,57800.00
+POL-00381,PO-2024-0064,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,6,6,5200.00,31200.00
+POL-00382,PO-2024-0064,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,42,42,320.00,13440.00
+POL-00383,PO-2024-0064,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,17,17,1450.00 SAR,24650.00
+POL-00384,PO-2024-0064,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",341,341,45.00,15345.00
+POL-00385,PO-2024-0064,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,34,34,780.00,26520.00 SAR
+POL-00386,PO-2024-0064,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),181,181,42.00,7602.00 SAR
+POL-00387,PO-2024-0065,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,97,97,145.00 SAR,"14,065.00"
+POL-00388,PO-2024-0065,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,259,259,SAR 35.00,9065.00
+POL-00389,PO-2024-0065,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,48,48,480.00,23040.00
+POL-00390,PO-2024-0065,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,5,5,18500.00,92500.00 SAR
+POL-00391,PO-2024-0066,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,6,6,"9,200.00",55200.00
+POL-00392,PO-2024-0066,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),162,162,78.00,12636.00
+POL-00393,PO-2024-0066,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),149,149,65.00,9685.00
+POL-00394,PO-2024-0066,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,59,59,480.00,28320.00
+POL-00395,PO-2024-0066,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),266,266,75.00,19950.00
+POL-00396,PO-2024-0067,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),251,251,75.00,18825.00
+POL-00397,PO-2024-0067,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,4,4,14500.00 SAR,58000.00
+POL-00398,PO-2024-0067,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,36,36,2200.00,79200.00
+POL-00399,PO-2024-0067,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),51,51,SAR 145.00,"SAR 7,395.00"
+POL-00400,PO-2024-0067,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,2,2,"SAR 16,000.00",32000.00
+POL-00401,PO-2024-0067,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,29,29,2100.00,60900.00
+POL-00402,PO-2024-0067,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,27,27,850.00 SAR,22950.00
+POL-00403,PO-2024-0068,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",165,165,48.00,7920.00
+POL-00404,PO-2024-0068,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,72,72,380.00,27360.00 SAR
+POL-00405,PO-2024-0068,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),374,374,28.00 SAR,"10,472.00"
+POL-00406,PO-2024-0068,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),80,80,145.00,"11,600.00"
+POL-00407,PO-2024-0068,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,206,206,42.00,"8,652.00"
+POL-00408,PO-2024-0068,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",100,100,135.00 SAR,13500.00
+POL-00409,PO-2024-0068,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),68,68,420.00,28560.00
+POL-00410,PO-2024-0069,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),55,55,145.00 SAR,"7,975.00"
+POL-00411,PO-2024-0069,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),253,253,95.00,24035.00
+POL-00412,PO-2024-0069,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,15,15,780.00,11700.00
+POL-00413,PO-2024-0069,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,37,37,650.00,24050.00
+POL-00414,PO-2024-0069,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,5,5,14500.00,"SAR 72,500.00"
+POL-00415,PO-2024-0069,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),397,397,SAR 95.00,37715.00
+POL-00416,PO-2024-0070,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,6,6,18500.00,111000.00
+POL-00417,PO-2024-0070,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),20,20,"SAR 1,250.00",25000.00 SAR
+POL-00418,PO-2024-0070,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),387,387,95.00,36765.00
+POL-00419,PO-2024-0070,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),4,4,24000.00,96000.00
+POL-00420,PO-2024-0071,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),79,79,185.00,14615.00
+POL-00421,PO-2024-0071,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,6,6,8400.00,50400.00 SAR
+POL-00422,PO-2024-0071,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),76,76,420.00,31920.00
+POL-00423,PO-2024-0071,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,61,61,145.00,8845.00
+POL-00424,PO-2024-0071,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",386,386,48.00,18528.00
+POL-00425,PO-2024-0071,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,78,78,320.00,24960.00
+POL-00426,PO-2024-0071,SKU-014-054,1000V High Voltage Insulation Tester (Megger),21,21,3400.00,"SAR 71,400.00"
+POL-00427,PO-2024-0071,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",37,37,2800.00,103600.00
+POL-00428,PO-2024-0072,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,85,85,120.00,10200.00
+POL-00429,PO-2024-0072,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,6,6,16000.00,96000.00
+POL-00430,PO-2024-0072,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),16,16,510.00,8160.00
+POL-00431,PO-2024-0072,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,21,21,850.00,17850.00
+POL-00432,PO-2024-0072,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),115,115,65.00 SAR,7475.00
+POL-00433,PO-2024-0073,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),30,30,510.00,15300.00
+POL-00434,PO-2024-0073,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,364,364,14.50,5278.00
+POL-00435,PO-2024-0073,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),150,150,42.00,6300.00
+POL-00436,PO-2024-0073,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),5,5,24000.00,120000.00
+POL-00437,PO-2024-0073,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,3,3,"8,400.00",25200.00
+POL-00438,PO-2024-0074,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",311,311,45.00 SAR,13995.00
+POL-00439,PO-2024-0074,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),150,150,14.00,2100.00
+POL-00440,PO-2024-0074,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,43,43,240.00 SAR,10320.00
+POL-00441,PO-2024-0074,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),197,197,42.00,8274.00
+POL-00442,PO-2024-0075,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),86,86,220.00,18920.00
+POL-00443,PO-2024-0075,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,5,5,"8,400.00",42000.00
+POL-00444,PO-2024-0075,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",42,42,280.00,11760.00
+POL-00445,PO-2024-0075,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,100,100,240.00,24000.00 SAR
+POL-00446,PO-2024-0076,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,42,42,145.00,6090.00 SAR
+POL-00447,PO-2024-0076,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),124,124,SAR 75.00,9300.00
+POL-00448,PO-2024-0076,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,82,82,340.00,"27,880.00"
+POL-00449,PO-2024-0076,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,53,53,280.00,14840.00
+POL-00450,PO-2024-0076,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),84,84,145.00,12180.00
+POL-00451,PO-2024-0076,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,30,30,850.00,25500.00
+POL-00452,PO-2024-0076,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,2,2,"SAR 8,400.00",16800.00
+POL-00453,PO-2024-0077,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,63,63,165.00,10395.00
+POL-00454,PO-2024-0077,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,5,5,8400.00 SAR,"42,000.00"
+POL-00455,PO-2024-0077,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),43,43,145.00,6235.00
+POL-00456,PO-2024-0077,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,58,58,320.00,18560.00
+POL-00457,PO-2024-0077,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,76,76,185.00,"SAR 14,060.00"
+POL-00458,PO-2024-0077,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,2,2,38000.00,76000.00
+POL-00459,PO-2024-0077,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),23,23,1250.00,"SAR 28,750.00"
+POL-00460,PO-2024-0078,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",26,26,2800.00 SAR,72800.00
+POL-00461,PO-2024-0078,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,3,3,18500.00,55500.00
+POL-00462,PO-2024-0078,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,6,6,22000.00,132000.00
+POL-00463,PO-2024-0078,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),23,23,1250.00,"SAR 28,750.00"
+POL-00464,PO-2024-0078,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",62,62,SAR 135.00,8370.00
+POL-00465,PO-2024-0078,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,2,2,38000.00,76000.00 SAR
+POL-00466,PO-2024-0079,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,21,21,"SAR 2,100.00",44100.00 SAR
+POL-00467,PO-2024-0079,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,96,96,310.00,29760.00
+POL-00468,PO-2024-0079,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),69,69,115.00,7935.00
+POL-00469,PO-2024-0079,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,4,4,11500.00,46000.00
+POL-00470,PO-2024-0079,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),259,259,75.00,19425.00
+POL-00471,PO-2024-0079,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),156,156,65.00,"SAR 10,140.00"
+POL-00472,PO-2024-0080,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),5,5,24000.00,120000.00
+POL-00473,PO-2024-0080,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",336,336,45.00 SAR,15120.00
+POL-00474,PO-2024-0080,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,29,29,850.00,"SAR 24,650.00"
+POL-00475,PO-2024-0080,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),292,292,78.00,"22,776.00"
+POL-00476,PO-2024-0080,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,154,154,14.50,2233.00
+POL-00477,PO-2024-0080,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),290,290,14.00,"4,060.00"
+POL-00478,PO-2024-0080,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),37,37,1850.00,68450.00
+POL-00479,PO-2024-0080,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),320,320,42.00,13440.00
+POL-00480,PO-2024-0081,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,31,31,320.00,9920.00
+POL-00481,PO-2024-0081,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,4,4,16500.00,66000.00
+POL-00482,PO-2024-0081,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),82,82,420.00,34440.00
+POL-00483,PO-2024-0081,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,5,5,8400.00,42000.00
+POL-00484,PO-2024-0081,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,11,11,2200.00,"24,200.00"
+POL-00485,PO-2024-0081,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",111,111,55.00,6105.00
+POL-00486,PO-2024-0082,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,19,19,650.00 SAR,12350.00
+POL-00487,PO-2024-0082,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",39,39,1150.00,44850.00
+POL-00488,PO-2024-0082,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,62,62,310.00,"19,220.00"
+POL-00489,PO-2024-0082,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),30,30,SAR 420.00,12600.00
+POL-00490,PO-2025-0083,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),13,13,520.00,"6,760.00"
+POL-00491,PO-2025-0083,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,31,31,4200.00,130200.00
+POL-00492,PO-2025-0083,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,6,6,"SAR 16,000.00",96000.00
+POL-00493,PO-2025-0083,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,6,6,"8,200.00",49200.00
+POL-00494,PO-2025-0083,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),364,364,42.00 SAR,15288.00 SAR
+POL-00495,PO-2025-0084,SKU-014-054,1000V High Voltage Insulation Tester (Megger),39,39,3400.00,132600.00
+POL-00496,PO-2025-0084,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",43,43,135.00 SAR,5805.00
+POL-00497,PO-2025-0084,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),136,136,85.00,11560.00
+POL-00498,PO-2025-0084,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,79,79,145.00,"11,455.00"
+POL-00499,PO-2025-0085,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,39,39,"2,100.00",81900.00
+POL-00500,PO-2025-0085,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,11,11,3600.00,"SAR 39,600.00"
+POL-00501,PO-2025-0085,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,23,23,"SAR 3,400.00",78200.00
+POL-00502,PO-2025-0085,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),259,259,45.00,11655.00
+POL-00503,PO-2025-0085,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),176,176,SAR 75.00,13200.00
+POL-00504,PO-2025-0085,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",64,64,140.00,8960.00
+POL-00505,PO-2025-0086,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,91,91,145.00,"SAR 13,195.00"
+POL-00506,PO-2025-0086,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),325,325,42.00,13650.00
+POL-00507,PO-2025-0086,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,3,3,32000.00,96000.00 SAR
+POL-00508,PO-2025-0086,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,35,35,2100.00 SAR,73500.00
+POL-00509,PO-2025-0087,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",29,29,1150.00,"SAR 33,350.00"
+POL-00510,PO-2025-0087,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",49,49,140.00,"SAR 6,860.00"
+POL-00511,PO-2025-0087,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,16,16,1150.00 SAR,18400.00 SAR
+POL-00512,PO-2025-0087,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),264,264,38.00,10032.00
+POL-00513,PO-2025-0087,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,50,50,SAR 145.00,7250.00
+POL-00514,PO-2025-0088,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),41,41,420.00 SAR,17220.00
+POL-00515,PO-2025-0088,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),241,241,65.00,15665.00
+POL-00516,PO-2025-0088,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,27,27,4200.00,113400.00
+POL-00517,PO-2025-0088,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),17,17,510.00,8670.00
+POL-00518,PO-2025-0088,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,54,54,320.00,17280.00
+POL-00519,PO-2025-0088,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,4,4,32000.00,128000.00
+POL-00520,PO-2025-0088,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,62,62,380.00,23560.00
+POL-00521,PO-2025-0089,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),199,199,SAR 65.00,12935.00
+POL-00522,PO-2025-0089,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",382,382,48.00,18336.00
+POL-00523,PO-2025-0089,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),229,229,38.00,8702.00
+POL-00524,PO-2025-0089,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,31,31,"3,400.00",105400.00
+POL-00525,PO-2025-0089,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,2,2,8400.00,"SAR 16,800.00"
+POL-00526,PO-2025-0089,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,79,79,320.00,"25,280.00"
+POL-00527,PO-2025-0089,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),62,62,145.00,8990.00
+POL-00528,PO-2025-0089,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,90,90,240.00,21600.00 SAR
+POL-00529,PO-2025-0090,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,19,19,850.00,"16,150.00"
+POL-00530,PO-2025-0090,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,98,98,145.00,"SAR 14,210.00"
+POL-00531,PO-2025-0090,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),125,125,78.00 SAR,"SAR 9,750.00"
+POL-00532,PO-2025-0090,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),6,6,24000.00,"144,000.00"
+POL-00533,PO-2025-0090,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,74,74,SAR 320.00,23680.00
+POL-00534,PO-2025-0090,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,3,3,"16,000.00","48,000.00"
+POL-00535,PO-2025-0091,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,69,69,240.00,"16,560.00"
+POL-00536,PO-2025-0091,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,13,13,"SAR 1,150.00","SAR 14,950.00"
+POL-00537,PO-2025-0091,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),232,232,42.00,9744.00 SAR
+POL-00538,PO-2025-0091,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),40,40,510.00 SAR,20400.00 SAR
+POL-00539,PO-2025-0091,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,83,83,165.00 SAR,13695.00
+POL-00540,PO-2025-0091,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),39,39,115.00,"SAR 4,485.00"
+POL-00541,PO-2025-0092,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),38,38,520.00,"19,760.00"
+POL-00542,PO-2025-0092,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,55,55,145.00,7975.00
+POL-00543,PO-2025-0092,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,30,30,2100.00,63000.00
+POL-00544,PO-2025-0092,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",16,16,1150.00,18400.00
+POL-00545,PO-2025-0092,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),99,99,220.00,"SAR 21,780.00"
+POL-00546,PO-2025-0093,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),355,355,65.00,23075.00
+POL-00547,PO-2025-0093,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,26,26,850.00,22100.00
+POL-00548,PO-2025-0093,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,310,310,SAR 42.00,13020.00
+POL-00549,PO-2025-0093,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,31,31,2200.00,"68,200.00"
+POL-00550,PO-2025-0094,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,5,5,16500.00,82500.00
+POL-00551,PO-2025-0094,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),319,319,45.00,14355.00
+POL-00552,PO-2025-0094,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,2,2,"32,000.00",64000.00
+POL-00553,PO-2025-0094,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,73,73,340.00,"SAR 24,820.00"
+POL-00554,PO-2025-0095,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,2,2,5200.00,"SAR 10,400.00"
+POL-00555,PO-2025-0095,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),120,120,32.00,"3,840.00"
+POL-00556,PO-2025-0095,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),341,341,78.00,"SAR 26,598.00"
+POL-00557,PO-2025-0095,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),174,174,42.00,7308.00
+POL-00558,PO-2025-0095,SKU-001-003,12-Piece Industrial Combination Wrench Set,37,37,620.00,22940.00
+POL-00559,PO-2025-0095,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",31,31,1150.00,"35,650.00"
+POL-00560,PO-2025-0095,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),342,342,38.00,"12,996.00"
+POL-00561,PO-2025-0096,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,58,58,SAR 310.00,17980.00
+POL-00562,PO-2025-0096,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,206,206,14.50,2987.00 SAR
+POL-00563,PO-2025-0096,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),242,242,95.00 SAR,"SAR 22,990.00"
+POL-00564,PO-2025-0096,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",16,16,"SAR 2,800.00",44800.00 SAR
+POL-00565,PO-2025-0097,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,19,19,850.00,16150.00 SAR
+POL-00566,PO-2025-0097,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,3,3,"SAR 8,400.00",25200.00
+POL-00567,PO-2025-0097,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,19,19,780.00,14820.00
+POL-00568,PO-2025-0097,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),34,34,510.00,"SAR 17,340.00"
+POL-00569,PO-2025-0097,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),320,320,SAR 42.00,13440.00
+POL-00570,PO-2025-0097,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,246,246,35.00 SAR,8610.00
+POL-00571,PO-2025-0097,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",84,84,220.00,"SAR 18,480.00"
+POL-00572,PO-2025-0097,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,5,5,38000.00,190000.00
+POL-00573,PO-2025-0098,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,5,5,9200.00,46000.00
+POL-00574,PO-2025-0098,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,18,18,3600.00,64800.00
+POL-00575,PO-2025-0098,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),70,70,185.00,12950.00
+POL-00576,PO-2025-0098,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,3,3,"SAR 38,000.00",114000.00
+POL-00577,PO-2025-0098,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,4,4,8200.00,32800.00
+POL-00578,PO-2025-0098,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),6,6,24000.00,144000.00
+POL-00579,PO-2025-0098,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,2,2,32000.00,64000.00
+POL-00580,PO-2025-0099,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,11,11,780.00,8580.00
+POL-00581,PO-2025-0099,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",240,240,48.00 SAR,11520.00
+POL-00582,PO-2025-0099,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),37,37,1250.00,46250.00
+POL-00583,PO-2025-0099,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,4,4,16000.00,64000.00
+POL-00584,PO-2025-0099,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,32,32,2100.00,"67,200.00"
+POL-00585,PO-2025-0099,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),146,146,38.00,"SAR 5,548.00"
+POL-00586,PO-2025-0099,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),123,123,42.00,5166.00
+POL-00587,PO-2025-0100,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,65,65,145.00,"9,425.00"
+POL-00588,PO-2025-0100,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,13,13,650.00,8450.00
+POL-00589,PO-2025-0100,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",32,32,1150.00,36800.00
+POL-00590,PO-2025-0100,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,11,11,850.00,"9,350.00"
+POL-00591,PO-2025-0100,SKU-014-054,1000V High Voltage Insulation Tester (Megger),26,26,3400.00,88400.00
+POL-00592,PO-2025-0100,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),46,46,220.00,10120.00
+POL-00593,PO-2025-0100,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,226,226,14.50,3277.00
+POL-00594,PO-2025-0101,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,6,6,"SAR 18,500.00",111000.00
+POL-00595,PO-2025-0101,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),240,240,45.00,10800.00 SAR
+POL-00596,PO-2025-0101,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,34,34,1150.00,39100.00
+POL-00597,PO-2025-0101,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,91,91,320.00,29120.00
+POL-00598,PO-2025-0101,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,18,18,1850.00,"SAR 33,300.00"
+POL-00599,PO-2025-0101,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),88,88,145.00,"SAR 12,760.00"
+POL-00600,PO-2025-0102,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),22,22,510.00,11220.00
+POL-00601,PO-2025-0102,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,30,30,320.00,9600.00
+POL-00602,PO-2025-0102,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,33,33,780.00,25740.00
+POL-00603,PO-2025-0102,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),30,30,220.00,6600.00
+POL-00604,PO-2025-0102,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,2,2,16000.00,32000.00
+POL-00605,PO-2025-0102,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,11,11,"3,600.00","SAR 39,600.00"
+POL-00606,PO-2025-0103,SKU-001-003,12-Piece Industrial Combination Wrench Set,24,24,620.00,"14,880.00"
+POL-00607,PO-2025-0103,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,36,36,120.00,"SAR 4,320.00"
+POL-00608,PO-2025-0103,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),16,16,520.00,8320.00
+POL-00609,PO-2025-0103,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,6,6,"11,500.00",69000.00
+POL-00610,PO-2025-0103,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,49,49,165.00,"SAR 8,085.00"
+POL-00611,PO-2025-0104,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),91,91,145.00,13195.00
+POL-00612,PO-2025-0104,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),329,329,SAR 95.00,31255.00
+POL-00613,PO-2025-0104,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",97,97,220.00,"21,340.00"
+POL-00614,PO-2025-0104,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),32,32,1250.00,40000.00
+POL-00615,PO-2025-0104,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,42,42,145.00,"6,090.00"
+POL-00616,PO-2025-0104,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),83,83,185.00,15355.00 SAR
+POL-00617,PO-2025-0105,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",95,95,SAR 280.00,"SAR 26,600.00"
+POL-00618,PO-2025-0105,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,3,3,"16,500.00",49500.00
+POL-00619,PO-2025-0105,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),119,119,32.00,3808.00
+POL-00620,PO-2025-0105,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,36,36,480.00,"17,280.00"
+POL-00621,PO-2025-0105,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,69,69,420.00,"SAR 28,980.00"
+POL-00622,PO-2025-0105,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,10,10,1450.00,14500.00
+POL-00623,PO-2025-0105,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),205,205,95.00,19475.00
+POL-00624,PO-2025-0106,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",74,74,220.00 SAR,16280.00
+POL-00625,PO-2025-0106,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),191,191,75.00,14325.00
+POL-00626,PO-2025-0106,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),61,61,220.00,13420.00
+POL-00627,PO-2025-0106,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",39,39,1150.00,44850.00
+POL-00628,PO-2025-0106,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,35,35,SAR 340.00,11900.00
+POL-00629,PO-2025-0106,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,141,141,42.00,5922.00
+POL-00630,PO-2025-0106,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",170,170,45.00,7650.00
+POL-00631,PO-2025-0107,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,5,5,38000.00,190000.00
+POL-00632,PO-2025-0107,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),52,52,145.00,7540.00 SAR
+POL-00633,PO-2025-0107,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,28,28,850.00,"23,800.00"
+POL-00634,PO-2025-0107,SKU-001-003,12-Piece Industrial Combination Wrench Set,32,32,620.00 SAR,"SAR 19,840.00"
+POL-00635,PO-2025-0107,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",186,186,45.00,8370.00
+POL-00636,PO-2025-0108,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",42,42,220.00,9240.00
+POL-00637,PO-2025-0108,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,95,95,120.00,11400.00 SAR
+POL-00638,PO-2025-0108,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,83,83,280.00,23240.00 SAR
+POL-00639,PO-2025-0108,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,162,162,35.00,5670.00
+POL-00640,PO-2025-0108,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,288,288,85.00,24480.00
+POL-00641,PO-2025-0109,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,70,70,SAR 120.00,"SAR 8,400.00"
+POL-00642,PO-2025-0109,SKU-001-003,12-Piece Industrial Combination Wrench Set,18,18,620.00,11160.00
+POL-00643,PO-2025-0109,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,99,99,SAR 380.00,37620.00
+POL-00644,PO-2025-0109,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),38,38,1850.00 SAR,70300.00
+POL-00645,PO-2025-0109,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,20,20,850.00,17000.00
+POL-00646,PO-2025-0109,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",128,128,45.00,"5,760.00"
+POL-00647,PO-2025-0110,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,55,55,340.00,"SAR 18,700.00"
+POL-00648,PO-2025-0110,SKU-014-054,1000V High Voltage Insulation Tester (Megger),18,18,3400.00,61200.00
+POL-00649,PO-2025-0110,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),380,380,48.00,18240.00 SAR
+POL-00650,PO-2025-0110,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,41,41,185.00,7585.00
+POL-00651,PO-2025-0110,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,14,14,850.00,11900.00
+POL-00652,PO-2025-0110,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,4,4,"22,000.00",88000.00
+POL-00653,PO-2025-0110,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),160,160,SAR 38.00,"SAR 6,080.00"
+POL-00654,PO-2025-0111,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,28,28,2100.00,"SAR 58,800.00"
+POL-00655,PO-2025-0111,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),10,10,510.00,"5,100.00"
+POL-00656,PO-2025-0111,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,52,52,240.00,12480.00
+POL-00657,PO-2025-0111,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),107,107,48.00,"SAR 5,136.00"
+POL-00658,PO-2025-0111,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),97,97,145.00,"SAR 14,065.00"
+POL-00659,PO-2025-0112,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,26,26,2100.00,54600.00 SAR
+POL-00660,PO-2025-0112,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,58,58,SAR 320.00,18560.00
+POL-00661,PO-2025-0112,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),40,40,1850.00,74000.00
+POL-00662,PO-2025-0112,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),339,339,65.00,22035.00 SAR
+POL-00663,PO-2025-0113,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,6,6,9200.00,"SAR 55,200.00"
+POL-00664,PO-2025-0113,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,96,96,280.00,26880.00
+POL-00665,PO-2025-0113,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),384,384,42.00,16128.00
+POL-00666,PO-2025-0113,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,330,330,14.50,"SAR 4,785.00"
+POL-00667,PO-2025-0114,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),219,219,SAR 38.00,8322.00
+POL-00668,PO-2025-0114,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,3,3,5200.00,15600.00
+POL-00669,PO-2025-0114,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),33,33,520.00,17160.00
+POL-00670,PO-2025-0114,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,48,48,165.00 SAR,7920.00
+POL-00671,PO-2025-0115,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",34,34,140.00,4760.00
+POL-00672,PO-2025-0115,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),361,361,42.00,"SAR 15,162.00"
+POL-00673,PO-2025-0115,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,14,14,850.00,11900.00
+POL-00674,PO-2025-0115,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,42,42,145.00,6090.00
+POL-00675,PO-2025-0115,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,81,81,320.00,25920.00
+POL-00676,PO-2025-0115,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),155,155,38.00,5890.00
+POL-00677,PO-2025-0115,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),15,15,510.00,7650.00
+POL-00678,PO-2025-0116,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,99,99,280.00 SAR,27720.00
+POL-00679,PO-2025-0116,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),307,307,42.00,12894.00
+POL-00680,PO-2025-0116,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",80,80,110.00,8800.00
+POL-00681,PO-2025-0116,SKU-001-003,12-Piece Industrial Combination Wrench Set,29,29,620.00 SAR,17980.00
+POL-00682,PO-2025-0116,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),72,72,145.00,"SAR 10,440.00"
+POL-00683,PO-2025-0116,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,204,204,35.00 SAR,7140.00
+POL-00684,PO-2025-0116,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),63,63,185.00,"11,655.00"
+POL-00685,PO-2025-0117,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),126,126,28.00,3528.00
+POL-00686,PO-2025-0117,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),127,127,95.00,12065.00
+POL-00687,PO-2025-0117,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,85,85,145.00,12325.00
+POL-00688,PO-2025-0117,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",54,54,220.00,11880.00
+POL-00689,PO-2025-0117,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,38,38,"4,200.00",159600.00
+POL-00690,PO-2025-0117,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,348,348,14.50,5046.00
+POL-00691,PO-2025-0118,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,12,12,"1,150.00",13800.00 SAR
+POL-00692,PO-2025-0118,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",313,313,48.00,15024.00
+POL-00693,PO-2025-0118,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",73,73,280.00,20440.00 SAR
+POL-00694,PO-2025-0118,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),383,383,65.00,24895.00
+POL-00695,PO-2025-0118,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,21,21,4200.00,"SAR 88,200.00"
+POL-00696,PO-2025-0119,SKU-001-003,12-Piece Industrial Combination Wrench Set,16,16,SAR 620.00,9920.00
+POL-00697,PO-2025-0119,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,33,33,SAR 165.00,5445.00
+POL-00698,PO-2025-0119,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),174,174,28.00,4872.00
+POL-00699,PO-2025-0119,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,15,15,"SAR 2,200.00",33000.00
+POL-00700,PO-2025-0119,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),74,74,185.00,13690.00
+POL-00701,PO-2025-0119,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),30,30,420.00,12600.00
+POL-00702,PO-2025-0119,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),180,180,65.00,"SAR 11,700.00"
+POL-00703,PO-2025-0119,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",43,43,110.00,4730.00
+POL-00704,PO-2025-0120,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),228,228,32.00,7296.00
+POL-00705,PO-2025-0120,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,36,36,1150.00,41400.00
+POL-00706,PO-2025-0120,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,2,2,5200.00,10400.00
+POL-00707,PO-2025-0120,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,95,95,320.00,30400.00
+POL-00708,PO-2025-0121,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,46,46,SAR 320.00,14720.00
+POL-00709,PO-2025-0121,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),44,44,185.00,8140.00
+POL-00710,PO-2025-0121,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,38,38,650.00,24700.00
+POL-00711,PO-2025-0121,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),33,33,1850.00 SAR,61050.00
+POL-00712,PO-2025-0121,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),166,166,78.00,12948.00 SAR
+POL-00713,PO-2025-0121,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,53,53,145.00,"7,685.00"
+POL-00714,PO-2025-0121,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",52,52,135.00,7020.00
+POL-00715,PO-2025-0121,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,40,40,3600.00,"144,000.00"
+POL-00716,PO-2025-0122,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,67,67,120.00,8040.00 SAR
+POL-00717,PO-2025-0122,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,2,2,5200.00,10400.00
+POL-00718,PO-2025-0122,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),284,284,38.00,"10,792.00"
+POL-00719,PO-2025-0122,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),19,19,510.00,9690.00
+POL-00720,PO-2025-0122,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",51,51,110.00 SAR,"5,610.00"
+POL-00721,PO-2025-0123,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),237,237,45.00,10665.00
+POL-00722,PO-2025-0123,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,39,39,240.00,9360.00
+POL-00723,PO-2025-0123,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,30,30,"SAR 2,200.00",66000.00 SAR
+POL-00724,PO-2025-0123,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,50,50,320.00,16000.00
+POL-00725,PO-2025-0123,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),92,92,SAR 145.00,13340.00 SAR
+POL-00726,PO-2025-0123,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",19,19,1150.00,21850.00
+POL-00727,PO-2025-0124,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,59,59,160.00,9440.00
+POL-00728,PO-2025-0124,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),300,300,38.00,"11,400.00"
+POL-00729,PO-2025-0124,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),36,36,SAR 220.00,7920.00
+POL-00730,PO-2025-0124,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",285,285,48.00,13680.00
+POL-00731,PO-2025-0125,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),318,318,42.00,13356.00
+POL-00732,PO-2025-0125,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,63,63,320.00,20160.00
+POL-00733,PO-2025-0125,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,3,3,"32,000.00",96000.00
+POL-00734,PO-2025-0125,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,17,17,2100.00,35700.00
+POL-00735,PO-2025-0125,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),16,16,520.00,8320.00
+POL-00736,PO-2025-0125,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",360,360,45.00,16200.00
+POL-00737,PO-2025-0126,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",230,230,55.00,12650.00
+POL-00738,PO-2025-0126,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),246,246,38.00,9348.00 SAR
+POL-00739,PO-2025-0126,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,81,81,165.00,13365.00
+POL-00740,PO-2025-0126,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,69,69,320.00,22080.00 SAR
+POL-00741,PO-2025-0126,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,2,2,16000.00,32000.00
+POL-00742,PO-2025-0126,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),3,3,24000.00,"SAR 72,000.00"
+POL-00743,PO-2025-0126,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),24,24,1850.00 SAR,44400.00
+POL-00744,PO-2025-0126,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,15,15,1850.00 SAR,"SAR 27,750.00"
+POL-00745,PO-2025-0127,SKU-014-054,1000V High Voltage Insulation Tester (Megger),20,20,"3,400.00",68000.00 SAR
+POL-00746,PO-2025-0127,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),79,79,420.00,"SAR 33,180.00"
+POL-00747,PO-2025-0127,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),357,357,45.00,16065.00
+POL-00748,PO-2025-0127,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,78,78,480.00,"SAR 37,440.00"
+POL-00749,PO-2025-0127,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",281,281,55.00,15455.00
+POL-00750,PO-2025-0128,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,85,85,280.00,23800.00
+POL-00751,PO-2025-0128,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,51,51,340.00,17340.00
+POL-00752,PO-2025-0128,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,35,35,3400.00,119000.00
+POL-00753,PO-2025-0128,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,53,53,145.00,7685.00
+POL-00754,PO-2025-0128,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,11,11,780.00 SAR,8580.00
+POL-00755,PO-2025-0128,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",98,98,110.00 SAR,10780.00
+POL-00756,PO-2025-0128,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),326,326,14.00,4564.00
+POL-00757,PO-2025-0128,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),309,309,SAR 95.00,"29,355.00"
+POL-00758,PO-2025-0129,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),365,365,85.00,"31,025.00"
+POL-00759,PO-2025-0129,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,93,93,480.00,44640.00
+POL-00760,PO-2025-0129,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,23,23,1450.00,33350.00
+POL-00761,PO-2025-0129,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,2,2,18500.00,37000.00
+POL-00762,PO-2025-0130,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,84,84,340.00 SAR,28560.00
+POL-00763,PO-2025-0130,SKU-001-003,12-Piece Industrial Combination Wrench Set,40,40,620.00,24800.00
+POL-00764,PO-2025-0130,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),48,48,220.00,10560.00
+POL-00765,PO-2025-0130,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),366,366,65.00,23790.00 SAR
+POL-00766,PO-2025-0131,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,89,89,185.00,16465.00
+POL-00767,PO-2025-0131,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),34,34,520.00,17680.00
+POL-00768,PO-2025-0131,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,5,5,9200.00,"SAR 46,000.00"
+POL-00769,PO-2025-0131,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,64,64,240.00,15360.00
+POL-00770,PO-2025-0131,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,84,84,160.00,13440.00
+POL-00771,PO-2025-0131,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,39,39,1150.00,44850.00 SAR
+POL-00772,PO-2025-0131,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),79,79,185.00,14615.00
+POL-00773,PO-2025-0131,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,64,64,145.00,9280.00 SAR
+POL-00774,PO-2025-0132,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",29,29,"1,150.00",33350.00 SAR
+POL-00775,PO-2025-0132,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,15,15,850.00,"SAR 12,750.00"
+POL-00776,PO-2025-0132,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),143,143,75.00,"10,725.00"
+POL-00777,PO-2025-0132,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),66,66,145.00 SAR,9570.00
+POL-00778,PO-2025-0133,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),279,279,75.00,20925.00
+POL-00779,PO-2025-0133,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),188,188,SAR 42.00,7896.00
+POL-00780,PO-2025-0133,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,2,2,38000.00 SAR,76000.00
+POL-00781,PO-2025-0133,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),372,372,SAR 14.00,5208.00
+POL-00782,PO-2025-0133,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),39,39,510.00 SAR,19890.00
+POL-00783,PO-2025-0133,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,34,34,320.00,10880.00
+POL-00784,PO-2025-0134,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",15,15,"1,150.00","SAR 17,250.00"
+POL-00785,PO-2025-0134,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),38,38,510.00,"SAR 19,380.00"
+POL-00786,PO-2025-0134,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,15,15,650.00,9750.00
+POL-00787,PO-2025-0134,SKU-014-054,1000V High Voltage Insulation Tester (Megger),24,24,3400.00,81600.00
+POL-00788,PO-2025-0134,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,2,2,11500.00,23000.00
+POL-00789,PO-2025-0135,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,2,2,18500.00,37000.00
+POL-00790,PO-2025-0135,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,38,38,"SAR 1,150.00",43700.00
+POL-00791,PO-2025-0135,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,46,46,120.00,5520.00
+POL-00792,PO-2025-0135,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),77,77,220.00,"SAR 16,940.00"
+POL-00793,PO-2025-0135,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,14,14,3600.00,50400.00
+POL-00794,PO-2025-0136,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",356,356,SAR 45.00,16020.00
+POL-00795,PO-2025-0136,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),54,54,420.00,22680.00
+POL-00796,PO-2025-0136,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),340,340,28.00 SAR,9520.00
+POL-00797,PO-2025-0136,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,42,42,340.00,14280.00
+POL-00798,PO-2025-0136,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,5,5,18500.00 SAR,92500.00
+POL-00799,PO-2025-0137,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",10,10,1150.00,11500.00 SAR
+POL-00800,PO-2025-0137,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),136,136,95.00,"SAR 12,920.00"
+POL-00801,PO-2025-0137,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",12,12,2800.00 SAR,33600.00
+POL-00802,PO-2025-0137,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,67,67,310.00,"20,770.00"
+POL-00803,PO-2025-0137,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,21,21,850.00,17850.00
+POL-00804,PO-2025-0138,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",24,24,1150.00,"SAR 27,600.00"
+POL-00805,PO-2025-0138,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,30,30,4200.00,126000.00
+POL-00806,PO-2025-0138,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),237,237,78.00,18486.00
+POL-00807,PO-2025-0138,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,6,6,"5,200.00",31200.00
+POL-00808,PO-2025-0138,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,20,20,"SAR 1,850.00",37000.00
+POL-00809,PO-2025-0138,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,13,13,650.00,8450.00
+POL-00810,PO-2025-0138,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",66,66,110.00 SAR,7260.00
+POL-00811,PO-2025-0138,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,27,27,1450.00,39150.00
+POL-00812,PO-2025-0139,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,33,33,SAR 145.00,4785.00 SAR
+POL-00813,PO-2025-0139,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,27,27,3600.00,"SAR 97,200.00"
+POL-00814,PO-2025-0139,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",32,32,2800.00,"89,600.00"
+POL-00815,PO-2025-0139,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",55,55,110.00,6050.00
+POL-00816,PO-2025-0139,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,89,89,310.00,27590.00
+POL-00817,PO-2025-0140,SKU-014-054,1000V High Voltage Insulation Tester (Megger),32,32,3400.00,108800.00
+POL-00818,PO-2025-0140,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,66,66,145.00,9570.00
+POL-00819,PO-2025-0140,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,63,63,320.00 SAR,20160.00
+POL-00820,PO-2025-0140,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),258,258,65.00,16770.00
+POL-00821,PO-2025-0140,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,78,78,280.00,"21,840.00"
+POL-00822,PO-2025-0140,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),133,133,85.00 SAR,11305.00
+POL-00823,PO-2025-0140,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,4,4,32000.00,"128,000.00"
+POL-00824,PO-2025-0140,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",152,152,45.00 SAR,6840.00
+POL-00825,PO-2025-0141,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),248,248,65.00,16120.00
+POL-00826,PO-2025-0141,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),392,392,78.00 SAR,"30,576.00"
+POL-00827,PO-2025-0141,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,34,34,SAR 320.00,10880.00
+POL-00828,PO-2025-0141,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,51,51,145.00,7395.00
+POL-00829,PO-2025-0141,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),40,40,520.00,20800.00
+POL-00830,PO-2025-0141,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,38,38,380.00,14440.00
+POL-00831,PO-2025-0141,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),100,100,145.00,14500.00
+POL-00832,PO-2025-0141,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,6,6,8400.00,"SAR 50,400.00"
+POL-00833,PO-2025-0142,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),217,217,SAR 65.00,14105.00
+POL-00834,PO-2025-0142,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,3,3,14500.00,43500.00
+POL-00835,PO-2025-0142,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,30,30,780.00,"23,400.00"
+POL-00836,PO-2025-0142,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",295,295,48.00 SAR,14160.00
+POL-00837,PO-2025-0142,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,86,86,120.00,10320.00
+POL-00838,PO-2025-0143,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),105,105,28.00,2940.00
+POL-00839,PO-2025-0143,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,20,20,1850.00 SAR,"37,000.00"
+POL-00840,PO-2025-0143,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,64,64,185.00,11840.00
+POL-00841,PO-2025-0143,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,29,29,1150.00,33350.00
+POL-00842,PO-2025-0143,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),356,356,38.00,13528.00
+POL-00843,PO-2025-0143,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,2,2,"14,500.00",29000.00
+POL-00844,PO-2025-0143,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,78,78,310.00,24180.00 SAR
+POL-00845,PO-2025-0143,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,21,21,650.00,13650.00
+POL-00846,PO-2025-0144,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,96,96,420.00,40320.00
+POL-00847,PO-2025-0144,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,5,5,5200.00,26000.00
+POL-00848,PO-2025-0144,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,32,32,1150.00,36800.00
+POL-00849,PO-2025-0144,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),209,209,28.00,"SAR 5,852.00"
+POL-00850,PO-2025-0144,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",18,18,1150.00,"SAR 20,700.00"
+POL-00851,PO-2025-0144,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),114,114,65.00,7410.00 SAR
+POL-00852,PO-2025-0145,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,50,50,340.00,"SAR 17,000.00"
+POL-00853,PO-2025-0145,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,23,23,4200.00,96600.00
+POL-00854,PO-2025-0145,SKU-001-003,12-Piece Industrial Combination Wrench Set,30,30,620.00,18600.00
+POL-00855,PO-2025-0145,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,22,22,2100.00,46200.00
+POL-00856,PO-2025-0145,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,6,6,22000.00,132000.00 SAR
+POL-00857,PO-2025-0145,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,27,27,1850.00 SAR,49950.00
+POL-00858,PO-2025-0146,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),213,213,65.00,13845.00
+POL-00859,PO-2025-0146,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),114,114,38.00,4332.00
+POL-00860,PO-2025-0146,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,5,5,18500.00,"SAR 92,500.00"
+POL-00861,PO-2025-0146,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),240,240,32.00,7680.00
+POL-00862,PO-2025-0146,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,24,24,1150.00,27600.00
+POL-00863,PO-2025-0147,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),257,257,48.00,12336.00
+POL-00864,PO-2025-0147,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),239,239,42.00,10038.00 SAR
+POL-00865,PO-2025-0147,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),12,12,1850.00,22200.00
+POL-00866,PO-2025-0147,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,366,366,55.00,20130.00
+POL-00867,PO-2025-0147,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,5,5,18500.00,"92,500.00"
+POL-00868,PO-2025-0147,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),134,134,65.00,"SAR 8,710.00"
+POL-00869,PO-2025-0147,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,3,3,5200.00,15600.00
+POL-00870,PO-2025-0147,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,62,62,SAR 320.00,19840.00
+POL-00871,PO-2025-0148,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",65,65,135.00,8775.00
+POL-00872,PO-2025-0148,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,81,81,165.00 SAR,"13,365.00"
+POL-00873,PO-2025-0148,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,34,34,1150.00,39100.00
+POL-00874,PO-2025-0148,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",44,44,140.00,6160.00
+POL-00875,PO-2025-0148,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,6,6,22000.00,132000.00
+POL-00876,PO-2025-0148,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,130,130,85.00,11050.00
+POL-00877,PO-2025-0148,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,33,33,4200.00,138600.00
+POL-00878,PO-2025-0149,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),187,187,85.00,"15,895.00"
+POL-00879,PO-2025-0149,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,48,48,340.00,16320.00
+POL-00880,PO-2025-0149,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,31,31,185.00,5735.00
+POL-00881,PO-2025-0149,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,53,53,160.00,"SAR 8,480.00"
+POL-00882,PO-2025-0149,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),94,94,420.00,39480.00
+POL-00883,PO-2025-0149,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),36,36,1850.00,66600.00
+POL-00884,PO-2025-0149,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,18,18,2100.00,37800.00
+POL-00885,PO-2025-0149,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),380,380,65.00,"SAR 24,700.00"
+POL-00886,PO-2025-0150,SKU-001-003,12-Piece Industrial Combination Wrench Set,27,27,620.00,16740.00
+POL-00887,PO-2025-0150,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),132,132,65.00,8580.00
+POL-00888,PO-2025-0150,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),348,348,45.00,15660.00
+POL-00889,PO-2025-0150,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,22,22,3600.00,79200.00
+POL-00890,PO-2025-0150,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),364,364,65.00,23660.00
+POL-00891,PO-2025-0150,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),362,362,SAR 38.00,13756.00
+POL-00892,PO-2025-0150,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,5,5,18500.00 SAR,92500.00
+POL-00893,PO-2025-0150,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),361,361,75.00,27075.00
+POL-00894,PO-2025-0151,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,74,74,120.00,8880.00
+POL-00895,PO-2025-0151,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),4,4,"24,000.00",96000.00
+POL-00896,PO-2025-0151,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),351,351,42.00,14742.00
+POL-00897,PO-2025-0151,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,4,4,"SAR 8,200.00","SAR 32,800.00"
+POL-00898,PO-2025-0152,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,39,39,"SAR 2,100.00",81900.00
+POL-00899,PO-2025-0152,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),310,310,42.00,13020.00
+POL-00900,PO-2025-0152,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,92,92,145.00 SAR,13340.00
+POL-00901,PO-2025-0152,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",37,37,140.00 SAR,5180.00
+POL-00902,PO-2025-0152,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,99,99,380.00,37620.00
+POL-00903,PO-2025-0152,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),379,379,45.00,"SAR 17,055.00"
+POL-00904,PO-2025-0153,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),38,38,510.00,19380.00
+POL-00905,PO-2025-0153,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,96,96,420.00 SAR,40320.00 SAR
+POL-00906,PO-2025-0153,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,88,88,310.00,27280.00
+POL-00907,PO-2025-0153,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,2,2,"14,500.00",29000.00 SAR
+POL-00908,PO-2025-0154,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),390,390,78.00 SAR,30420.00
+POL-00909,PO-2025-0154,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,41,41,160.00,6560.00
+POL-00910,PO-2025-0154,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",86,86,110.00,9460.00
+POL-00911,PO-2025-0154,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",51,51,220.00,"11,220.00"
+POL-00912,PO-2025-0154,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,47,47,320.00,"15,040.00"
+POL-00913,PO-2025-0154,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,36,36,320.00,11520.00
+POL-00914,PO-2025-0154,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),204,204,65.00,13260.00 SAR
+POL-00915,PO-2025-0155,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,73,73,145.00 SAR,10585.00 SAR
+POL-00916,PO-2025-0155,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",68,68,110.00,"7,480.00"
+POL-00917,PO-2025-0155,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,21,21,850.00,"17,850.00"
+POL-00918,PO-2025-0155,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,90,90,120.00,10800.00
+POL-00919,PO-2025-0155,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),400,400,38.00,15200.00
+POL-00920,PO-2025-0155,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),41,41,185.00,7585.00
+POL-00921,PO-2025-0156,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),70,70,SAR 185.00,12950.00
+POL-00922,PO-2025-0156,SKU-017-068,Industrial Heavy Microfiber Mop System with Double Bucket,45,45,145.00,6525.00 SAR
+POL-00923,PO-2025-0156,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",65,65,SAR 140.00,9100.00 SAR
+POL-00924,PO-2025-0156,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,57,57,320.00,18240.00
+POL-00925,PO-2025-0156,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),70,70,145.00,"SAR 10,150.00"
+POL-00926,PO-2025-0156,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),45,45,220.00,9900.00
+POL-00927,PO-2025-0156,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",160,160,55.00,"8,800.00"
+POL-00928,PO-2025-0156,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,71,71,160.00 SAR,11360.00
+POL-00929,PO-2025-0157,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),16,16,1850.00,29600.00
+POL-00930,PO-2025-0157,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",170,170,55.00,9350.00
+POL-00931,PO-2025-0157,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),17,17,1250.00,21250.00
+POL-00932,PO-2025-0157,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),146,146,65.00,"9,490.00"
+POL-00933,PO-2025-0157,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),184,184,38.00,6992.00
+POL-00934,PO-2025-0158,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),251,251,85.00,21335.00
+POL-00935,PO-2025-0158,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",214,214,48.00,"10,272.00"
+POL-00936,PO-2025-0158,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,36,36,780.00,"SAR 28,080.00"
+POL-00937,PO-2025-0158,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),35,35,SAR 145.00,5075.00
+POL-00938,PO-2025-0158,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,28,28,1150.00,32200.00
+POL-00939,PO-2025-0158,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,34,34,2200.00 SAR,"SAR 74,800.00"
+POL-00940,PO-2025-0158,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,83,83,320.00 SAR,"26,560.00"
+POL-00941,PO-2025-0159,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),41,41,115.00,"SAR 4,715.00"
+POL-00942,PO-2025-0159,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,362,362,14.50 SAR,5249.00
+POL-00943,PO-2025-0159,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,3,3,14500.00,43500.00
+POL-00944,PO-2025-0159,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),95,95,185.00,17575.00
+POL-00945,PO-2025-0159,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",42,42,220.00,9240.00
+POL-00946,PO-2025-0159,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",248,248,45.00,11160.00
+POL-00947,PO-2025-0160,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),341,341,65.00 SAR,22165.00
+POL-00948,PO-2025-0160,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),138,138,28.00,3864.00
+POL-00949,PO-2025-0160,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,3,3,5200.00,15600.00
+POL-00950,PO-2025-0160,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,4,4,9200.00,36800.00
+POL-00951,PO-2025-0160,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),32,32,510.00,16320.00
+POL-00952,PO-2025-0160,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),49,49,145.00,7105.00
+POL-00953,PO-2025-0161,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,22,22,"SAR 3,600.00","SAR 79,200.00"
+POL-00954,PO-2025-0161,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,73,73,145.00,10585.00
+POL-00955,PO-2025-0161,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),377,377,32.00,12064.00
+POL-00956,PO-2025-0161,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),220,220,45.00,"9,900.00"
+POL-00957,PO-2025-0161,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,283,283,85.00,24055.00
+POL-00958,PO-2025-0161,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),37,37,420.00,15540.00
+POL-00959,PO-2025-0161,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,52,52,420.00,21840.00
+POL-00960,PO-2025-0162,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,5,5,8200.00,41000.00
+POL-00961,PO-2025-0162,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),10,10,510.00,5100.00
+POL-00962,PO-2025-0162,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,4,4,16500.00,66000.00
+POL-00963,PO-2025-0162,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,4,4,"SAR 22,000.00",88000.00
+POL-00964,PO-2025-0162,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),12,12,1250.00,15000.00
+POL-00965,PO-2025-0163,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),71,71,145.00,10295.00 SAR
+POL-00966,PO-2025-0163,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,76,76,145.00,11020.00 SAR
+POL-00967,PO-2025-0163,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),40,40,1250.00,50000.00 SAR
+POL-00968,PO-2025-0163,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),72,72,420.00,30240.00
+POL-00969,PO-2025-0164,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,39,39,"SAR 1,150.00","SAR 44,850.00"
+POL-00970,PO-2025-0164,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),187,187,48.00,8976.00
+POL-00971,PO-2025-0164,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,3,3,5200.00,15600.00
+POL-00972,PO-2025-0164,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",81,81,135.00,10935.00
+POL-00973,PO-2025-0164,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),32,32,520.00,16640.00
+POL-00974,PO-2026-0165,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",73,73,280.00,20440.00
+POL-00975,PO-2026-0165,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),30,30,185.00,"5,550.00"
+POL-00976,PO-2026-0165,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,32,32,"1,150.00",36800.00 SAR
+POL-00977,PO-2026-0165,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),84,84,115.00,"9,660.00"
+POL-00978,PO-2026-0165,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,44,44,480.00,21120.00
+POL-00979,PO-2026-0166,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),234,234,28.00,6552.00
+POL-00980,PO-2026-0166,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",66,66,135.00,8910.00
+POL-00981,PO-2026-0166,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,25,25,650.00,"SAR 16,250.00"
+POL-00982,PO-2026-0166,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),18,18,1250.00,22500.00
+POL-00983,PO-2026-0166,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,19,19,3400.00,64600.00
+POL-00984,PO-2026-0166,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",74,74,280.00,"SAR 20,720.00"
+POL-00985,PO-2026-0167,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,6,6,16000.00,96000.00
+POL-00986,PO-2026-0167,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),144,144,78.00,11232.00 SAR
+POL-00987,PO-2026-0167,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",89,89,140.00 SAR,"SAR 12,460.00"
+POL-00988,PO-2026-0167,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,2,2,38000.00,"SAR 76,000.00"
+POL-00989,PO-2026-0167,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),54,54,145.00,7830.00
+POL-00990,PO-2026-0167,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),5,5,24000.00,"120,000.00"
+POL-00991,PO-2026-0168,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,48,48,320.00,"SAR 15,360.00"
+POL-00992,PO-2026-0168,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,311,311,55.00,17105.00
+POL-00993,PO-2026-0168,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),361,361,95.00 SAR,34295.00
+POL-00994,PO-2026-0168,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),30,30,145.00,"SAR 4,350.00"
+POL-00995,PO-2026-0168,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,20,20,4200.00 SAR,"SAR 84,000.00"
+POL-00996,PO-2026-0169,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),383,383,28.00,10724.00
+POL-00997,PO-2026-0169,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),211,211,85.00 SAR,"17,935.00"
+POL-00998,PO-2026-0169,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,342,342,85.00,29070.00
+POL-00999,PO-2026-0169,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),307,307,42.00 SAR,12894.00 SAR
+POL-01000,PO-2026-0170,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,33,33,3400.00 SAR,"112,200.00"
+POL-01001,PO-2026-0170,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,90,90,420.00,37800.00 SAR
+POL-01002,PO-2026-0170,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",198,198,45.00,8910.00
+POL-01003,PO-2026-0170,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,10,10,850.00,8500.00
+POL-01004,PO-2026-0170,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),356,356,28.00,9968.00
+POL-01005,PO-2026-0170,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",31,31,280.00,"SAR 8,680.00"
+POL-01006,PO-2026-0170,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),391,391,42.00,16422.00
+POL-01007,PO-2026-0170,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),124,124,95.00,11780.00 SAR
+POL-01008,PO-2026-0171,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",250,250,48.00 SAR,12000.00
+POL-01009,PO-2026-0171,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,215,215,35.00,7525.00
+POL-01010,PO-2026-0171,SKU-014-054,1000V High Voltage Insulation Tester (Megger),23,23,"3,400.00","SAR 78,200.00"
+POL-01011,PO-2026-0171,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,100,100,160.00,16000.00
+POL-01012,PO-2026-0171,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),105,105,28.00,2940.00
+POL-01013,PO-2026-0171,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),236,236,65.00,15340.00 SAR
+POL-01014,PO-2026-0171,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,56,56,340.00,19040.00 SAR
+POL-01015,PO-2026-0172,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),271,271,65.00,17615.00
+POL-01016,PO-2026-0172,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),40,40,1850.00 SAR,74000.00
+POL-01017,PO-2026-0172,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),43,43,220.00,9460.00
+POL-01018,PO-2026-0172,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,71,71,160.00,11360.00
+POL-01019,PO-2026-0172,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,176,176,85.00,"14,960.00"
+POL-01020,PO-2026-0172,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,39,39,320.00,12480.00
+POL-01021,PO-2026-0172,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),80,80,145.00,"SAR 11,600.00"
+POL-01022,PO-2026-0173,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),144,144,14.00,2016.00
+POL-01023,PO-2026-0173,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,97,97,240.00,23280.00
+POL-01024,PO-2026-0173,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,39,39,"2,100.00",81900.00
+POL-01025,PO-2026-0173,SKU-001-003,12-Piece Industrial Combination Wrench Set,26,26,620.00 SAR,16120.00
+POL-01026,PO-2026-0173,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,33,33,4200.00,138600.00
+POL-01027,PO-2026-0173,SKU-018-072,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,21,21,3400.00,71400.00
+POL-01028,PO-2026-0174,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",148,148,48.00,7104.00
+POL-01029,PO-2026-0174,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),214,214,65.00,"13,910.00"
+POL-01030,PO-2026-0174,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,2,2,11500.00 SAR,23000.00
+POL-01031,PO-2026-0174,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),5,5,"SAR 24,000.00",120000.00 SAR
+POL-01032,PO-2026-0174,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,20,20,"SAR 1,450.00",29000.00
+POL-01033,PO-2026-0174,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),93,93,SAR 145.00,13485.00
+POL-01034,PO-2026-0174,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,10,10,850.00,8500.00
+POL-01035,PO-2026-0174,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),299,299,95.00,"28,405.00"
+POL-01036,PO-2026-0175,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),93,93,SAR 420.00,39060.00
+POL-01037,PO-2026-0175,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,5,5,14500.00,72500.00
+POL-01038,PO-2026-0175,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,26,26,1150.00,29900.00
+POL-01039,PO-2026-0175,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),45,45,145.00,6525.00
+POL-01040,PO-2026-0175,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),5,5,24000.00,120000.00
+POL-01041,PO-2026-0175,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,33,33,650.00 SAR,21450.00
+POL-01042,PO-2026-0175,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",88,88,280.00,24640.00
+POL-01043,PO-2026-0176,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",78,78,140.00,10920.00 SAR
+POL-01044,PO-2026-0176,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),35,35,420.00,14700.00
+POL-01045,PO-2026-0176,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,15,15,850.00,12750.00
+POL-01046,PO-2026-0176,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,5,5,32000.00,160000.00
+POL-01047,PO-2026-0176,SKU-014-054,1000V High Voltage Insulation Tester (Megger),31,31,3400.00,105400.00
+POL-01048,PO-2026-0177,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),343,343,42.00,14406.00
+POL-01049,PO-2026-0177,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,54,54,SAR 160.00,8640.00
+POL-01050,PO-2026-0177,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,211,211,SAR 42.00,"SAR 8,862.00"
+POL-01051,PO-2026-0177,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,30,30,650.00 SAR,19500.00
+POL-01052,PO-2026-0177,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,16,16,1850.00,29600.00 SAR
+POL-01053,PO-2026-0177,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,88,88,340.00,29920.00
+POL-01054,PO-2026-0178,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,41,41,320.00 SAR,13120.00
+POL-01055,PO-2026-0178,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),13,13,1250.00,16250.00 SAR
+POL-01056,PO-2026-0178,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,36,36,2200.00,79200.00
+POL-01057,PO-2026-0178,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),26,26,510.00,13260.00
+POL-01058,PO-2026-0178,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,220,220,42.00,9240.00
+POL-01059,PO-2026-0179,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,33,33,850.00,"28,050.00"
+POL-01060,PO-2026-0179,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),38,38,1250.00,47500.00
+POL-01061,PO-2026-0179,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,69,69,480.00,"SAR 33,120.00"
+POL-01062,PO-2026-0179,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,44,44,380.00,16720.00
+POL-01063,PO-2026-0180,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,55,55,380.00,20900.00
+POL-01064,PO-2026-0180,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),40,40,SAR 185.00,7400.00
+POL-01065,PO-2026-0180,SKU-016-062,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",332,332,55.00,"SAR 18,260.00"
+POL-01066,PO-2026-0180,SKU-001-003,12-Piece Industrial Combination Wrench Set,17,17,620.00,10540.00
+POL-01067,PO-2026-0180,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),314,314,38.00,11932.00 SAR
+POL-01068,PO-2026-0180,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,34,34,1850.00,62900.00
+POL-01069,PO-2026-0180,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,91,91,310.00,28210.00
+POL-01070,PO-2026-0181,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,23,23,3600.00,"SAR 82,800.00"
+POL-01071,PO-2026-0181,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,4,4,8400.00,33600.00
+POL-01072,PO-2026-0181,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),157,157,65.00,10205.00
+POL-01073,PO-2026-0181,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),325,325,SAR 28.00,9100.00
+POL-01074,PO-2026-0181,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),258,258,45.00,11610.00
+POL-01075,PO-2026-0182,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),31,31,SAR 520.00,16120.00
+POL-01076,PO-2026-0182,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),189,189,32.00,6048.00
+POL-01077,PO-2026-0182,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,79,79,SAR 320.00,25280.00
+POL-01078,PO-2026-0182,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,79,79,280.00,22120.00
+POL-01079,PO-2026-0183,SKU-014-054,1000V High Voltage Insulation Tester (Megger),38,38,3400.00,129200.00
+POL-01080,PO-2026-0183,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),84,84,145.00,12180.00
+POL-01081,PO-2026-0183,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),346,346,SAR 14.00,4844.00
+POL-01082,PO-2026-0183,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",12,12,2800.00,"SAR 33,600.00"
+POL-01083,PO-2026-0183,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),40,40,510.00 SAR,20400.00
+POL-01084,PO-2026-0184,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),150,150,65.00,9750.00
+POL-01085,PO-2026-0184,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",28,28,2800.00,78400.00
+POL-01086,PO-2026-0184,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,26,26,"1,150.00",29900.00
+POL-01087,PO-2026-0184,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,4,4,"SAR 8,200.00","SAR 32,800.00"
+POL-01088,PO-2026-0184,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,2,2,18500.00 SAR,"SAR 37,000.00"
+POL-01089,PO-2026-0185,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),105,105,38.00,"SAR 3,990.00"
+POL-01090,PO-2026-0185,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,11,11,2100.00 SAR,23100.00
+POL-01091,PO-2026-0185,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,4,4,18500.00,74000.00
+POL-01092,PO-2026-0185,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,5,5,9200.00 SAR,"46,000.00"
+POL-01093,PO-2026-0185,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),158,158,65.00,10270.00
+POL-01094,PO-2026-0185,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,100,100,320.00,32000.00
+POL-01095,PO-2026-0185,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,4,4,14500.00,58000.00
+POL-01096,PO-2026-0185,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,6,6,16500.00,"SAR 99,000.00"
+POL-01097,PO-2026-0186,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,5,5,"SAR 38,000.00",190000.00
+POL-01098,PO-2026-0186,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,4,4,8400.00,33600.00
+POL-01099,PO-2026-0186,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,4,4,"SAR 16,500.00",66000.00
+POL-01100,PO-2026-0186,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),107,107,95.00,10165.00
+POL-01101,PO-2026-0186,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,3,3,14500.00,43500.00
+POL-01102,PO-2026-0186,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),74,74,185.00 SAR,13690.00
+POL-01103,PO-2026-0186,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),3,3,24000.00,72000.00
+POL-01104,PO-2026-0187,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",13,13,1150.00,14950.00 SAR
+POL-01105,PO-2026-0187,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),123,123,95.00,"SAR 11,685.00"
+POL-01106,PO-2026-0187,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,4,4,5200.00 SAR,"20,800.00"
+POL-01107,PO-2026-0187,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",25,25,2800.00,70000.00
+POL-01108,PO-2026-0187,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,11,11,850.00,9350.00
+POL-01109,PO-2026-0187,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),97,97,185.00 SAR,17945.00
+POL-01110,PO-2026-0187,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,5,5,8400.00,42000.00
+POL-01111,PO-2026-0188,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",154,154,45.00,6930.00 SAR
+POL-01112,PO-2026-0188,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",80,80,110.00,8800.00
+POL-01113,PO-2026-0188,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,15,15,2200.00,"SAR 33,000.00"
+POL-01114,PO-2026-0188,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),3,3,24000.00,72000.00
+POL-01115,PO-2026-0188,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,79,79,380.00,"30,020.00"
+POL-01116,PO-2026-0188,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,3,3,32000.00,96000.00
+POL-01117,PO-2026-0188,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,66,66,120.00,7920.00
+POL-01118,PO-2026-0189,SKU-015-058,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),68,68,145.00,9860.00
+POL-01119,PO-2026-0189,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),73,73,480.00,35040.00
+POL-01120,PO-2026-0189,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),63,63,SAR 185.00,11655.00 SAR
+POL-01121,PO-2026-0189,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,46,46,340.00,15640.00
+POL-01122,PO-2026-0190,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,62,62,320.00,19840.00
+POL-01123,PO-2026-0190,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),59,59,145.00,8555.00
+POL-01124,PO-2026-0190,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),267,267,42.00,11214.00
+POL-01125,PO-2026-0190,SKU-011-044,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",143,143,45.00,6435.00
+POL-01126,PO-2026-0190,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,39,39,1450.00,56550.00 SAR
+POL-01127,PO-2026-0191,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",49,49,220.00,10780.00
+POL-01128,PO-2026-0191,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,35,35,1850.00,"SAR 64,750.00"
+POL-01129,PO-2026-0191,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),40,40,SAR 115.00,4600.00
+POL-01130,PO-2026-0191,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),81,81,480.00,38880.00 SAR
+POL-01131,PO-2026-0191,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),99,99,SAR 220.00,21780.00
+POL-01132,PO-2026-0191,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),198,198,75.00,14850.00
+POL-01133,PO-2026-0192,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,128,128,SAR 42.00,"SAR 5,376.00"
+POL-01134,PO-2026-0192,SKU-014-056,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",17,17,1150.00,19550.00
+POL-01135,PO-2026-0192,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,39,39,780.00,30420.00
+POL-01136,PO-2026-0192,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),266,266,65.00,17290.00
+POL-01137,PO-2026-0192,SKU-001-003,12-Piece Industrial Combination Wrench Set,36,36,620.00,22320.00
+POL-01138,PO-2026-0192,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,53,53,310.00,16430.00
+POL-01139,PO-2026-0192,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),66,66,185.00,12210.00
+POL-01140,PO-2026-0192,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),344,344,85.00,29240.00
+POL-01141,PO-2026-0193,SKU-012-046,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,5,5,16500.00,82500.00
+POL-01142,PO-2026-0193,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",88,88,110.00,9680.00
+POL-01143,PO-2026-0193,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,77,77,420.00,32340.00
+POL-01144,PO-2026-0193,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,5,5,18500.00 SAR,92500.00
+POL-01145,PO-2026-0194,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),202,202,32.00,6464.00
+POL-01146,PO-2026-0194,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),168,168,95.00,15960.00 SAR
+POL-01147,PO-2026-0194,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),116,116,65.00,7540.00
+POL-01148,PO-2026-0194,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,56,56,320.00,"SAR 17,920.00"
+POL-01149,PO-2026-0194,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),37,37,185.00,6845.00
+POL-01150,PO-2026-0194,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,320,320,42.00,13440.00
+POL-01151,PO-2026-0194,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",77,77,110.00,"8,470.00"
+POL-01152,PO-2026-0194,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,64,64,320.00 SAR,20480.00
+POL-01153,PO-2026-0195,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,52,52,340.00,17680.00
+POL-01154,PO-2026-0195,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",11,11,2800.00,"30,800.00"
+POL-01155,PO-2026-0195,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),236,236,65.00,"SAR 15,340.00"
+POL-01156,PO-2026-0195,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,4,4,5200.00,"20,800.00"
+POL-01157,PO-2026-0195,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,61,61,SAR 120.00,7320.00
+POL-01158,PO-2026-0196,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),32,32,480.00,15360.00 SAR
+POL-01159,PO-2026-0196,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,116,116,42.00,4872.00
+POL-01160,PO-2026-0196,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,41,41,310.00,"SAR 12,710.00"
+POL-01161,PO-2026-0196,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),38,38,1250.00,47500.00
+POL-01162,PO-2026-0196,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",50,50,220.00,11000.00
+POL-01163,PO-2026-0196,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",40,40,140.00 SAR,5600.00
+POL-01164,PO-2026-0196,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),193,193,75.00,14475.00
+POL-01165,PO-2026-0196,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),40,40,510.00,20400.00
+POL-01166,PO-2026-0197,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,72,72,185.00,13320.00
+POL-01167,PO-2026-0197,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,59,59,SAR 320.00,18880.00
+POL-01168,PO-2026-0197,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),177,177,42.00,7434.00
+POL-01169,PO-2026-0197,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),380,380,28.00,10640.00 SAR
+POL-01170,PO-2026-0198,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),87,87,220.00,19140.00
+POL-01171,PO-2026-0198,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,23,23,2200.00,50600.00
+POL-01172,PO-2026-0198,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,12,12,2100.00,25200.00 SAR
+POL-01173,PO-2026-0198,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,14,14,4200.00,58800.00
+POL-01174,PO-2026-0199,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,2,2,32000.00,64000.00
+POL-01175,PO-2026-0199,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),45,45,220.00,9900.00 SAR
+POL-01176,PO-2026-0199,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",64,64,220.00,"14,080.00"
+POL-01177,PO-2026-0199,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,79,79,380.00,30020.00
+POL-01178,PO-2026-0199,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,188,188,55.00 SAR,10340.00
+POL-01179,PO-2026-0199,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),35,35,480.00,16800.00
+POL-01180,PO-2026-0200,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,37,37,850.00,31450.00
+POL-01181,PO-2026-0200,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,396,396,42.00 SAR,16632.00
+POL-01182,PO-2026-0200,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,3,3,9200.00 SAR,"SAR 27,600.00"
+POL-01183,PO-2026-0200,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",98,98,140.00,13720.00
+POL-01184,PO-2026-0200,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),72,72,115.00,8280.00
+POL-01185,PO-2026-0201,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,70,70,420.00,29400.00
+POL-01186,PO-2026-0201,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,40,40,1850.00 SAR,"SAR 74,000.00"
+POL-01187,PO-2026-0201,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,5,5,"14,500.00",72500.00
+POL-01188,PO-2026-0201,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),341,341,SAR 65.00,22165.00
+POL-01189,PO-2026-0201,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,178,178,14.50,2581.00 SAR
+POL-01190,PO-2026-0201,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,43,43,SAR 160.00,6880.00
+POL-01191,PO-2026-0201,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),107,107,95.00 SAR,10165.00
+POL-01192,PO-2026-0201,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",100,100,135.00,13500.00
+POL-01193,PO-2026-0202,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,6,6,18500.00,111000.00
+POL-01194,PO-2026-0202,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),273,273,28.00,7644.00
+POL-01195,PO-2026-0202,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",76,76,140.00,10640.00
+POL-01196,PO-2026-0202,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),14,14,520.00,7280.00
+POL-01197,PO-2026-0203,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,27,27,2100.00,"SAR 56,700.00"
+POL-01198,PO-2026-0203,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,30,30,650.00,19500.00
+POL-01199,PO-2026-0203,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,71,71,120.00,8520.00
+POL-01200,PO-2026-0203,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,63,63,320.00 SAR,20160.00
+POL-01201,PO-2026-0204,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),151,151,38.00,5738.00
+POL-01202,PO-2026-0204,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,44,44,420.00,"18,480.00"
+POL-01203,PO-2026-0204,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,80,80,165.00,13200.00
+POL-01204,PO-2026-0204,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",27,27,2800.00,75600.00 SAR
+POL-01205,PO-2026-0204,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),235,235,85.00,19975.00 SAR
+POL-01206,PO-2026-0204,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),245,245,65.00 SAR,"SAR 15,925.00"
+POL-01207,PO-2026-0204,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),279,279,45.00 SAR,12555.00
+POL-01208,PO-2026-0205,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,6,6,16000.00 SAR,96000.00
+POL-01209,PO-2026-0205,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,34,34,650.00 SAR,22100.00
+POL-01210,PO-2026-0205,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,54,54,120.00,6480.00
+POL-01211,PO-2026-0205,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),18,18,520.00,9360.00
+POL-01212,PO-2026-0206,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,2,2,14500.00,29000.00
+POL-01213,PO-2026-0206,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",101,101,48.00,4848.00
+POL-01214,PO-2026-0206,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),350,350,78.00,27300.00
+POL-01215,PO-2026-0206,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,2,2,"SAR 11,500.00",23000.00
+POL-01216,PO-2026-0206,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),12,12,1250.00 SAR,15000.00 SAR
+POL-01217,PO-2026-0206,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,4,4,16000.00,"SAR 64,000.00"
+POL-01218,PO-2026-0206,SKU-003-009,High-Performance Structural Epoxy Anchor Resin 500ml,91,91,145.00,"SAR 13,195.00"
+POL-01219,PO-2026-0206,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),379,379,65.00,"24,635.00"
+POL-01220,PO-2026-0207,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,12,12,2100.00 SAR,25200.00
+POL-01221,PO-2026-0207,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,26,26,"1,450.00",37700.00 SAR
+POL-01222,PO-2026-0207,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,10,10,1850.00,18500.00
+POL-01223,PO-2026-0207,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,4,4,11500.00,46000.00
+POL-01224,PO-2026-0208,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,4,4,18500.00,74000.00
+POL-01225,PO-2026-0208,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,48,48,165.00 SAR,7920.00
+POL-01226,PO-2026-0208,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,2,2,"22,000.00",44000.00
+POL-01227,PO-2026-0208,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),35,35,420.00,14700.00
+POL-01228,PO-2026-0209,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,78,78,480.00,37440.00
+POL-01229,PO-2026-0209,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",66,66,220.00,"SAR 14,520.00"
+POL-01230,PO-2026-0209,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),13,13,1250.00 SAR,16250.00
+POL-01231,PO-2026-0209,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),286,286,95.00,"SAR 27,170.00"
+POL-01232,PO-2026-0209,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),164,164,42.00,6888.00
+POL-01233,PO-2026-0210,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,14,14,650.00,9100.00 SAR
+POL-01234,PO-2026-0210,SKU-008-030,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",37,37,135.00 SAR,4995.00
+POL-01235,PO-2026-0210,SKU-013-050,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),37,37,SAR 420.00,15540.00
+POL-01236,PO-2026-0210,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,2,2,9200.00,18400.00
+POL-01237,PO-2026-0211,SKU-008-029,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",276,276,48.00,"13,248.00"
+POL-01238,PO-2026-0211,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",57,57,110.00,"6,270.00"
+POL-01239,PO-2026-0211,SKU-016-064,Industrial Overhead Hydraulic Door Closer Size 1-6,93,93,340.00 SAR,31620.00
+POL-01240,PO-2026-0211,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,42,42,320.00,13440.00
+POL-01241,PO-2026-0211,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),106,106,SAR 42.00,4452.00 SAR
+POL-01242,PO-2026-0211,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),149,149,85.00,"SAR 12,665.00"
+POL-01243,PO-2026-0212,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),37,37,145.00,"5,365.00"
+POL-01244,PO-2026-0212,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,242,242,35.00,8470.00
+POL-01245,PO-2026-0212,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,4,4,14500.00,58000.00
+POL-01246,PO-2026-0212,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,14,14,850.00 SAR,"11,900.00"
+POL-01247,PO-2026-0212,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,6,6,22000.00,132000.00
+POL-01248,PO-2026-0212,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,3,3,32000.00,"96,000.00"
+POL-01249,PO-2026-0212,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,30,30,"1,850.00",55500.00 SAR
+POL-01250,PO-2026-0213,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,27,27,1450.00 SAR,"SAR 39,150.00"
+POL-01251,PO-2026-0213,SKU-001-001,26mm SDS-Plus Rotary Hammer Drill 800W,44,44,480.00,21120.00
+POL-01252,PO-2026-0213,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),367,367,42.00,15414.00
+POL-01253,PO-2026-0213,SKU-005-020,Full Body Safety Harness with Twin Shock Absorbing Lanyard,84,84,240.00 SAR,20160.00
+POL-01254,PO-2026-0213,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",29,29,2800.00,81200.00 SAR
+POL-01255,PO-2026-0213,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,20,20,"1,150.00",23000.00
+POL-01256,PO-2026-0213,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),205,205,95.00,19475.00
+POL-01257,PO-2026-0213,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),301,301,65.00,19565.00
+POL-01258,PO-2026-0214,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,21,21,780.00,16380.00
+POL-01259,PO-2026-0214,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,38,38,1150.00,43700.00
+POL-01260,PO-2026-0214,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,5,5,38000.00,190000.00
+POL-01261,PO-2026-0214,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,5,5,9200.00,46000.00
+POL-01262,PO-2026-0214,SKU-021-081,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),393,393,SAR 65.00,25545.00
+POL-01263,PO-2026-0215,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,2,2,18500.00,37000.00
+POL-01264,PO-2026-0215,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,93,93,160.00,14880.00
+POL-01265,PO-2026-0215,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",36,36,2800.00,100800.00
+POL-01266,PO-2026-0215,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,24,24,2100.00,"50,400.00"
+POL-01267,PO-2026-0215,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),165,165,95.00,15675.00
+POL-01268,PO-2026-0215,SKU-005-017,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,263,263,35.00,9205.00
+POL-01269,PO-2026-0215,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),348,348,85.00,"SAR 29,580.00"
+POL-01270,PO-2026-0216,SKU-002-008,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,58,58,280.00 SAR,16240.00
+POL-01271,PO-2026-0216,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),268,268,95.00,"SAR 25,460.00"
+POL-01272,PO-2026-0216,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),49,49,480.00,23520.00
+POL-01273,PO-2026-0216,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),328,328,95.00,31160.00
+POL-01274,PO-2026-0216,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),73,73,185.00 SAR,"SAR 13,505.00"
+POL-01275,PO-2026-0216,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,11,11,2100.00,"SAR 23,100.00"
+POL-01276,PO-2026-0216,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,25,25,"3,600.00",90000.00
+POL-01277,PO-2026-0216,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,24,24,"1,150.00",27600.00
+POL-01278,PO-2026-0217,SKU-001-003,12-Piece Industrial Combination Wrench Set,13,13,SAR 620.00,8060.00
+POL-01279,PO-2026-0217,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,20,20,4200.00,84000.00
+POL-01280,PO-2026-0217,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,395,395,14.50 SAR,5727.50
+POL-01281,PO-2026-0217,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,5,5,14500.00,72500.00
+POL-01282,PO-2026-0217,SKU-007-028,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),64,64,185.00,11840.00
+POL-01283,PO-2026-0217,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,40,40,650.00,26000.00
+POL-01284,PO-2026-0218,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,14,14,850.00,11900.00 SAR
+POL-01285,PO-2026-0218,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,38,38,650.00,24700.00
+POL-01286,PO-2026-0218,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,383,383,42.00,16086.00
+POL-01287,PO-2026-0218,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),33,33,145.00 SAR,"4,785.00"
+POL-01288,PO-2026-0219,SKU-013-049,Airless Protective Coating Spray Unit 50:1 Pneumatic,5,5,9200.00,46000.00
+POL-01289,PO-2026-0219,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",49,49,280.00,13720.00 SAR
+POL-01290,PO-2026-0219,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,31,31,1850.00,57350.00
+POL-01291,PO-2026-0219,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,23,23,3600.00 SAR,82800.00
+POL-01292,PO-2026-0219,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,26,26,2100.00,"54,600.00"
+POL-01293,PO-2026-0220,SKU-012-048,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,34,34,3600.00,122400.00 SAR
+POL-01294,PO-2026-0220,SKU-004-014,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,44,44,165.00,7260.00
+POL-01295,PO-2026-0220,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",23,23,2800.00,"SAR 64,400.00"
+POL-01296,PO-2026-0220,SKU-021-083,Heavy Duty 2-Ring Project Document Box File (Pack of 10),335,335,42.00,14070.00
+POL-01297,PO-2026-0221,SKU-014-053,Fluke 87V Industrial True-RMS Digital Multimeter,17,17,2100.00,"35,700.00"
+POL-01298,PO-2026-0221,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,17,17,650.00 SAR,11050.00
+POL-01299,PO-2026-0221,SKU-003-012,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),84,84,220.00,18480.00
+POL-01300,PO-2026-0221,SKU-015-057,Loctite 270 High-Strength Threadlocking Compound (50ml),394,394,75.00,29550.00
+POL-01301,PO-2026-0221,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),31,31,520.00,16120.00
+POL-01302,PO-2026-0222,SKU-013-051,Hardtop AX Polyurethane Gloss Finish White (20L Drum),20,20,510.00,10200.00
+POL-01303,PO-2026-0222,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),36,36,"1,250.00",45000.00
+POL-01304,PO-2026-0222,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),99,99,480.00,47520.00
+POL-01305,PO-2026-0222,SKU-005-018,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,57,57,320.00,18240.00 SAR
+POL-01306,PO-2026-0222,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",66,66,140.00,9240.00
+POL-01307,PO-2026-0222,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,37,37,850.00 SAR,31450.00
+POL-01308,PO-2026-0222,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",14,14,2800.00,39200.00
+POL-01309,PO-2026-0222,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),354,354,48.00,16992.00
+POL-01310,PO-2026-0223,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,16,16,2200.00,35200.00
+POL-01311,PO-2026-0223,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,5,5,11500.00,57500.00
+POL-01312,PO-2026-0223,SKU-014-054,1000V High Voltage Insulation Tester (Megger),38,38,3400.00 SAR,129200.00
+POL-01313,PO-2026-0223,SKU-002-005,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),177,177,SAR 95.00,16815.00
+POL-01314,PO-2026-0223,SKU-006-021,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),296,296,65.00,19240.00
+POL-01315,PO-2026-0224,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,29,29,850.00,"24,650.00"
+POL-01316,PO-2026-0224,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),160,160,78.00,12480.00
+POL-01317,PO-2026-0224,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,99,99,120.00,"SAR 11,880.00"
+POL-01318,PO-2026-0224,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),362,362,65.00,"23,530.00"
+POL-01319,PO-2026-0224,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",64,64,110.00,7040.00
+POL-01320,PO-2026-0224,SKU-009-034,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,92,92,310.00,28520.00
+POL-01321,PO-2026-0224,SKU-006-022,ER70S-6 Solid MIG Welding Wire Spool (15kg),97,97,145.00,"SAR 14,065.00"
+POL-01322,PO-2026-0224,SKU-009-033,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,21,21,"SAR 2,200.00",46200.00
+POL-01323,PO-2026-0225,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,14,14,650.00,9100.00
+POL-01324,PO-2026-0225,SKU-007-025,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",78,78,140.00,10920.00
+POL-01325,PO-2026-0225,SKU-020-078,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,6,6,"38,000.00",228000.00
+POL-01326,PO-2026-0225,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,3,3,22000.00,66000.00
+POL-01327,PO-2026-0225,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,13,13,650.00,8450.00
+POL-01328,PO-2026-0225,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,2,2,"16,000.00",32000.00
+POL-01329,PO-2026-0225,SKU-007-026,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",73,73,220.00,16060.00
+POL-01330,PO-2026-0225,SKU-006-024,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,42,42,420.00,17640.00
+POL-01331,PO-2026-0226,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),310,310,42.00 SAR,13020.00
+POL-01332,PO-2026-0226,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,50,50,120.00,6000.00
+POL-01333,PO-2026-0226,SKU-012-045,Professional Cold Water High Pressure Washer 250 Bar Diesel,2,2,8400.00,16800.00
+POL-01334,PO-2026-0226,SKU-005-019,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,64,64,185.00,"SAR 11,840.00"
+POL-01335,PO-2026-0226,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),234,234,32.00 SAR,7488.00
+POL-01336,PO-2026-0227,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,262,262,85.00,22270.00 SAR
+POL-01337,PO-2026-0227,SKU-020-079,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,6,6,18500.00,111000.00
+POL-01338,PO-2026-0227,SKU-019-075,20ft Prefabricated Camp Ablution / Restroom Toilet Module,5,5,22000.00,110000.00
+POL-01339,PO-2026-0227,SKU-019-074,40ft Heavy Duty Modular Site Management Office Complex,4,4,32000.00,128000.00
+POL-01340,PO-2026-0227,SKU-022-087,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),231,231,45.00 SAR,10395.00
+POL-01341,PO-2026-0228,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,64,64,SAR 160.00,"10,240.00"
+POL-01342,PO-2026-0228,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),48,48,SAR 480.00,23040.00
+POL-01343,PO-2026-0228,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,3,3,11500.00,34500.00
+POL-01344,PO-2026-0228,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),212,212,28.00,5936.00
+POL-01345,PO-2026-0228,SKU-017-065,Heavy-Duty Industrial Solvent Degreaser (20L Drum),79,79,185.00,14615.00
+POL-01346,PO-2026-0228,SKU-014-054,1000V High Voltage Insulation Tester (Megger),13,13,3400.00,44200.00 SAR
+POL-01347,PO-2026-0229,SKU-010-039,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,4,4,14500.00,58000.00
+POL-01348,PO-2026-0229,SKU-019-076,20ft Heavy Steel ISO Secure Tool Storage Container,3,3,11500.00,34500.00 SAR
+POL-01349,PO-2026-0229,SKU-011-041,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,33,33,850.00,"28,050.00"
+POL-01350,PO-2026-0229,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,69,69,320.00,22080.00
+POL-01351,PO-2026-0229,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),388,388,42.00 SAR,16296.00
+POL-01352,PO-2026-0229,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),227,227,65.00,14755.00
+POL-01353,PO-2026-0229,SKU-007-027,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),79,79,115.00,9085.00 SAR
+POL-01354,PO-2026-0230,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,4,4,8200.00,32800.00
+POL-01355,PO-2026-0230,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),28,28,520.00,14560.00
+POL-01356,PO-2026-0230,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",23,23,"SAR 2,800.00",64400.00
+POL-01357,PO-2026-0230,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),19,19,"1,250.00",23750.00
+POL-01358,PO-2026-0230,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,361,361,14.50 SAR,5234.50
+POL-01359,PO-2026-0230,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),283,283,38.00 SAR,10754.00
+POL-01360,PO-2026-0230,SKU-008-031,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",48,48,280.00 SAR,"SAR 13,440.00"
+POL-01361,PO-2026-0231,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,29,29,1450.00,42050.00
+POL-01362,PO-2026-0231,SKU-014-055,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",25,25,2800.00,70000.00 SAR
+POL-01363,PO-2026-0231,SKU-022-085,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),144,144,14.00,"SAR 2,016.00"
+POL-01364,PO-2026-0231,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,34,34,"SAR 1,150.00",39100.00
+POL-01365,PO-2026-0231,SKU-003-010,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),153,153,65.00,9945.00
+POL-01366,PO-2026-0232,SKU-019-073,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,4,4,18500.00,74000.00
+POL-01367,PO-2026-0232,SKU-001-004,Cordless Impact Wrench 22V Brushless High Torque,33,33,"1,450.00",47850.00
+POL-01368,PO-2026-0232,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",49,49,110.00,"SAR 5,390.00"
+POL-01369,PO-2026-0232,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),224,224,38.00,8512.00
+POL-01370,PO-2026-0232,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),114,114,28.00 SAR,"3,192.00"
+POL-01371,PO-2026-0232,SKU-004-016,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,389,389,14.50,5640.50
+POL-01372,PO-2026-0233,SKU-001-002,Heavy-Duty 4.5 Inch Angle Grinder 1400W,97,97,320.00,31040.00
+POL-01373,PO-2026-0233,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),22,22,1250.00,27500.00
+POL-01374,PO-2026-0233,SKU-002-007,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),10,10,520.00,"5,200.00"
+POL-01375,PO-2026-0233,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),348,348,28.00,9744.00
+POL-01376,PO-2026-0233,SKU-016-063,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,40,40,SAR 120.00,"4,800.00"
+POL-01377,PO-2026-0233,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,28,28,1850.00,"51,800.00"
+POL-01378,PO-2026-0233,SKU-010-038,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,22,22,2100.00,46200.00
+POL-01379,PO-2026-0233,SKU-022-086,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,64,64,380.00 SAR,24320.00
+POL-01380,PO-2026-0234,SKU-017-067,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),149,149,48.00 SAR,7152.00
+POL-01381,PO-2026-0234,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,64,64,160.00,10240.00
+POL-01382,PO-2026-0234,SKU-012-047,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,20,20,4200.00,84000.00
+POL-01383,PO-2026-0234,SKU-008-032,Galvanized Cable Tray Perforated 300mm x 50mm (3M),216,216,95.00,"SAR 20,520.00"
+POL-01384,PO-2026-0235,SKU-003-011,Non-Shrink Cementitious Precision Grout (25kg),106,106,32.00,"SAR 3,392.00"
+POL-01385,PO-2026-0235,SKU-004-013,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,289,289,42.00,12138.00
+POL-01386,PO-2026-0235,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,20,20,850.00 SAR,17000.00 SAR
+POL-01387,PO-2026-0235,SKU-021-082,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),240,240,78.00,18720.00
+POL-01388,PO-2026-0235,SKU-010-037,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,20,20,1850.00,37000.00
+POL-01389,PO-2026-0236,SKU-022-088,Industrial Breakroom Tea & Sugar Bulk Supply Pack,349,0,85.00,29665.00
+POL-01390,PO-2026-0236,SKU-002-006,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",39,0,110.00,4290.00
+POL-01391,PO-2026-0236,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,14,7,1150.00,"SAR 16,100.00"
+POL-01392,PO-2026-0236,SKU-014-054,1000V High Voltage Insulation Tester (Megger),13,6,"3,400.00",44200.00
+POL-01393,PO-2026-0236,SKU-018-069,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,5,2,5200.00,26000.00
+POL-01394,PO-2026-0237,SKU-006-023,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,27,13,780.00,21060.00
+POL-01395,PO-2026-0237,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),27,13,1850.00,49950.00
+POL-01396,PO-2026-0237,SKU-016-061,UL-Listed Fire Panic Exit Rim Device Stainless Steel,12,6,850.00,10200.00
+POL-01397,PO-2026-0237,SKU-004-015,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),365,182,85.00,31025.00
+POL-01398,PO-2026-0238,SKU-015-060,Structural Polyurethane Construction Sealant Grey (600ml),143,143,38.00,5434.00
+POL-01399,PO-2026-0238,SKU-009-036,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,92,92,160.00,"SAR 14,720.00"
+POL-01400,PO-2026-0238,SKU-017-066,Universal Oil & Chemical Spill Response Kit 50 Gallon,28,28,650.00,18200.00
+POL-01401,PO-2026-0238,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,4,4,"16,000.00",64000.00
+POL-01402,PO-2026-0239,SKU-011-042,PPR High-Pressure Water Pipe PN25 32mm (4M Length),300,0,28.00,8400.00 SAR
+POL-01403,PO-2026-0239,SKU-020-077,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),6,3,24000.00,144000.00
+POL-01404,PO-2026-0239,SKU-018-071,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),93,0,480.00,44640.00
+POL-01405,PO-2026-0239,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),35,17,1850.00,64750.00
+POL-01406,PO-2026-0239,SKU-011-043,Heavy Duty Commercial Site Camp Stainless Sink Unit,26,0,650.00,16900.00
+POL-01407,PO-2026-0239,SKU-018-070,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,3,0,8200.00,"24,600.00"
+POL-01408,PO-2026-0239,SKU-010-040,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),24,12,"1,250.00",30000.00
+POL-01409,PO-2026-0240,SKU-009-035,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,27,13,1150.00,31050.00
+POL-01410,PO-2026-0240,SKU-015-059,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),110,55,42.00,4620.00
+POL-01411,PO-2026-0240,SKU-013-052,Digital Dry Film Thickness Coating Gauge (DFT Gauge),11,0,1850.00,20350.00
+POL-01412,PO-2026-0240,SKU-021-084,Heavy Industrial Waterproof Engineering Site Diary & Markers,232,116,55.00,"12,760.00"
+POL-01413,PO-2026-0240,SKU-020-080,Compact Soundproof Diesel Utility Generator 15 kVA,2,0,16000.00,"SAR 32,000.00"

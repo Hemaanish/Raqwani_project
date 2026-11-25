@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,region,location_address,storage_capacity_sqft,warehouse_manager,contact_phone
+WHS-TRD-01,Al Khobar Central Trading Distribution Hub,Al Khobar,Eastern Province,"North Olaya Industrial Zone, Al Khobar 31952",150000,Eng. Tariq Al-Ghamdi,+966 13 898 4401
+WHS-TRD-02,Jubail Industrial Supply Depot,Jubail,Eastern Province,"Support Industrial Area 2, Jubail Industrial City 31961",100000,Eng. Mansoor Al-Khaldi,+966 13 341 8821
+WHS-TRD-03,Yanbu Western Logistics Store,Yanbu,Medina Province,"Light Industrial Park, Yanbu Al-Sinaiyah",60000,Eng. Fahad Al-Harbi,+966 14 391 5501
+WHS-TRD-04,Turaif Mining Supply Buffer Depot,Turaif,Northern Borders,Waad Al Shamal Mining Industrial Base,35000,Eng. Saad Al-Enazi,+966 14 652 1101
+WHS-TRD-05,NEOM Sharma Staging Warehouse,Tabuk,Tabuk Province,"Sharma Logistics Corridor, NEOM Gateway",80000,Eng. Majed Al-Omari,+966 14 428 9912

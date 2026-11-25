@@ -1,0 +1,51 @@
+operator_id,full_name,nationality,national_iqama_id,trade_role,aramco_cert_badge_no,aramco_cert_level,cert_expiry_date,assigned_yard_id,status
+OPR-1001,Ahmed Al-Dosari,Saudi,1010001000,Heavy Mobile Crane Operator,AR-CRN-9000,Level I (Up to 150T),2027-01-01,YRD-001,On Leave
+OPR-1002,Mohammed Farooq,Indian,2411002023,Heavy Crawler Crane Operator,AR-CRN-8883,Level III (Master Rigger & Heavy Lift),2028-02-02,YRD-002,Active
+OPR-1003,Ramil Santos,Filipino,2412002046,Rough Terrain Crane Operator,AR-CRN-8766,Level I (Up to 150T),2027-03-03,YRD-003,Active
+OPR-1004,Bander Al-Nasser,Saudi,1013001051,Aramco Certified Rigger,AR-RIG-8649,Rigger Level I,2028-04-04,YRD-004,Active
+OPR-1005,Jerome Delos Reyes,Pakistani,2414002092,Telescopic Manlift Operator,AR-AEP-8532,IPAF & Aramco Certified,2027-05-05,YRD-005,Active
+OPR-1006,Zubair Khan,Indian,2415002115,Forklift Operator,AR-FLT-8415,Standard Forklift Certified,2028-06-06,YRD-001,Active
+OPR-1007,Khalid Al-Mutairi,Saudi,1016001102,Heavy Motor Grader Operator,AR-EQP-8298,Aramco Earthmoving Class A,2027-07-07,YRD-002,Active
+OPR-1008,Anwar Hossain,Bangladeshi,2417002161,Heavy Crawler Dozer Operator,AR-EQP-8181,Aramco Earthmoving Class A,2028-08-08,YRD-003,Active
+OPR-1009,Vijay Shankar,Pakistani,2418002184,Heavy Excavator Operator,AR-EXC-8064,Aramco Excavation & Trenching,2027-09-09,YRD-004,Active
+OPR-1010,Omar Al-Zahrani,Saudi,1019001153,Lowbed Heavy Trailer Driver,AR-TRK-7947,Saudi Heavy Rig Driving License,2028-10-10,YRD-005,Active
+OPR-1011,Kamal Hassan,Filipino,2420002230,Pipeline Side Boom Operator,AR-PLP-7830,Aramco Pipeline Certified,2027-11-11,YRD-001,On Leave
+OPR-1012,Farooq Ali,Bangladeshi,2421002253,Power Systems & Generator Technician,AR-PWR-7713,Certified Power Generation Tech,2028-12-12,YRD-002,Active
+OPR-1013,Ahmed Al-Shehri,Saudi,1022001204,Vaporizer & Industrial Cleaning Specialist,AR-IND-7596,Industrial Turnaround Specialist,2027-01-13,YRD-003,Active
+OPR-1014,Imran Raza,Indian,2423002299,Emergency Medical Paramedic,SRCA-EMT-7479,SRCA Certified Paramedic,2028-02-14,YRD-004,Active
+OPR-1015,Arun Nair,Filipino,2424002322,Heavy Mobile Crane Operator,AR-CRN-7362,Level III (Master Rigger & Heavy Lift),2027-03-15,YRD-005,Active
+OPR-1016,Bander Al-Harbi,Saudi,1025001255,Heavy Crawler Crane Operator,AR-CRN-7245,Level III (Master Rigger & Heavy Lift),2028-04-16,YRD-001,Active
+OPR-1017,Mohammed Farooq,Pakistani,2426002368,Rough Terrain Crane Operator,AR-CRN-7128,Level I (Up to 150T),2027-05-17,YRD-002,Active
+OPR-1018,Ramil Santos,Indian,2427002391,Aramco Certified Rigger,AR-RIG-7011,Rigger Level III,2028-06-18,YRD-003,Active
+OPR-1019,Khalid Al-Otaibi,Saudi,1028001306,Telescopic Manlift Operator,AR-AEP-6894,IPAF & Aramco Certified,2027-07-19,YRD-004,Active
+OPR-1020,Jerome Delos Reyes,Bangladeshi,2429002437,Forklift Operator,AR-FLT-6777,Standard Forklift Certified,2028-08-20,YRD-005,Active
+OPR-1021,Zubair Khan,Pakistani,2430002460,Heavy Motor Grader Operator,AR-EQP-6660,Aramco Earthmoving Class A,2027-09-21,YRD-001,On Leave
+OPR-1022,Omar Al-Qahtani,Saudi,1031001357,Heavy Crawler Dozer Operator,AR-EQP-6543,Aramco Earthmoving Class A,2028-10-22,YRD-002,Active
+OPR-1023,Anwar Hossain,Filipino,2432002506,Heavy Excavator Operator,AR-EXC-6426,Aramco Excavation & Trenching,2027-11-23,YRD-003,Active
+OPR-1024,Vijay Shankar,Bangladeshi,2433002529,Lowbed Heavy Trailer Driver,AR-TRK-6309,Saudi Heavy Rig Driving License,2028-12-24,YRD-004,Active
+OPR-1025,Ahmed Al-Ghamdi,Saudi,1034001408,Pipeline Side Boom Operator,AR-PLP-6192,Aramco Pipeline Certified,2027-01-25,YRD-005,Active
+OPR-1026,Kamal Hassan,Indian,2435002575,Power Systems & Generator Technician,AR-PWR-6075,Certified Power Generation Tech,2028-02-01,YRD-001,Active
+OPR-1027,Farooq Ali,Filipino,2436002598,Vaporizer & Industrial Cleaning Specialist,AR-IND-5958,Industrial Turnaround Specialist,2027-03-02,YRD-002,Active
+OPR-1028,Bander Al-Enazi,Saudi,1037001459,Emergency Medical Paramedic,SRCA-EMT-5841,SRCA Certified Paramedic,2028-04-03,YRD-003,Active
+OPR-1029,Imran Raza,Pakistani,2438002644,Heavy Mobile Crane Operator,AR-CRN-5724,Level II (Up to 300T),2027-05-04,YRD-004,Active
+OPR-1030,Arun Nair,Indian,2439002667,Heavy Crawler Crane Operator,AR-CRN-5607,Level III (Master Rigger & Heavy Lift),2028-06-05,YRD-005,Active
+OPR-1031,Khalid Al-Dosari,Saudi,1040001510,Rough Terrain Crane Operator,AR-CRN-5490,Level I (Up to 150T),2027-07-06,YRD-001,On Leave
+OPR-1032,Mohammed Farooq,Bangladeshi,2441002713,Aramco Certified Rigger,AR-RIG-5373,Rigger Level II,2028-08-07,YRD-002,Active
+OPR-1033,Ramil Santos,Pakistani,2442002736,Telescopic Manlift Operator,AR-AEP-5256,IPAF & Aramco Certified,2027-09-08,YRD-003,Active
+OPR-1034,Omar Al-Nasser,Saudi,1043001561,Forklift Operator,AR-FLT-5139,Standard Forklift Certified,2028-10-09,YRD-004,Active
+OPR-1035,Jerome Delos Reyes,Filipino,2444002782,Heavy Motor Grader Operator,AR-EQP-5022,Aramco Earthmoving Class A,2027-11-10,YRD-005,Active
+OPR-1036,Zubair Khan,Bangladeshi,2445002805,Heavy Crawler Dozer Operator,AR-EQP-4905,Aramco Earthmoving Class A,2028-12-11,YRD-001,Active
+OPR-1037,Ahmed Al-Mutairi,Saudi,1046001612,Heavy Excavator Operator,AR-EXC-4788,Aramco Excavation & Trenching,2027-01-12,YRD-002,Active
+OPR-1038,Anwar Hossain,Indian,2447002851,Lowbed Heavy Trailer Driver,AR-TRK-4671,Saudi Heavy Rig Driving License,2028-02-13,YRD-003,Active
+OPR-1039,Vijay Shankar,Filipino,2448002874,Pipeline Side Boom Operator,AR-PLP-4554,Aramco Pipeline Certified,2027-03-14,YRD-004,Active
+OPR-1040,Bander Al-Zahrani,Saudi,1049001663,Power Systems & Generator Technician,AR-PWR-4437,Certified Power Generation Tech,2028-04-15,YRD-005,Active
+OPR-1041,Kamal Hassan,Pakistani,2450002920,Vaporizer & Industrial Cleaning Specialist,AR-IND-4320,Industrial Turnaround Specialist,2027-05-16,YRD-001,On Leave
+OPR-1042,Farooq Ali,Indian,2451002943,Emergency Medical Paramedic,SRCA-EMT-4203,SRCA Certified Paramedic,2028-06-17,YRD-002,Active
+OPR-1043,Khalid Al-Shehri,Saudi,1052001714,Heavy Mobile Crane Operator,AR-CRN-4086,Level I (Up to 150T),2027-07-18,YRD-003,Active
+OPR-1044,Imran Raza,Bangladeshi,2453002989,Heavy Crawler Crane Operator,AR-CRN-3969,Level III (Master Rigger & Heavy Lift),2028-08-19,YRD-004,Active
+OPR-1045,Arun Nair,Pakistani,2454003012,Rough Terrain Crane Operator,AR-CRN-3852,Level I (Up to 150T),2027-09-20,YRD-005,Active
+OPR-1046,Omar Al-Harbi,Saudi,1055001765,Aramco Certified Rigger,AR-RIG-3735,Rigger Level I,2028-10-21,YRD-001,Active
+OPR-1047,Mohammed Farooq,Filipino,2456003058,Telescopic Manlift Operator,AR-AEP-3618,IPAF & Aramco Certified,2027-11-22,YRD-002,Active
+OPR-1048,Ramil Santos,Bangladeshi,2457003081,Forklift Operator,AR-FLT-3501,Standard Forklift Certified,2028-12-23,YRD-003,Active
+OPR-1049,Ahmed Al-Otaibi,Saudi,1058001816,Heavy Motor Grader Operator,AR-EQP-3384,Aramco Earthmoving Class A,2027-01-24,YRD-004,Active
+OPR-1050,Jerome Delos Reyes,Indian,2459003127,Heavy Crawler Dozer Operator,AR-EQP-3267,Aramco Earthmoving Class A,2028-02-25,YRD-005,Active

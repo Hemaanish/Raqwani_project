@@ -1,0 +1,26 @@
+material_id,trade_code,material_name,spec_standard,unit_of_measure,unit_cost_sar,unit_price_sar,quantity_on_hand,quantity_allocated,quantity_available,quantity_consumed_ytd,reorder_level_qty,stock_status
+MTR-CIV-001,TRD-CIV-STR,Ready-Mix Concrete Grade C40/50 Sulfate Resistant (SRC),ASTM C94 / Saudi Ready Mix,Cubic Meter (m3),240.0,340.0,14000,3800,10200,48000,3000,In Stock
+MTR-CIV-002,TRD-CIV-STR,High-Yield Deformed Steel Rebar Grade 60 (25mm sabic),ASTM A615 Gr.60 / Sabic,Metric Ton (MT),2400.0,3100.0,850,220,630,3400,200,In Stock
+MTR-CIV-003,TRD-CIV-STR,High-Yield Deformed Steel Rebar Grade 60 (16mm sabic),ASTM A615 Gr.60 / Sabic,Metric Ton (MT),2450.0,3150.0,950,250,700,3800,250,In Stock
+MTR-CIV-004,TRD-CIV-STR,Extruded Polystyrene Thermal Insulation Board 50mm (XPS),ASTM C578 / Saudi Rockwool,Square Meter (m2),28.0,45.0,6000,1500,4500,22000,1000,In Stock
+MTR-CIV-005,TRD-CIV-STR,Heavy-Duty Bituminous Torch-Applied Waterproofing Membrane 4mm,ASTM D6222 / Awazel,Roll (10 m2),140.0,220.0,800,200,600,3200,150,In Stock
+MTR-PEB-006,TRD-PEB-STL,Structural Steel Wide Flange H-Beams W14x90 Grade 50,ASTM A992 / Hadeed,Metric Ton (MT),3800.0,5200.0,420,110,310,1600,100,In Stock
+MTR-PEB-007,TRD-PEB-STL,Galvanized Cold-Formed Steel Z-Purlins (200mm Depth),ASTM A653 G90 / Zamil,Metric Ton (MT),4100.0,5600.0,350,90,260,1300,80,In Stock
+MTR-PEB-008,TRD-PEB-STL,Polyurethane Insulated Sandwich Wall Panels 50mm Off-White,Aramco SAES-M-100 / Kirby,Square Meter (m2),85.0,135.0,4500,1100,3400,16000,800,In Stock
+MTR-SEC-009,TRD-SEC-HCIS,Aramco TCF Type-4 Heavy Galvanized Welded Wire Mesh (358 Mesh),05-SAMSS-001 / BRC KSA,Panel (2.4x3m),420.0,640.0,650,160,490,2400,150,In Stock
+MTR-SEC-010,TRD-SEC-HCIS,Concertina Razor Wire Stainless Steel CBT-65 730mm Coil,Aramco Spec / WireCo,Coil (15 LM),180.0,290.0,1500,400,1100,5200,300,In Stock
+MTR-SEC-011,TRD-SEC-HCIS,Pre-Cast Concrete Security Crash Barrier Block (HCIS SEC-02),HCIS Approved Vendor,Piece (3 LM),950.0,1450.0,220,50,170,750,40,In Stock
+MTR-HVC-012,TRD-MEP-HVAC,Air-Cooled Screw Water Chiller Unit 250 TR (R-134a Eco),Trane / Carrier Aramco Approved,Unit,240000.0,310000.0,6,2,4,14,2,In Stock
+MTR-HVC-013,TRD-MEP-HVAC,Double-Skin Chilled Water Air Handling Unit (AHU) 5000 CFM,Carrier / SKM Aramco Spec,Unit,32000.0,44000.0,14,4,10,38,4,In Stock
+MTR-HVC-014,TRD-MEP-HVAC,Galvanized Iron Sheet Metal Coils 22-Gauge (G90) for HVAC Ductwork,ASTM A653 G90 / Hadeed,Metric Ton (MT),3400.0,4800.0,180,45,135,720,40,In Stock
+MTR-HVC-015,TRD-MEP-HVAC,Seamless Carbon Steel Pipe 6-Inch Schedule 40 for Chilled Water,ASTM A53 Gr.B / Zamil Pipes,Length (6m),680.0,980.0,450,120,330,1800,100,In Stock
+MTR-FIR-016,TRD-MEP-FIRE,Ansul R-102 Commercial Restaurant Kitchen Fire Suppression Kit,UL 300 / Ansul Fire Protection,System Kit,18500.0,26000.0,22,6,16,68,5,In Stock
+MTR-FIR-017,TRD-MEP-FIRE,FM-200 Clean Agent Gas Cylinder 180 Liter with Actuator,UL Listed / Kidde Fenwal,Cylinder,28000.0,39000.0,18,4,14,44,4,In Stock
+MTR-FIR-018,TRD-MEP-FIRE,Chrome Quick-Response Pendent Fire Sprinkler Head 68C (K-5.6),UL/FM / Viking Fire,Piece,32.0,55.0,2400,600,1800,8500,500,In Stock
+MTR-LCS-019,TRD-SEC-LACS,HID Signo Multi-Class Biometric & Smart RFID Card Reader,Aramco SAES-T-911 / HID Global,Unit,2100.0,3200.0,180,45,135,420,30,In Stock
+MTR-LCS-020,TRD-SEC-LACS,Hikvision 4K Explosion-Proof Stainless PTZ Dome Camera 200m IR,ATEX / IECEx / Hikvision,Unit,14500.0,21500.0,35,8,27,85,10,In Stock
+MTR-LCS-021,TRD-SEC-LACS,24-Core Armored Single-Mode Outdoor Fiber Optic Cable (Corrugated Steel),Riyadh Cables Aramco Spec,Linear Meter (LM),14.5,22.5,45000,12000,33000,140000,8000,In Stock
+MTR-ELC-022,TRD-ELC-PWR,Medium Voltage Vacuum Circuit Breaker 17.5kV 1250A 25kA,Schneider / ABB Aramco Spec,Unit,48000.0,68000.0,12,3,9,28,3,In Stock
+MTR-ELC-023,TRD-ELC-PWR,Heavy-Duty Hot-Dip Galvanized Cable Tray 600mm x 100mm (3m Length),NEMA VE-1 / Saudi Modern,Length (3m),140.0,210.0,650,160,490,2400,150,In Stock
+MTR-UTL-024,TRD-UTL-RTR,12-Inch Class 16 Bar RTR Pipe with Bell & Spigot Joint (6m Length),Aramco 01-SAMSS-034 / Amiantit,Length (6m),1850.0,2700.0,400,100,300,1250,80,In Stock
+MTR-UTL-025,TRD-UTL-RTR,Heavy-Duty Pre-Cast Concrete Sewer Manhole Base & Shaft Section 1.5m,Aramco SAES-S-010 / Saudi Precast,Piece,3800.0,5600.0,45,10,35,140,12,In Stock

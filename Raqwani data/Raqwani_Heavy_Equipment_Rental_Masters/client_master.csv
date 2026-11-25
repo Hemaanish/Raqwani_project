@@ -1,0 +1,26 @@
+client_id,client_name,arabic_name,client_category,cr_number,vat_registration_number,aramco_vendor_id,headquarters_city,country,payment_terms,credit_limit_sar,is_active
+CLI-001,Saudi Aramco,أرامكو السعودية,National Oil & Gas Company (NOC),2052101150,3E+14,10001010,Dhahran,Saudi Arabia,Net 60,25000000,TRUE
+CLI-002,SABIC (Saudi Basic Industries Corporation),الشركة السعودية للصناعات الأساسية (سابك),Petrochemical Conglomerate,1010008530,3.00012E+14,10002450,Riyadh,Saudi Arabia,Net 60,20000000,TRUE
+CLI-003,Saudi Electricity Company (SEC),الشركة السعودية للكهرباء,Power & Energy Utility,1010158683,3.00003E+14,10003890,Riyadh,Saudi Arabia,Net 60,15000000,TRUE
+CLI-004,Kingdom of Saudi Arabia (Government Entities),المملكة العربية السعودية - الجهات الحكومية,Government & Municipalities,1010000001,3E+14,GOV-001,Riyadh,Saudi Arabia,Net 90,30000000,TRUE
+CLI-005,MA'ADEN (Saudi Arabian Mining Company),شركة التعدين العربية السعودية (معادن),Mining & Metals,1010164148,3.00005E+14,10004920,Riyadh,Saudi Arabia,Net 60,18000000,TRUE
+CLI-006,SATORP (Saudi Aramco Total Refining & Petrochemicals),شركة أرامكو توتال للتكرير والبتروكيماويات (ساتورب),Refinery & Petrochemical JV,2055009798,3.00079E+14,10005780,Jubail,Saudi Arabia,Net 45,15000000,TRUE
+CLI-007,MARAFIQ (Power & Water Utility Co. for Jubail and Yanbu),شركة مرافق للكهرباء والمياه بالجبيل وينبع,Water & Power Utilities,2055004245,3.00025E+14,10006310,Jubail,Saudi Arabia,Net 45,10000000,TRUE
+CLI-008,Sipchem (Sahara International Petrochemical Co.),شركة الصحراء العالمية للبتروكيماويات (سبكيم),Petrochemical Manufacturing,2051022136,3.00033E+14,10007190,Al Khobar,Saudi Arabia,Net 45,8000000,TRUE
+CLI-009,SLB (Schlumberger),شركة إس إل بي (شلمبرجير),Oilfield Services & Technology,2051007820,3.00019E+14,10008450,Al Khobar,Saudi Arabia,Net 45,12000000,TRUE
+CLI-010,Baker Hughes,بيكر هيوز,Oilfield Services & Equipment,2051015690,3.00046E+14,10009120,Dhahran,Saudi Arabia,Net 45,10000000,TRUE
+CLI-011,Weatherford,شركة ويذرفورد,Oilfield Drilling Services,2051018894,3.00057E+14,10010450,Al Khobar,Saudi Arabia,Net 45,8000000,TRUE
+CLI-012,Saipem,سايبم للتوريدات الهندسية والإنشائية,Tier-1 Offshore & Onshore EPC,2051029410,3.00067E+14,10011890,Al Khobar,Saudi Arabia,Net 60,20000000,TRUE
+CLI-013,Halliburton,هاليبرتون لخدمات حقول النفط,Oilfield Services & Engineering,2051004120,3.00078E+14,10012340,Al Khobar,Saudi Arabia,Net 45,12000000,TRUE
+CLI-014,TAQA (Industrialization & Energy Services Co.),شركة التصنيع وخدمات الطاقة (طاقة),Energy & Drilling Services,2051029115,3.00089E+14,10013890,Dhahran,Saudi Arabia,Net 60,14000000,TRUE
+CLI-015,SANAD (Saudi Aramco Nabors Drilling),سند (شركة أرامكو السعودية ونابورز للحفر),Onshore Drilling Contractor,2051219801,3.00099E+14,10014560,Al Khobar,Saudi Arabia,Net 45,16000000,TRUE
+CLI-016,Arabian Drilling Company (ADC),شركة الحفر العربية,Onshore & Offshore Drilling,2051001200,3.00109E+14,10015670,Al Khobar,Saudi Arabia,Net 45,18000000,TRUE
+CLI-017,YASREF (Yanbu Aramco Sinopec Refining Company),شركة ينبع أرامكو سينوبك للتكرير (ياسرف),Refinery JV,4700010982,3.00119E+14,10016780,Yanbu,Saudi Arabia,Net 45,15000000,TRUE
+CLI-018,DPS (Drilling & Petroleum Services Company),شركة الحفر والخدمات البترولية,Drilling & Workover Contractor,2051034567,3.00129E+14,10017890,Dammam,Saudi Arabia,Net 45,7000000,TRUE
+CLI-019,KCA DEUTAG Drilling,كي سي إيه ديوتاج للحفر,Global Drilling Rig Contractor,2051027810,3.00139E+14,10018910,Al Khobar,Saudi Arabia,Net 45,10000000,TRUE
+CLI-020,NPCC (National Petroleum Construction Company),شركة الإنشاءات البترولية الوطنية,Offshore EPC & Marine Construction,2051039801,3.00149E+14,10019920,Al Khobar,Saudi Arabia,Net 60,18000000,TRUE
+CLI-021,Jana Marine Services Co. LLC,شركة جنى للخدمات البحرية,Offshore Marine Fleet & Logistics,2055014890,3.00159E+14,10020120,Al Khobar,Saudi Arabia,Net 45,9000000,TRUE
+CLI-022,"Hyundai Engineering Co., Ltd.",شركة هيونداي للهندسة المحدودة,Tier-1 International EPC Contractor,2051041120,3.00169E+14,10021340,Al Khobar,Saudi Arabia,Net 60,22000000,TRUE
+CLI-023,EXPRO Group,مجموعة إكسبرو لخدمات الآبار,Well Testing & Energy Services,2051024501,3.00179E+14,10022450,Dammam,Saudi Arabia,Net 45,8000000,TRUE
+CLI-024,Larsen & Toubro (L&T),لارسن آند توبرو العربية السعودية,Tier-1 EPC & Industrial Infrastructure,2051031940,3.00189E+14,10023560,Al Khobar,Saudi Arabia,Net 60,25000000,TRUE
+CLI-025,Enppi (Engineering for Petroleum & Process Industries),إنبي للمشروعات البترولية والهندسية,Oil & Gas Engineering & EPC,2051037812,3.00199E+14,10024670,Al Khobar,Saudi Arabia,Net 60,12000000,TRUE

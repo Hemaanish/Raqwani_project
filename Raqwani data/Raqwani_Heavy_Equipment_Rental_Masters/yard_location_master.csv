@@ -1,0 +1,6 @@
+yard_id,yard_name,city,region,location_address,yard_type,capacity_sqm,manager_name,contact_phone
+YRD-001,Al Khobar Central Operations Yard,Al Khobar,Eastern Province,"North Olaya District, Aqrabiah, Al Khobar 31952",Headquarters & Main Heavy Lift Yard,75000,Tariq Al-Ghamdi,+966 13 898 4400
+YRD-002,Jubail Heavy Equipment Depot,Jubail,Eastern Province,"Support Industrial Area 2, Jubail Industrial City 31961",Petrochemical Shutdown & Earthmoving Depot,120000,Mansoor Al-Khaldi,+966 13 341 8820
+YRD-003,Yanbu Western Province Logistics Hub,Yanbu,Medina Province,"Light Industrial Park, Yanbu Al-Sinaiyah",Red Sea Project & Western Operations Hub,60000,Fahad Al-Harbi,+966 14 391 5500
+YRD-004,Turaif / Waad Al Shamal Support Yard,Turaif,Northern Borders,Waad Al Shamal Mining City Industrial Area,Mining & Cross-Country Pipeline Support Base,45000,Saad Al-Enazi,+966 14 652 1100
+YRD-005,NEOM Tabuk Staging Depot,Tabuk,Tabuk Province,"Sharma Staging Corridor, NEOM Gateway",Giga-Project Construction Dispatch Center,90000,Majed Al-Omari,+966 14 428 9911

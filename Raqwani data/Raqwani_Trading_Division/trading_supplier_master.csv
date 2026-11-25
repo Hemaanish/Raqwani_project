@@ -1,0 +1,21 @@
+supplier_id,supplier_name,brand_names,country_of_origin,supplier_category,payment_terms,currency,contact_email
+SUP-101,Robert Bosch Middle East,"Bosch, Dremel",Germany,Power Tools & Accessories,Net 60,SAR,industrial.sales@bosch-me.com
+SUP-102,3M Gulf Limited,"3M Safety, Peltor, Scotch",USA,Safety Wear & Adhesives,Net 60,SAR,orders@mmm-gulf.com
+SUP-103,Riyadh Cables Group,Riyadh Cables,Saudi Arabia,Cables & Wires,Net 45,SAR,sales@riyadh-cables.com
+SUP-104,ESAB Middle East,"ESAB, Victor",Sweden,Welding Accessories,Net 60,SAR,sales@esab-me.com
+SUP-105,Schneider Electric KSA,"Schneider Electric, Clipsal",France,Lighting & Electrical Accessories,Net 60,SAR,support.ksa@se.com
+SUP-106,Fluke Corporation,"Fluke, Amprobe",USA,Test & Measurement Equipment,Net 60,SAR,orders.me@fluke.com
+SUP-107,Henkel Middle East,"Loctite, Teroson",Germany,Adhesives & Sealants,Net 45,SAR,loctite.sales@henkel.com
+SUP-108,Stanley Black & Decker ME,"DeWalt, Stanley, Proto",USA,Power Tools & Hand Tools,Net 60,SAR,me.orders@sbdinc.com
+SUP-109,Hilti Saudi Arabia,Hilti,Liechtenstein,Fasteners & Power Tools,Net 45,SAR,customercare.sa@hilti.com
+SUP-110,Jotun Paints Saudia,"Jotun, Penguard",Norway,Painting Accessories,Net 45,SAR,protective@jotun.com.sa
+SUP-111,Karcher Middle East,Karcher,Germany,Pumps & Pressure Washers,Net 60,SAR,orders@karcher-me.com
+SUP-112,Red Wing Shoe Company,Red Wing,USA,Safety Wear & Equipment,Net 60,SAR,middleeast@redwingshoes.com
+SUP-113,National Fasteners Co. (Nafast),"Nafast, Unbrako",Saudi Arabia,Screws & Fasteners,Net 30,SAR,sales@nafast.com.sa
+SUP-114,Crouse-Hinds by Eaton,"Crouse-Hinds, CEAG",USA,Conduits & Fittings,Net 60,SAR,chorders@eaton.com
+SUP-115,Atlas Copco Saudi Arabia,Atlas Copco,Sweden,Compressors & Generators,Net 60,SAR,orders.sa@atlascopco.com
+SUP-116,Raqwani Prefabricated Industries,Raqwani Modular,Saudi Arabia,Porta Cabins & Containers,Net 30,SAR,prefab@raqwanicompany.com
+SUP-117,Dell Technologies KSA,"Dell, EMC",USA,IT Items,Net 45,SAR,enterprise.sales@dell.com
+SUP-118,Cisco Systems Saudi Arabia,"Cisco, Catalyst",USA,IT Items,Net 60,SAR,orders-ksa@cisco.com
+SUP-119,Diversey Saudi Arabia,"Diversey, Taski",USA,Cleaning Materials,Net 30,SAR,customercare@diversey.com
+SUP-120,Al-Othman Agricultural & Food (Nada),"Nada, Aquafina, Lipton",Saudi Arabia,Pantry Items & Stationery,Net 30,SAR,corporate.supply@nada.com.sa

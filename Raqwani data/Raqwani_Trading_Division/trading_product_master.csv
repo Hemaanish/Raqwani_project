@@ -1,0 +1,89 @@
+item_sku,category_id,preferred_supplier_id,item_name,brand_make,model_part_number,unit_of_measure,unit_cost_sar,unit_selling_price_sar,quantity_on_hand,quantity_allocated,quantity_available,quantity_sold_ytd,total_sales_value_sar,reorder_level_qty,safety_stock_qty,stock_status
+SKU-001-001,TRD-CAT-001,SUP-101,26mm SDS-Plus Rotary Hammer Drill 800W,Bosch,GBH 2-26 DRE,Each,480.0,650.0,85,15,70,420,273000.0,25,15,In Stock
+SKU-001-002,TRD-CAT-001,SUP-108,Heavy-Duty 4.5 Inch Angle Grinder 1400W,DeWalt,DWE4214,Each,320.0,440.0,120,20,100,580,255200.0,30,18,In Stock
+SKU-001-003,TRD-CAT-001,SUP-108,12-Piece Industrial Combination Wrench Set,Proto,J1200ASD,Set,620.0,850.0,60,10,50,240,204000.0,15,9,In Stock
+SKU-001-004,TRD-CAT-001,SUP-109,Cordless Impact Wrench 22V Brushless High Torque,Hilti,SIW 6AT-A22,Each,1450.0,1950.0,35,5,30,140,273000.0,10,6,In Stock
+SKU-002-005,TRD-CAT-002,SUP-101,SDS-Plus 4-Cutter Carbide Drill Bit Set (5-Pcs),Bosch,Plus-5X Set,Set,95.0,140.0,240,40,200,1200,168000.0,50,30,In Stock
+SKU-002-006,TRD-CAT-002,SUP-108,"Inox Thin Metal Cutting Disc 4.5"" 1.0mm (Box 50)",DeWalt,DWA8060,Box,110.0,160.0,450,80,370,2600,416000.0,100,60,In Stock
+SKU-002-007,TRD-CAT-002,SUP-109,Diamond Segmented Cutting Blade 14 Inch (Cured Concrete),Hilti,SPX-SL 14,Each,520.0,720.0,55,10,45,210,151200.0,15,9,In Stock
+SKU-002-008,TRD-CAT-002,SUP-101,HSS Bi-Metal Hole Saw Set 14-Piece Industrial,Bosch,2608580872,Set,280.0,390.0,75,12,63,330,128700.0,20,12,In Stock
+SKU-003-009,TRD-CAT-003,SUP-109,High-Performance Structural Epoxy Anchor Resin 500ml,Hilti,HIT-RE 500 V4,Tube,145.0,210.0,600,120,480,3400,714000.0,150,90,In Stock
+SKU-003-010,TRD-CAT-003,SUP-113,HDG Structural Threaded Rod Grade 8.8 (M20 x 2M),Nafast,TR-M20-88-HDG,Each,65.0,92.0,850,150,700,4200,386400.0,200,120,In Stock
+SKU-003-011,TRD-CAT-003,SUP-110,Non-Shrink Cementitious Precision Grout (25kg),Jotun,Jotafix Grout 60,Bag,32.0,46.0,1200,250,950,7500,345000.0,300,180,In Stock
+SKU-003-012,TRD-CAT-003,SUP-116,Heavy Duty Waterproof PVC Tarpaulin Sheet (10m x 10m),Raqwani,RQ-TARP-1010,Each,220.0,310.0,180,30,150,890,275900.0,40,24,In Stock
+SKU-004-013,TRD-CAT-004,SUP-103,4-Core 16mm² XLPE/SWA/PVC 0.6/1kV Armored Cable,Riyadh Cables,RC-4C16-XLPE,Meter,42.0,58.0,8500,2000,6500,45000,2610000.0,2000,1200,In Stock
+SKU-004-014,TRD-CAT-004,SUP-103,4-Core 70mm² XLPE/SWA/PVC Heavy Power Cable,Riyadh Cables,RC-4C70-XLPE,Meter,165.0,225.0,3200,800,2400,18500,4162500.0,800,480,In Stock
+SKU-004-015,TRD-CAT-004,SUP-103,Single-Core 2.5mm² Building Wire Cu/PVC 450/750V (100m),Riyadh Cables,RC-1C2.5-BLD,Roll,85.0,120.0,950,180,770,5600,672000.0,250,150,In Stock
+SKU-004-016,TRD-CAT-004,SUP-105,Shielded Twisted Pair Instrumentation Cable 2-Pair 1.5mm²,Schneider,SCN-INST-2P,Meter,14.5,21.0,6200,1200,5000,31000,651000.0,1500,900,In Stock
+SKU-005-017,TRD-CAT-005,SUP-102,Aramco-Approved Vented Safety Hard Hat with 4-Pt Ratchet,3M,SecureFit H-700,Each,35.0,52.0,1450,300,1150,8600,447200.0,400,240,In Stock
+SKU-005-018,TRD-CAT-005,SUP-112,S3 PetroKing Steel-Toe Puncture-Resistant Safety Boots,Red Wing,PetroKing 3206,Pair,320.0,440.0,280,45,235,1850,814000.0,80,48,In Stock
+SKU-005-019,TRD-CAT-005,SUP-102,Nomex IIIA Inherently Flame-Retardant Coverall 4.5oz,3M,FR-NMX-45,Each,185.0,260.0,750,150,600,4200,1092000.0,200,120,In Stock
+SKU-005-020,TRD-CAT-005,SUP-102,Full Body Safety Harness with Twin Shock Absorbing Lanyard,3M,Protecta PRO,Set,240.0,340.0,320,60,260,1950,663000.0,80,48,In Stock
+SKU-006-021,TRD-CAT-006,SUP-104,E7018-1 Low-Hydrogen Welding Electrodes (5kg Box),ESAB,Atom Arc 7018,Box,65.0,88.0,1200,250,950,6800,598400.0,300,180,In Stock
+SKU-006-022,TRD-CAT-006,SUP-104,ER70S-6 Solid MIG Welding Wire Spool (15kg),ESAB,Spoolarc 86,Spool,145.0,195.0,380,70,310,2100,409500.0,100,60,In Stock
+SKU-006-023,TRD-CAT-006,SUP-104,Auto-Darkening Welding Helmet Shade 9-13 Solar Powered,ESAB,Sentinel A50,Each,780.0,1050.0,65,12,53,320,336000.0,15,9,In Stock
+SKU-006-024,TRD-CAT-006,SUP-104,Heavy-Duty Oxy-Acetylene Gas Cutting Torch & Nozzles,Victor,CA 2460,Set,420.0,580.0,80,15,65,410,237800.0,20,12,In Stock
+SKU-007-025,TRD-CAT-007,SUP-113,"ASTM A193 B7 Stud Bolts with A194 2H Heavy Hex Nuts (3/4"" x 5"")",Nafast,SB-B7-075-050,Box,140.0,195.0,450,100,350,3200,624000.0,120,72,In Stock
+SKU-007-026,TRD-CAT-007,SUP-113,"ASTM A193 B7 Stud Bolts with 2H Nuts (1"" x 7"")",Nafast,SB-B7-100-070,Box,220.0,310.0,310,60,250,2150,666500.0,80,48,In Stock
+SKU-007-027,TRD-CAT-007,SUP-113,Grade 8.8 Galvanized Hex Head Bolts M16 x 60mm (Box 100),Nafast,HB-88-M16-060,Box,115.0,160.0,520,90,430,3600,576000.0,150,90,In Stock
+SKU-007-028,TRD-CAT-007,SUP-109,Heavy Duty Through-Bolt Anchor Fastener M12 x 120mm (Box 50),Hilti,HST3 M12,Box,185.0,255.0,280,45,235,1750,446250.0,70,42,In Stock
+SKU-008-029,TRD-CAT-008,SUP-114,"Rigid Steel Conduit (RSC) Hot-Dip Galvanized 1"" (3M)",Crouse-Hinds,RSC-100-3M,Length,48.0,68.0,1400,300,1100,8200,557600.0,350,210,In Stock
+SKU-008-030,TRD-CAT-008,SUP-114,"Explosion-Proof Conduit Outlet Box Cast Iron 1"" Form 7",Crouse-Hinds,GUAL26,Each,135.0,190.0,320,60,260,1850,351500.0,80,48,In Stock
+SKU-008-031,TRD-CAT-008,SUP-114,"Liquid-Tight Flexible Metallic Conduit (LFMC) 1"" (30M)",Crouse-Hinds,LT-100-30M,Roll,280.0,390.0,160,30,130,950,370500.0,40,24,In Stock
+SKU-008-032,TRD-CAT-008,SUP-105,Galvanized Cable Tray Perforated 300mm x 50mm (3M),Schneider,CT-PERF-300,Length,95.0,135.0,650,120,530,3800,513000.0,150,90,In Stock
+SKU-009-033,TRD-CAT-009,SUP-114,Hazardous Area Zone 1 Explosion-Proof LED Floodlight 120W,Crouse-Hinds,Champ Pro PVM,Each,2200.0,2950.0,45,8,37,260,767000.0,12,7,In Stock
+SKU-009-034,TRD-CAT-009,SUP-105,Industrial Weatherproof Disconnect Switch 3-Pole 63A IP66,Schneider,VisiPact 63A,Each,310.0,430.0,140,25,115,780,335400.0,35,21,In Stock
+SKU-009-035,TRD-CAT-009,SUP-105,Molded Case Circuit Breaker (MCCB) 3P 250A 36kA,Schneider,NSX250F,Each,1150.0,1550.0,55,10,45,290,449500.0,15,9,In Stock
+SKU-009-036,TRD-CAT-009,SUP-105,Industrial Pin & Sleeve Plug & Receptacle 415V 32A 4P+E,Clipsal,56P532,Pair,160.0,225.0,220,40,180,1350,303750.0,60,36,In Stock
+SKU-010-037,TRD-CAT-010,SUP-108,Heavy-Duty Hydraulic Commercial Floor Jack 20-Ton,Proto,J9920,Each,1850.0,2500.0,22,4,18,110,275000.0,6,3,In Stock
+SKU-010-038,TRD-CAT-010,SUP-108,1 Inch Heavy Pneumatic Impact Wrench for Truck Tires,Proto,J1000P,Each,2100.0,2850.0,18,3,15,95,270750.0,5,3,In Stock
+SKU-010-039,TRD-CAT-010,SUP-101,Heavy Fleet OBD-II Commercial Vehicle Diagnostic Scanner,Bosch,KTS Truck,Each,14500.0,19200.0,8,2,6,38,729600.0,2,1,In Stock
+SKU-010-040,TRD-CAT-010,SUP-108,Air-Operated Grease Pump Kit with 50:1 Ratio (50kg Drum),Proto,GP-50KG,Kit,1250.0,1720.0,25,5,20,130,223600.0,8,4,In Stock
+SKU-011-041,TRD-CAT-011,SUP-114,Class 150 Ductile Iron Flanged Gate Valve 4 Inch,Crouse-Hinds,GV-DI-150-4,Each,850.0,1180.0,65,12,53,380,448400.0,15,9,In Stock
+SKU-011-042,TRD-CAT-011,SUP-103,PPR High-Pressure Water Pipe PN25 32mm (4M Length),Riyadh Cables,PPR-PN25-32,Length,28.0,42.0,1100,200,900,6500,273000.0,250,150,In Stock
+SKU-011-043,TRD-CAT-011,SUP-102,Heavy Duty Commercial Site Camp Stainless Sink Unit,3M,SS-SINK-COMM,Each,650.0,910.0,40,8,32,210,191100.0,10,6,In Stock
+SKU-011-044,TRD-CAT-011,SUP-107,"PTFE High-Density Thread Seal Tape 3/4"" (Box of 20)",Loctite,TAPE-PTFE-075,Box,45.0,68.0,420,80,340,2600,176800.0,100,60,In Stock
+SKU-012-045,TRD-CAT-012,SUP-111,Professional Cold Water High Pressure Washer 250 Bar Diesel,Karcher,HD 9/20-4 G,Each,8400.0,11200.0,14,3,11,72,806400.0,4,2,In Stock
+SKU-012-046,TRD-CAT-012,SUP-111,Heavy Duty Hot Water Steam Cleaner Pressure Washer 180 Bar,Karcher,HDS 8/18-4 M,Each,16500.0,22000.0,8,2,6,42,924000.0,2,1,In Stock
+SKU-012-047,TRD-CAT-012,SUP-115,Submersible Heavy Slurry & Dewatering Sump Pump 3-Inch,Atlas Copco,WEDA 50,Each,4200.0,5600.0,22,5,17,115,644000.0,6,3,In Stock
+SKU-012-048,TRD-CAT-012,SUP-111,Heavy-Duty Chemical Dosing Diaphragm Pump 400 L/h,Karcher,DP-CHEM-400,Each,3600.0,4850.0,16,3,13,85,412250.0,4,2,In Stock
+SKU-013-049,TRD-CAT-013,SUP-110,Airless Protective Coating Spray Unit 50:1 Pneumatic,Jotun,JOT-AIRLESS-50,Each,9200.0,12500.0,12,2,10,64,800000.0,3,1,In Stock
+SKU-013-050,TRD-CAT-013,SUP-110,Jotamastic 90 High-Solids Epoxy Primer Grey (20L Drum),Jotun,Jotamastic 90,Drum,420.0,580.0,310,60,250,1850,1073000.0,80,48,In Stock
+SKU-013-051,TRD-CAT-013,SUP-110,Hardtop AX Polyurethane Gloss Finish White (20L Drum),Jotun,Hardtop AX,Drum,510.0,695.0,240,45,195,1420,986900.0,60,36,In Stock
+SKU-013-052,TRD-CAT-013,SUP-102,Digital Dry Film Thickness Coating Gauge (DFT Gauge),3M,DFT-ELC-75,Each,1850.0,2550.0,25,4,21,130,331500.0,8,4,In Stock
+SKU-014-053,TRD-CAT-014,SUP-106,Fluke 87V Industrial True-RMS Digital Multimeter,Fluke,Fluke 87V MAX,Each,2100.0,2850.0,38,6,32,210,598500.0,10,6,In Stock
+SKU-014-054,TRD-CAT-014,SUP-106,1000V High Voltage Insulation Tester (Megger),Fluke,Fluke 1587 FC,Each,3400.0,4600.0,24,4,20,135,621000.0,6,3,In Stock
+SKU-014-055,TRD-CAT-014,SUP-106,"Multi-Gas 4-Gas Portable Detector (H2S, CO, O2, LEL)",Fluke,GasAlertMax XT II,Each,2800.0,3750.0,45,8,37,260,975000.0,12,7,In Stock
+SKU-014-056,TRD-CAT-014,SUP-108,"Precision Dial Torque Wrench 1/2"" Drive 50-250 ft-lbs",Proto,J6113A,Each,1150.0,1580.0,30,5,25,175,276500.0,8,4,In Stock
+SKU-015-057,TRD-CAT-015,SUP-107,Loctite 270 High-Strength Threadlocking Compound (50ml),Henkel,Loctite 270,Bottle,75.0,105.0,450,90,360,2850,299250.0,120,72,In Stock
+SKU-015-058,TRD-CAT-015,SUP-107,Loctite 577 Medium-Strength Pipe Thread Sealant (250ml),Henkel,Loctite 577,Bottle,145.0,205.0,320,60,260,1950,399750.0,80,48,In Stock
+SKU-015-059,TRD-CAT-015,SUP-107,Loctite 598 High-Temp Metallic Black Silicone RTV (300ml),Henkel,Loctite 598,Tube,42.0,62.0,580,110,470,3600,223200.0,150,90,In Stock
+SKU-015-060,TRD-CAT-015,SUP-102,Structural Polyurethane Construction Sealant Grey (600ml),3M,Polyurethane 540,Sausage,38.0,55.0,720,140,580,4400,242000.0,200,120,In Stock
+SKU-016-061,TRD-CAT-016,SUP-109,UL-Listed Fire Panic Exit Rim Device Stainless Steel,Hilti,PANIC-UL-3HR,Each,850.0,1190.0,45,8,37,260,309400.0,12,7,In Stock
+SKU-016-062,TRD-CAT-016,SUP-109,"Heavy Duty Commercial Ball Bearing Door Hinges 4.5"" (Pair)",Hilti,HNG-SS-4545,Pair,55.0,78.0,310,50,260,1850,144300.0,80,48,In Stock
+SKU-016-063,TRD-CAT-016,SUP-108,Heavy Commercial Keyed Deadbolt Lockset Satin Chrome,Stanley,COMM-DB-600,Each,120.0,170.0,160,30,130,920,156400.0,40,24,In Stock
+SKU-016-064,TRD-CAT-016,SUP-108,Industrial Overhead Hydraulic Door Closer Size 1-6,Stanley,CLOSER-D4550,Each,340.0,475.0,95,15,80,560,266000.0,25,15,In Stock
+SKU-017-065,TRD-CAT-017,SUP-119,Heavy-Duty Industrial Solvent Degreaser (20L Drum),Diversey,BreakUp HD 20L,Drum,185.0,260.0,340,65,275,2100,546000.0,90,54,In Stock
+SKU-017-066,TRD-CAT-017,SUP-119,Universal Oil & Chemical Spill Response Kit 50 Gallon,Diversey,SPILL-KIT-50G,Kit,650.0,910.0,48,10,38,290,263900.0,12,7,In Stock
+SKU-017-067,TRD-CAT-017,SUP-119,Concentrated Anti-Bacterial Hard Surface Cleaner (5L),Diversey,Stride Floral 5L,Can,48.0,70.0,520,90,430,3400,238000.0,150,90,In Stock
+SKU-017-068,TRD-CAT-017,SUP-119,Industrial Heavy Microfiber Mop System with Double Bucket,Diversey,MOP-SYS-IND,Set,145.0,205.0,110,20,90,680,139400.0,30,18,In Stock
+SKU-018-069,TRD-CAT-018,SUP-118,Cisco Catalyst 24-Port Gigabit Industrial Switch PoE+,Cisco,C9200L-24P-4G,Each,5200.0,6950.0,22,4,18,118,820100.0,5,3,In Stock
+SKU-018-070,TRD-CAT-018,SUP-117,Dell Rugged Latitude 5430 Extreme Outdoor Laptop,Dell,Lat-5430-RUG,Each,8200.0,10800.0,16,3,13,84,907200.0,4,2,In Stock
+SKU-018-071,TRD-CAT-018,SUP-103,CAT6A UTP 4-Pair Heavy Outdoor Copper Network Cable (305M),Riyadh Cables,RC-CAT6A-305,Box,480.0,670.0,140,25,115,820,549400.0,35,21,In Stock
+SKU-018-072,TRD-CAT-018,SUP-118,Explosion-Proof Fixed Dome CCTV IP Camera 4MP IR 30m,Cisco,EX-CCTV-4MP,Each,3400.0,4600.0,30,6,24,165,759000.0,8,4,In Stock
+SKU-019-073,TRD-CAT-019,SUP-116,20ft Prefabricated Mobile Site Office Cabin Fully Furnished,Raqwani,RQ-CAB-20FT,Each,18500.0,24500.0,14,3,11,78,1911000.0,4,2,In Stock
+SKU-019-074,TRD-CAT-019,SUP-116,40ft Heavy Duty Modular Site Management Office Complex,Raqwani,RQ-CAB-40FT,Each,32000.0,42000.0,8,2,6,42,1764000.0,2,1,In Stock
+SKU-019-075,TRD-CAT-019,SUP-116,20ft Prefabricated Camp Ablution / Restroom Toilet Module,Raqwani,RQ-ABL-20FT,Each,22000.0,29000.0,10,2,8,54,1566000.0,3,1,In Stock
+SKU-019-076,TRD-CAT-019,SUP-116,20ft Heavy Steel ISO Secure Tool Storage Container,Raqwani,RQ-CON-20FT,Each,11500.0,15500.0,18,4,14,98,1519000.0,5,3,In Stock
+SKU-020-077,TRD-CAT-020,SUP-115,Atlas Copco Rotary Screw Air Compressor 15 kW (75 CFM),Atlas Copco,GA 15 VSD,Each,24000.0,32000.0,9,2,7,48,1536000.0,2,1,In Stock
+SKU-020-078,TRD-CAT-020,SUP-115,Portable Diesel Air Compressor 185 CFM 7 Bar Towable,Atlas Copco,XAS 88 Kd,Each,38000.0,49500.0,7,1,6,38,1881000.0,2,1,In Stock
+SKU-020-079,TRD-CAT-020,SUP-115,Heavy Industrial Mobile Diesel Light Tower 4x350W LED,Atlas Copco,HiLight V4+,Each,18500.0,24500.0,16,3,13,84,2058000.0,4,2,In Stock
+SKU-020-080,TRD-CAT-020,SUP-115,Compact Soundproof Diesel Utility Generator 15 kVA,Atlas Copco,QES 14,Each,16000.0,21500.0,14,2,12,72,1548000.0,3,1,In Stock
+SKU-021-081,TRD-CAT-021,SUP-120,A0 Wide-Format Engineering Plan Plotting Paper Roll (80gsm),Raqwani,STAT-A0-PLOT,Roll,65.0,92.0,280,50,230,1650,151800.0,70,42,In Stock
+SKU-021-082,TRD-CAT-021,SUP-120,A4 Premium High-White Multipurpose Copier Paper (Box of 5 Reams),Raqwani,STAT-A4-BOX,Box,78.0,105.0,850,150,700,4800,504000.0,200,120,In Stock
+SKU-021-083,TRD-CAT-021,SUP-120,Heavy Duty 2-Ring Project Document Box File (Pack of 10),Raqwani,STAT-BOX-FILE,Pack,42.0,60.0,420,70,350,2450,147000.0,100,60,In Stock
+SKU-021-084,TRD-CAT-021,SUP-108,Heavy Industrial Waterproof Engineering Site Diary & Markers,Stanley,STAT-DIARY-KIT,Set,55.0,80.0,310,45,265,1750,140000.0,75,45,In Stock
+SKU-022-085,TRD-CAT-022,SUP-120,Bottled Natural Mineral Drinking Water 330ml (Carton of 40),Nada,WAT-330-C40,Carton,14.0,21.0,1850,350,1500,11500,241500.0,500,300,In Stock
+SKU-022-086,TRD-CAT-022,SUP-120,Heavy Duty Hot & Cold Bottled Water Cooler Dispenser,Raqwani,DISP-HC-COMM,Each,380.0,520.0,45,8,37,250,130000.0,12,7,In Stock
+SKU-022-087,TRD-CAT-022,SUP-120,Premium Arabica Roasted Coffee Beans for Site Camp (1kg),Nada,COF-ARAB-1KG,Bag,45.0,68.0,420,80,340,2600,176800.0,100,60,In Stock
+SKU-022-088,TRD-CAT-022,SUP-120,Industrial Breakroom Tea & Sugar Bulk Supply Pack,Nada,PAN-TEA-SUG,Kit,85.0,120.0,280,50,230,1750,210000.0,70,42,In Stock

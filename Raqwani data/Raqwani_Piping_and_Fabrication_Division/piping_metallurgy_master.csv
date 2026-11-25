@@ -1,0 +1,7 @@
+material_code,material_family,standard_spec,aramco_spec_class,flange_spec,fitting_spec,service_temperature_range,corrosion_allowance_mm,typical_application
+MAT-CS-106,Carbon Steel,ASTM A106 Gr. B / API 5L Gr. B,Class 01 (General Hydrocarbon & Utility),ASTM A105N,ASTM A234 WPB,-29C to 425C,3.0,"Refinery process crude, hydrocarbon streams, utility steam and air"
+MAT-SS-316,Stainless Steel,ASTM A312 TP316/316L,Class 02 (Corrosive & Chemical Service),ASTM A182 F316L,ASTM A403 WP316L,-196C to 550C,0.0,"Acidic process streams, amine units, caustic wash, chemical dosing"
+MAT-AL-P11,Alloy Steel,ASTM A335 Gr. P11 / P22,Class 05 (High Temperature & Creep Resistance),ASTM A182 F11 / F22,ASTM A234 WP11 / WP22,-29C to 593C,1.5,"Superheated high-pressure steam headers, boiler piping, reformer coils"
+MAT-DPX-2205,Duplex Stainless Steel,ASTM A790 UNS S31803 / S32205,Class 07 (High Chloride & Sour Gas Service),ASTM A182 F51,ASTM A815 WPS31803,-50C to 280C,0.0,"Seawater cooling loops, desalination plants, sour gas gathering, offshore skids"
+MAT-SDPX-2507,Super Duplex Stainless Steel,ASTM A790 UNS S32750 / 2507,Class 08 (Extreme Severe Offshore & Flue Gas),ASTM A182 F53,ASTM A815 WPS32750,-50C to 300C,0.0,"High-pressure seawater injection, subsea manifolds, extreme sour crude"
+MAT-COP-CUNI,Copper & Copper Alloys,ASTM B88 / Cu-Ni 90/10,Class 12 (Marine & Potable Hygiene Systems),MIL-F-20042 / DIN 86037,DIN 86038 / EEMUA 146,-29C to 150C,0.5,"Marine fire water lines, potable camp hygiene piping, condenser tubing"

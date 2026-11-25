@@ -1,0 +1,31 @@
+boq_code,trade_code,item_description,unit_of_measure,standard_unit_rate_sar,engineering_spec_reference
+BOQ-CIV-001,TRD-CIV-STR,Reinforced Concrete Grade C40/50 Sulfate Resistant for Foundations,Cubic Meter (m3),680.0,Aramco SAES-Q-001 / ACI 318
+BOQ-CIV-002,TRD-CIV-STR,Lean Concrete Blinding Grade C15/20 Thickness 100mm,Cubic Meter (m3),240.0,Aramco SAES-Q-001
+BOQ-CIV-003,TRD-CIV-STR,"High-Yield Deformed Steel Rebar Grade 60 (Cutting, Bending & Placing)",Metric Ton (MT),4800.0,ASTM A615 Gr.60 / Sabic
+BOQ-CIV-004,TRD-CIV-STR,Bulk Earthwork Excavation in All Types of Soil including Shoring & Dewatering,Cubic Meter (m3),45.0,Aramco SAES-A-114
+BOQ-CIV-005,TRD-CIV-STR,Granular Sub-Base & Base Course Compaction (98% Modified Proctor),Cubic Meter (m3),65.0,Aramco SAES-A-114
+BOQ-PEB-006,TRD-PEB-STL,"Fabrication, Delivery & Erection of PEB Structural Steel Columns & Rafters",Metric Ton (MT),8500.0,AISC 360 / Aramco SAES-M-001
+BOQ-PEB-007,TRD-PEB-STL,Supply & Installation of Cold-Formed Z-Purlins and Eave Struts,Metric Ton (MT),7800.0,MBMA Standards
+BOQ-PEB-008,TRD-PEB-STL,Insulated Polyurethane Foam Roof & Wall Sandwich Panels (50mm Core),Square Meter (m2),185.0,Aramco SAES-M-100
+BOQ-PEB-009,TRD-PEB-STL,Overhead Traveling Crane Runway Girder & Rail System (10-Ton Capacity),Linear Meter (LM),1400.0,CMAA 70 Spec
+BOQ-SEC-010,TRD-SEC-HCIS,Aramco Total Country Fence (TCF) Type-4 Anti-Climb Mesh with Razor Wire,Linear Meter (LM),1250.0,HCIS SEC-02 Directive
+BOQ-SEC-011,TRD-SEC-HCIS,K12 Crash-Rated Heavy-Duty Automated Anti-Ram Hydraulic Wedge Barrier,Unit,185000.0,ASTM F2656 M50/P1
+BOQ-SEC-012,TRD-SEC-HCIS,Pre-Cast Concrete Anti-Ram Crash Beam Barrier (HCIS SEC-02),Linear Meter (LM),650.0,HCIS Security Directive
+BOQ-HVC-013,TRD-MEP-HVAC,"Supply, Rigging & Installation of Air-Cooled Screw Chiller (250 TR Capacity)",Unit,385000.0,Aramco SAES-K-001 / AHRI
+BOQ-HVC-014,TRD-MEP-HVAC,"Air Handling Unit (AHU) 5,000 CFM with Chilled Water Coil & VFD Motor",Unit,52000.0,Aramco SAES-K-001
+BOQ-HVC-015,TRD-MEP-HVAC,Fabrication & Installation of Galvanized Steel Ductwork with 25mm Fiberglass Insulation,Square Meter (m2),125.0,SMACNA / Aramco SAES-K-002
+BOQ-HVC-016,TRD-MEP-HVAC,Chilled Water Seamless Steel Piping Schedule 40 (Size 6-Inch with Insulation),Linear Meter (LM),380.0,ASTM A53 Gr.B / SAES-L-105
+BOQ-FIR-017,TRD-MEP-FIRE,Ansul R-102 Commercial Kitchen Hood Wet Chemical Fire Suppression System,System Package,28000.0,UL 300 / NFPA 17A
+BOQ-FIR-018,TRD-MEP-FIRE,FM-200 Clean Agent Total Flooding Fire Suppression System for Control Room,System Package,95000.0,NFPA 2001 / Aramco SAES-M-100
+BOQ-FIR-019,TRD-MEP-FIRE,Automatic Fire Sprinkler System Piping & Pendent Sprinkler Heads (Class OH),Point / Head,350.0,NFPA 13 / Aramco SAES-B-017
+BOQ-LCS-020,TRD-SEC-LACS,Supply & Commissioning of LACS Biometric RFID Card Reader & Door Controller Kit,Door Set,14500.0,Aramco SAES-T-911 / HCIS SEC-03
+BOQ-LCS-021,TRD-SEC-LACS,High-Definition 4K Outdoor Explosion-Proof PTZ CCTV Camera on 8m Pole,Unit Package,32000.0,HCIS SEC-03 Directive
+BOQ-LCS-022,TRD-SEC-LACS,24-Core Armored Outdoor Single-Mode Fiber Optic Cable (Trench Pulling & Splicing),Linear Meter (LM),42.0,Aramco SAES-T-911
+BOQ-ELC-023,TRD-ELC-PWR,Supply & Installation of 13.8kV Medium Voltage Vacuum Circuit Breaker Switchgear,Panel Cubicle,145000.0,IEC 62271-200 / Aramco SAES-P-116
+BOQ-ELC-024,TRD-ELC-PWR,Dry-Type Cast Resin Power Transformer 2500 kVA 13.8kV / 480V,Unit,220000.0,Aramco SAES-P-100
+BOQ-ELC-025,TRD-ELC-PWR,Heavy-Duty Hot-Dip Galvanized Perforated Cable Tray 600mm x 100mm,Linear Meter (LM),210.0,NEMA VE-1 / SAES-P-104
+BOQ-ELC-026,TRD-ELC-PWR,High-Mast 30-Meter LED Floodlighting Pole System with Lowering Mechanism,Unit Package,85000.0,Aramco SAES-P-123
+BOQ-UTL-027,TRD-UTL-RTR,Supply & Laying of 12-Inch Reinforced Thermosetting Resin (RTR) Sewer Pipe,Linear Meter (LM),820.0,Aramco 01-SAMSS-034
+BOQ-UTL-028,TRD-UTL-RTR,Pre-Cast Concrete Sewer Manhole 1.5m Diameter with Heavy-Duty Ductile Iron Cover,Unit,14500.0,Aramco SAES-S-010
+BOQ-UTL-029,TRD-UTL-RTR,Acid-Proof Chemical Resistant Epoxy Brick Lining for Industrial Drainage Trench,Square Meter (m2),420.0,ASTM C279 / Aramco SAES-H-101
+BOQ-UTL-030,TRD-UTL-RTR,Hydrostatic Pressure Testing of Underground Sewer & Drainage Network,Section Test,8500.0,Aramco SAES-S-070
