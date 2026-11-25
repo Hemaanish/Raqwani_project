@@ -1,8 +1,10 @@
 import re
 from datetime import datetime, timezone
 
+from raqwani_etl.divisions import METADATA_COLUMNS
 from raqwani_etl.divisions.metro_construction.entities import (
-    DIVISION_NAME, METADATA_COLUMNS, SOURCE_SYSTEM,
+    DIVISION_NAME as METRO_DIVISION_NAME,
+    SOURCE_SYSTEM as METRO_SOURCE_SYSTEM,
 )
 
 
@@ -14,8 +16,11 @@ def quote(identifier: str) -> str:
 
 def mysql_type(dictionary_type: str) -> str:
     value = dictionary_type.strip().upper()
-    if not re.fullmatch(r"(?:VARCHAR\(\d+\)|DECIMAL\(\d+,\d+\)|DATE|INT|BIGINT|TEXT|DATETIME|TIMESTAMP|BOOLEAN)", value):
-        raise ValueError(f"Unsupported Metro dictionary type: {dictionary_type!r}")
+    if not re.fullmatch(
+        r"(?:VARCHAR\(\d+\)|DECIMAL\(\d+,\d+\)|DATE|INT|BIGINT|TEXT|DATETIME|TIMESTAMP|BOOLEAN)",
+        value,
+    ):
+        raise ValueError(f"Unsupported dictionary type: {dictionary_type!r}")
     # Business values stay byte-for-byte textual (after CSV decoding); typed MySQL
     # columns would normalize dates or reject formatted amounts such as "SAR 14,500.00".
     return value if value.startswith("VARCHAR(") else "VARCHAR(1024)"
@@ -60,7 +65,16 @@ def ensure_bronze_table(connection, target: str, columns: list[dict]) -> None:
                 )
 
 
-def insert_batch(cursor, target: str, columns: list[dict], rows: list[list[str]], source_name: str, load_id: str):
+def insert_batch(
+    cursor,
+    target: str,
+    columns: list[dict],
+    rows: list[list[str]],
+    source_name: str,
+    load_id: str,
+    division_name: str = METRO_DIVISION_NAME,
+    source_system: str = METRO_SOURCE_SYSTEM,
+):
     names = [col["column_name"] for col in columns]
     if any(len(row) != len(names) for row in rows):
         raise ValueError(f"CSV row has a different number of fields than the documented schema: {source_name}")
@@ -69,7 +83,7 @@ def insert_batch(cursor, target: str, columns: list[dict], rows: list[list[str]]
     sql = f"INSERT INTO {quote(target)} ({','.join(quote(n) for n in all_names)}) VALUES ({placeholders})"
     ingested_at = datetime.now(timezone.utc).replace(tzinfo=None)
     values = [
-        tuple(row) + (source_name, SOURCE_SYSTEM, DIVISION_NAME, load_id, ingested_at)
+        tuple(row) + (source_name, source_system, division_name, load_id, ingested_at)
         for row in rows
     ]
     cursor.executemany(sql, values)
