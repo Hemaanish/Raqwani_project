@@ -1,6 +1,10 @@
-# Metro Construction Bronze ingestion
+# Raqwani Division Bronze Ingestion (`metro_construction` & `ecotech`)
 
-This package appends the ten configured CSV entities from `Raqwani data/Raqwani_Metro_Construction_Division/` to matching `metro_*_bronze` tables in the MySQL `bronze` database. It uses the Metro data dictionary for business column names and nullability, stores business values as `VARCHAR` so dates and formatted amounts retain their source text, and adds five lineage columns: `_source_file_name`, `_source_system`, `_division_name`, `_load_id`, and `_ingested_at`. Business keys are not declared as database constraints, so repeated source rows are retained. The audit/control tables are stored separately in `bronze_stagging` by default (`AUDIT_DB_NAME` in `.env`).
+This package appends configured division CSV entities from `Raqwani data/` to matching `*_bronze` tables in the MySQL `bronze` database. It supports:
+- **Metro Construction and Maintenance** (`metro-construction-etl`, 10 `metro_*.csv` entities)
+- **Ecotech Shutdown and Industrial Services** (`ecotech-etl`, 11 `ecotech_*.csv` entities)
+
+It uses each division's data dictionary (plus Ecotech ER-diagram supplemental schema mappings) for business column names and nullability, stores business values as `VARCHAR` so dates and formatted amounts retain their source text, and adds five lineage columns: `_source_file_name`, `_source_system`, `_division_name`, `_load_id`, and `_ingested_at`. Business keys are not declared as database constraints, so repeated source rows are retained. The audit/control tables are stored separately in `bronze_stagging` by default (`AUDIT_DB_NAME` in `.env`).
 
 ## Setup
 
@@ -21,6 +25,8 @@ Edit `.env` with the local MySQL credentials. `DB_NAME` should be `bronze`; `AUD
 ```powershell
 uv run python scripts/init_database.py
 uv run metro-construction-etl
+# Or for Ecotech Shutdown & Industrial Services:
+uv run ecotech-etl
 ```
 
 Initialization creates the database if needed and installs the shared audit tables. The runner creates each Bronze table from the dictionary on first use. Every transaction commits a 5,000-row batch together with its batch log and checkpoint. A failed batch rolls back, gets a failure record in a separate transaction, and stops that file. A rerun resumes after the last committed source row. On full load success, the source is moved directly into the shared `processed_data/Raqwani_Metro_Construction_Division/` folder. If a filename already exists there, the new archive gets a UTC timestamp suffix. A failed archival retains the successful checkpoint and reports `archive_failed`; rerunning retries archival without inserting those rows again.
