@@ -2,6 +2,7 @@
 from raqwani_etl.divisions import DivisionConfig, METADATA_COLUMNS
 
 SOURCE_FILES = (
+    "client_master.csv",
     "medical_ambulance_clinic_fleet.csv",
     "medical_batch_inventory.csv",
     "medical_biomedical_service_log.csv",
@@ -12,6 +13,7 @@ SOURCE_FILES = (
     "medical_product_catalog.csv",
     "medical_sales_invoice.csv",
     "medical_service_catalog.csv",
+    "project_site_master.csv",
 )
 
 DIVISION_NAME = "Healthcare and Medical Supplies"
@@ -30,6 +32,26 @@ SUPPLEMENTAL_COLUMNS: dict[str, tuple[dict[str, str], ...]] = {
     ),
 }
 
+_CLIENT_COLUMNS = (
+    "client_id", "client_name", "arabic_name", "client_category", "cr_number",
+    "vat_registration_number", "aramco_vendor_id", "headquarters_city", "country",
+    "payment_terms", "credit_limit_sar", "is_active",
+)
+_SITE_COLUMNS = (
+    "project_site_id", "project_name", "client_id", "epc_contractor_id", "site_type",
+    "region", "nearest_city", "gps_coordinates", "operating_yard_id",
+    "project_lead_manager", "status",
+)
+
+
+def _schema(filename: str, names: tuple[str, ...]) -> tuple[dict[str, str], ...]:
+    return tuple({
+        "table_name": filename,
+        "column_name": name,
+        "data_type": "VARCHAR(1024)",
+        "is_nullable": "YES",
+    } for name in names)
+
 DIVISION_CONFIG = DivisionConfig(
     key="healthcare_medical_supplies",
     short_label="Healthcare Medical Supplies",
@@ -43,6 +65,20 @@ DIVISION_CONFIG = DivisionConfig(
     source_files=SOURCE_FILES,
     env_prefix="HEALTHCARE_MEDICAL_SUPPLIES_",
     supplemental_columns=SUPPLEMENTAL_COLUMNS,
+    supplemental_entities={
+        "client_master.csv": _schema("client_master.csv", _CLIENT_COLUMNS),
+        "project_site_master.csv": _schema("project_site_master.csv", _SITE_COLUMNS),
+        "medical_ambulance_clinic_fleet.csv": tuple({
+            "table_name": "medical_ambulance_clinic_fleet.csv",
+            "column_name": name,
+            "data_type": "VARCHAR(1024)",
+            "is_nullable": "YES",
+        } for name in (
+            "unit_id", "service_code", "unit_type", "make_model_or_size", "plate_or_serial_no",
+            "year_commissioned", "compliance_rating", "onboard_key_equipment", "assigned_depot_id",
+            "assigned_depot_name", "rental_status", "daily_rate_sar", "monthly_rate_sar",
+        )),
+    },
 )
 
 __all__ = [

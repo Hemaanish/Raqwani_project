@@ -116,7 +116,10 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
     total_rows = count_rows(source)
     started = utcnow()
     with connection.cursor() as cursor:
-        state = get_state(cursor, source_name, division.source_system, target, settings.audit_db_name)
+        state = get_state(
+            cursor, source_name, division.source_system + ":" + division.key,
+            target, settings.audit_db_name,
+        )
         if state:
             last_batch = int(state["last_successful_batch_number"])
             last_row = int(state["last_successful_row"])
@@ -134,7 +137,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
             cursor,
             settings.audit_db_name,
             source_name,
-            division.source_system,
+            division.source_system + ":" + division.key,
             target,
             run_id,
             "in_progress",
@@ -187,7 +190,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                         cursor,
                         settings.audit_db_name,
                         source_name,
-                        division.source_system,
+                        division.source_system + ":" + division.key,
                         target,
                         run_id,
                         "in_progress",
@@ -215,7 +218,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                         cursor,
                         settings.audit_db_name,
                         source_name,
-                        division.source_system,
+                        division.source_system + ":" + division.key,
                         target,
                         run_id,
                         "failed",
@@ -242,7 +245,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                 cursor,
                 settings.audit_db_name,
                 source_name,
-                division.source_system,
+                division.source_system + ":" + division.key,
                 target,
                 run_id,
                 "in_progress",
@@ -259,7 +262,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                     cursor,
                     settings.audit_db_name,
                     source_name,
-                    division.source_system,
+                    division.source_system + ":" + division.key,
                     target,
                     run_id,
                     "archive_failed",
@@ -285,7 +288,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                 cursor,
                 settings.audit_db_name,
                 source_name,
-                division.source_system,
+                division.source_system + ":" + division.key,
                 target,
                 run_id,
                 "success",
@@ -310,7 +313,7 @@ def process_file(connection, run_id: str, source: Path, dictionary: dict,
                 cursor,
                 settings.audit_db_name,
                 source_name,
-                division.source_system,
+                division.source_system + ":" + division.key,
                 target,
                 run_id,
                 "failed",
@@ -335,7 +338,8 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--division",
         default=None,
-        help="Division key to run (e.g., metro_construction, ecotech, heavy_equipment_rental, healthcare_medical_supplies).",
+        help=("Division key to run (metro_construction, ecotech, heavy_equipment_rental, "
+              "healthcare_medical_supplies, trading, or piping_fabrication)."),
     )
     return parser.parse_args(argv)
 
@@ -367,7 +371,7 @@ def main(argv: list[str] | None = None, default_division: str | None = None) -> 
                 state = get_state(
                     cursor,
                     name,
-                    division.source_system,
+                    division.source_system + ":" + division.key,
                     Path(name).stem + "_bronze",
                     settings.audit_db_name,
                 )
@@ -437,6 +441,14 @@ def main_heavy_equipment_rental() -> int:
 
 def main_healthcare_medical_supplies() -> int:
     return main(default_division="healthcare_medical_supplies")
+
+
+def main_trading() -> int:
+    return main(default_division="trading")
+
+
+def main_piping_fabrication() -> int:
+    return main(default_division="piping_fabrication")
 
 
 if __name__ == "__main__":

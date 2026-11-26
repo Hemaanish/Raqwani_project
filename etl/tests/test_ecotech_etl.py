@@ -72,11 +72,35 @@ class TestEcotechSchemaAndDiscovery(unittest.TestCase):
             self.assertEqual(header, expected, f"Header mismatch in {filename}")
 
     def test_mysql_type_preserves_varchar_and_widens_typed_columns(self):
-        self.assertEqual(mysql_type("VARCHAR(50)"), "VARCHAR(50)")
+        self.assertEqual(mysql_type("VARCHAR(50)"), "TEXT")
+        self.assertEqual(mysql_type("VARCHAR(255)"), "TEXT")
+        self.assertEqual(mysql_type("TEXT"), "TEXT")
         self.assertEqual(mysql_type("DECIMAL(18,2)"), "VARCHAR(1024)")
         self.assertEqual(mysql_type("DECIMAL(5,2)"), "VARCHAR(1024)")
         self.assertEqual(mysql_type("INT"), "VARCHAR(1024)")
         self.assertEqual(mysql_type("DATE"), "VARCHAR(1024)")
+
+    def test_ensure_bronze_table_widens_existing_varchar_for_source_text(self):
+        columns = [{
+            "column_name": "scope_description",
+            "data_type": "VARCHAR(255)",
+            "is_nullable": "NO",
+        }]
+        cursor = MagicMock()
+        cursor.fetchone.return_value = None
+        cursor.fetchall.return_value = [
+            {"Field": "scope_description", "Type": "varchar(255)"},
+        ]
+        connection = MagicMock()
+        connection.cursor.return_value.__enter__.return_value = cursor
+
+        ensure_bronze_table(connection, "medical_contract_header_bronze", columns)
+
+        alter_statements = [call.args[0] for call in cursor.execute.call_args_list]
+        self.assertTrue(any(
+            "MODIFY COLUMN `scope_description` TEXT NOT NULL" in statement
+            for statement in alter_statements
+        ))
 
     def test_ensure_bronze_table_and_insert_batch_use_ecotech_lineage(self):
         columns = [

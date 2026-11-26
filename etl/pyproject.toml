@@ -13,6 +13,8 @@ metro-construction-etl = "raqwani_etl.cli:main"
 ecotech-etl = "raqwani_etl.cli:main_ecotech"
 heavy-equipment-rental-etl = "raqwani_etl.cli:main_heavy_equipment_rental"
 healthcare-medical-supplies-etl = "raqwani_etl.cli:main_healthcare_medical_supplies"
+trading-etl = "raqwani_etl.cli:main_trading"
+piping-fabrication-etl = "raqwani_etl.cli:main_piping_fabrication"
 
 [build-system]
 requires = ["hatchling"]

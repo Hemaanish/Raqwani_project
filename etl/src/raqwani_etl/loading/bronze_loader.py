@@ -21,9 +21,9 @@ def mysql_type(dictionary_type: str) -> str:
         value,
     ):
         raise ValueError(f"Unsupported dictionary type: {dictionary_type!r}")
-    # Business values stay byte-for-byte textual (after CSV decoding); typed MySQL
-    # columns would normalize dates or reject formatted amounts such as "SAR 14,500.00".
-    return value if value.startswith("VARCHAR(") else "VARCHAR(1024)"
+    # Preserve source values as text and allow strings longer than dictionary estimates.
+    # TEXT avoids MySQL VARCHAR limits (including the row-wide 65,535-byte limit).
+    return "TEXT" if value.startswith("VARCHAR(") or value == "TEXT" else "VARCHAR(1024)"
 
 
 def ensure_bronze_table(connection, target: str, columns: list[dict]) -> None:
@@ -55,17 +55,16 @@ def ensure_bronze_table(connection, target: str, columns: list[dict]) -> None:
             if isinstance(row, dict) else (row[0], row[1])
             for row in existing
         }
+        existing_names = {name for name, _ in existing_types}
         for column in columns:
             field = column["column_name"]
             current = next((kind for name, kind in existing_types if name == field), "")
             desired = mysql_type(column["data_type"])
-            current_match = re.fullmatch(r"VARCHAR\((\d+)\)", current, re.IGNORECASE)
-            desired_match = re.fullmatch(r"VARCHAR\((\d+)\)", desired, re.IGNORECASE)
-            needs_widening = bool(
-                current_match and desired_match
-                and int(current_match.group(1)) < int(desired_match.group(1))
-            )
-            if not current_match or needs_widening:
+            current_normalized = current.split("(", 1)[0].upper()
+            needs_widening = desired == "TEXT" and current_normalized not in {
+                "TEXT", "MEDIUMTEXT", "LONGTEXT"
+            }
+            if field not in existing_names or needs_widening:
                 nullable = "NULL" if column["is_nullable"].upper() == "YES" else "NOT NULL"
                 cursor.execute(
                     f"ALTER TABLE {quote(target)} MODIFY COLUMN {quote(field)} {desired} {nullable}"

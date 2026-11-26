@@ -33,6 +33,8 @@ def get_division(name: str) -> DivisionConfig:
     from raqwani_etl.divisions.heavy_equipment_rental.entities import DIVISION_CONFIG as RENTAL_CONFIG
     from raqwani_etl.divisions.healthcare_medical_supplies.entities import DIVISION_CONFIG as HEALTHCARE_CONFIG
     from raqwani_etl.divisions.metro_construction.entities import DIVISION_CONFIG as METRO_CONFIG
+    from raqwani_etl.divisions.piping_fabrication.entities import DIVISION_CONFIG as PIPING_CONFIG
+    from raqwani_etl.divisions.trading.entities import DIVISION_CONFIG as TRADING_CONFIG
 
     registry = {
         METRO_CONFIG.key: METRO_CONFIG,
@@ -45,6 +47,11 @@ def get_division(name: str) -> DivisionConfig:
         HEALTHCARE_CONFIG.key: HEALTHCARE_CONFIG,
         "healthcare": HEALTHCARE_CONFIG,
         "medical_supplies": HEALTHCARE_CONFIG,
+        TRADING_CONFIG.key: TRADING_CONFIG,
+        "industrial_trading": TRADING_CONFIG,
+        PIPING_CONFIG.key: PIPING_CONFIG,
+        "piping_and_fabrication": PIPING_CONFIG,
+        "fabrication": PIPING_CONFIG,
     }
     normalized = name.strip().lower().replace("-", "_")
     if normalized not in registry:

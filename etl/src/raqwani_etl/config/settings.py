@@ -40,7 +40,7 @@ class Settings:
         source_override = os.getenv(f"{prefix}SOURCE_ROOT") if prefix else None
         processed_override = os.getenv(f"{prefix}PROCESSED_ROOT") if prefix else None
 
-        # Only inherit generic SOURCE_ROOT/PROCESSED_ROOT for Metro or when DIVISION was explicitly configured.
+        # Generic roots are Metro defaults, or apply when DIVISION selects that same division.
         if not source_override and (not prefix or env_division == division_config.key):
             source_override = os.getenv("SOURCE_ROOT")
         if not processed_override and (not prefix or env_division == division_config.key):

@@ -3,7 +3,6 @@ from raqwani_etl.divisions import DivisionConfig, METADATA_COLUMNS
 
 SOURCE_FILES = (
     "client_master.csv",
-    "client_master_no_arabic.csv",
     "daily_equipment_timesheet.csv",
     "equipment_category_master.csv",
     "equipment_fleet_master.csv",
