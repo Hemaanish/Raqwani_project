@@ -52,3 +52,27 @@ Schema mismatches, failed batches, archive failures, and failed pipeline runs ar
 ## Scope
 
 This is raw Bronze ingestion only. It does not create Silver/Gold models, cleanse values, enforce business keys, reject duplicates, or apply checksum based skipping. Business column names follow each division's data dictionary, with explicit supplemental schemas for operational CSVs absent from a dictionary and columns present in source headers but missing from a dictionary. Bronze storage types are `VARCHAR` to preserve source text. The Enterprise Data Dictionary folder is reference material and is not extracted into Bronze.
+
+## Metro Bronze-to-Silver ETL
+
+The separate Metro Silver loader reads only the Metro-related tables from MySQL `bronze`; it does not read CSV data or change the Bronze loader. It creates typed target tables in MySQL `silver`. All Silver operational logs, entity logs, rejects, errors, and load checkpoints are created in the explicitly requested `silver_stagging` schema. This spelling is intentional and distinct from the existing Bronze audit schema.
+
+Configure the connection using `DB_HOST`, `DB_PORT`, `DB_USER`, and `DB_PASSWORD`. The database defaults are `BRONZE_DB_NAME=bronze`, `SILVER_DB_NAME=silver`, and `SILVER_STAGING_DB_NAME=silver_stagging`; these may be set in the environment without changing the Bronze ETL's `DB_NAME` or `AUDIT_DB_NAME` settings. The configured MySQL user needs read access to Bronze and create/write access to Silver and `silver_stagging`.
+
+From the `etl/` directory, install the updated package and run:
+
+```powershell
+uv sync
+uv run metro-bronze-to-silver
+```
+
+Useful options:
+
+```powershell
+uv run metro-bronze-to-silver --dry-run
+uv run metro-bronze-to-silver --entity metro_progress_measurement_lines
+uv run metro-bronze-to-silver --resume
+uv run metro-bronze-to-silver --chunk-size 2000
+```
+
+The runner uses the Metro data dictionary plus supplemental schemas for shared client/site tables. It verifies source columns and candidate business keys, applies typed conversion and Metro validation, checks declared foreign-key references against already loaded Silver parents, and upserts by the selected key. Rows failing validation are written to `silver_stagging.etl_silver_reject_log`; unexpected failures go to `etl_silver_error_log`. Key candidates for entities without a declared primary key are explicit in the Metro runner and should be confirmed against actual data before production loads. For exact duplicate business keys, the first deterministic row can load and additional rows are counted and rejected. If rows with the same key have conflicting normalized values, all rows in that key group are rejected for review.
