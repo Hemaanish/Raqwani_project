@@ -8,7 +8,6 @@ typed, validated rows to ``silver``. Silver operational tables are created in
 from __future__ import annotations
 
 import argparse
-import csv
 import hashlib
 import json
 import logging
@@ -30,46 +29,21 @@ from raqwani_etl.divisions.metro_construction.entities import (
     DIVISION_CONFIG,
     SOURCE_FILES,
 )
+from raqwani_etl.silver.divisions.metro_construction.entities import (
+    CHUNK_SIZE_DEFAULT,
+    DIVISION,
+    LOAD_ORDER,
+    TECHNICAL_COLUMNS,
+    TRANSFORMATION_VERSION,
+    key_columns,
+    load_entity_dictionary,
+    source_and_target,
+)
 
 
-DIVISION = "Metro Construction and Maintenance"
 SOURCE_DB_DEFAULT = "bronze"
 TARGET_DB_DEFAULT = "silver"
 CONTROL_DB_DEFAULT = "silver_stagging"
-CHUNK_SIZE_DEFAULT = 5000
-TRANSFORMATION_VERSION = "metro-v3-metro-date-order"
-TECHNICAL_COLUMNS = {
-    "ingested_at": "DATETIME(6) NOT NULL",
-    "updated_at": "DATETIME(6) NOT NULL",
-    "source_table": "VARCHAR(128) NOT NULL",
-    "row_hash": "CHAR(64) NOT NULL",
-}
-
-# The Metro dictionary omits keys on some entities. These candidates follow
-# the domain identifiers in the dictionary and are checked for source-column
-# existence and duplicate keys before the first write.
-METRO_KEY_OVERRIDES = {
-    "client_master.csv": ("client_id",),
-    "project_site_master.csv": ("project_site_id",),
-    "metro_construction_project_master.csv": ("project_id",),
-    "metro_prime_contract_header.csv": ("contract_id",),
-    "metro_interim_payment_certificate_invoice.csv": ("ipc_invoice_id",),
-}
-
-LOAD_ORDER = (
-    "client_master.csv",
-    "project_site_master.csv",
-    "metro_trade_discipline_master.csv",
-    "metro_boq_bill_of_quantities_master.csv",
-    "metro_construction_material_catalog.csv",
-    "metro_skilled_manpower_master.csv",
-    "metro_construction_project_master.csv",
-    "metro_prime_contract_header.csv",
-    "metro_progress_measurement_lines.csv",
-    "metro_material_site_delivery_note.csv",
-    "metro_site_inspection_request_qa_log.csv",
-    "metro_interim_payment_certificate_invoice.csv",
-)
 
 AUDIT_DDL = {
     "etl_silver_batch_log": """
@@ -178,35 +152,6 @@ def quote_identifier(value: str) -> str:
 
 def qualified(database: str, table: str) -> str:
     return f"{quote_identifier(database)}.{quote_identifier(table)}"
-
-
-def load_dictionary(path: Path) -> dict[str, list[dict[str, str]]]:
-    with path.open("r", encoding="utf-8-sig", newline="") as stream:
-        grouped: dict[str, list[dict[str, str]]] = {}
-        for row in csv.DictReader(stream):
-            grouped.setdefault(row["table_name"], []).append(row)
-    return grouped
-
-
-def source_and_target(filename: str) -> tuple[str, str]:
-    stem = Path(filename).stem
-    source = f"{stem}_bronze"
-    silver_stem = stem if stem.startswith("metro_") else f"metro_{stem}"
-    return source, f"{silver_stem}_silver"
-
-
-def key_columns(filename: str, columns: list[dict[str, str]]) -> tuple[str, ...]:
-    override = METRO_KEY_OVERRIDES.get(filename)
-    if override:
-        return override
-    declared = tuple(
-        col["column_name"]
-        for col in columns
-        if col.get("key_type", "").strip().upper() == "PRIMARY KEY"
-    )
-    if not declared:
-        raise ValueError(f"No verified or configured business key for {filename}")
-    return declared
 
 
 def mysql_type(dictionary_type: str) -> str:
@@ -888,7 +833,7 @@ def main(argv: list[str] | None = None) -> int:
     for name in (bronze_db, silver_db, control_db):
         quote_identifier(name)
     dictionary_path = settings.source_root / DIVISION_CONFIG.dictionary_filename
-    dictionary = load_dictionary(dictionary_path)
+    dictionary = load_entity_dictionary(dictionary_path)
     selected = set(args.entity or [])
     filenames = [filename for filename in LOAD_ORDER if not selected or filename in selected or Path(filename).stem in selected]
     unknown = selected - set(SOURCE_FILES) - {Path(name).stem for name in SOURCE_FILES}
@@ -897,9 +842,6 @@ def main(argv: list[str] | None = None) -> int:
     missing_dict = [filename for filename in filenames if filename not in dictionary and filename not in DIVISION_CONFIG.supplemental_entities]
     if missing_dict:
         raise ValueError(f"Missing Metro dictionary entities: {missing_dict}")
-    for filename, entity_columns in DIVISION_CONFIG.supplemental_entities.items():
-        dictionary.setdefault(filename, [dict(col) for col in entity_columns])
-
     logger = logging.getLogger("raqwani_etl.silver.metro")
     logger.setLevel(logging.INFO)
     if not logger.handlers:

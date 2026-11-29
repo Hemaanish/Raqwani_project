@@ -1,6 +1,18 @@
 # Metro Bronze-to-Silver loader
 
-This package contains the Metro-only Silver implementation. It reads MySQL Bronze tables and writes typed Silver tables; it does not read CSV files.
+This package contains the Metro-only Silver implementation. It reads MySQL Bronze tables and writes typed Silver tables; it does not read CSV files. Shared Silver processing lives directly under `silver/`; Metro-specific entity configuration lives under `silver/divisions/metro_construction/`, following the Bronze division organization.
+
+```text
+silver/
+├── metro.py
+├── divisions/
+│   └── metro_construction/
+│       ├── __init__.py
+│       └── entities.py
+└── README.md
+```
+
+`divisions/metro_construction/entities.py` owns Metro's Silver load order, source-to-target naming, key overrides, technical columns, and dictionary supplementation. `metro.py` remains the runner and CLI implementation. When another division receives a Silver pipeline, add a peer folder under `silver/divisions/` for that division's entity metadata.
 
 ## Naming and table mapping
 
