@@ -16,6 +16,11 @@ healthcare-medical-supplies-etl = "raqwani_etl.cli:main_healthcare_medical_suppl
 trading-etl = "raqwani_etl.cli:main_trading"
 piping-fabrication-etl = "raqwani_etl.cli:main_piping_fabrication"
 metro-bronze-to-silver = "raqwani_etl.silver.metro:main"
+ecotech-shutdown-silver = "raqwani_etl.silver.ecotech_shutdown:main"
+healthcare-medical-supplies-silver = "raqwani_etl.silver.healthcare_medical_supplies:main"
+heavy-equipment-rental-silver = "raqwani_etl.silver.heavy_equipment_rental:main"
+piping-fabrication-silver = "raqwani_etl.silver.piping_fabrication:main"
+industrial-trading-silver = "raqwani_etl.silver.industrial_trading:main"
 
 [build-system]
 requires = ["hatchling"]

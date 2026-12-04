@@ -60,6 +60,14 @@ DIVISION_CONFIG = DivisionConfig(
             "is_nullable": "YES",
             "position": "1",
         },),
+        "spool_qa_inspection_log.csv": ({
+            "table_name": "spool_qa_inspection_log.csv",
+            "column_name": "inspection_id",
+            "data_type": "VARCHAR(50)",
+            "key_type": "PRIMARY KEY",
+            "is_nullable": "NO",
+            "position": "1",
+        },),
     },
     supplemental_entities={
         "client_master.csv": _schema("client_master.csv", _CLIENT_COLUMNS),

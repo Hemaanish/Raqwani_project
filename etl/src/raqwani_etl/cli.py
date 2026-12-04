@@ -88,11 +88,16 @@ def write_control(cursor, settings, batch_id, load_id, control_name,
 
 
 def archive_file(source: Path, processed_root: Path) -> Path:
+    """Move a loaded source to processed storage with its UTC load timestamp."""
     processed_root.mkdir(parents=True, exist_ok=True)
-    destination = processed_root / source.name
-    if destination.exists():
-        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
-        destination = processed_root / f"{source.stem}__{stamp}{source.suffix}"
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
+    destination = processed_root / f"{source.stem}__{stamp}{source.suffix}"
+
+    # Never replace an existing Bronze archive, even on a repeated timestamp.
+    sequence = 1
+    while destination.exists():
+        destination = processed_root / f"{source.stem}__{stamp}_{sequence}{source.suffix}"
+        sequence += 1
     source.rename(destination)
     return destination
 
