@@ -21,6 +21,9 @@ CREATE TABLE IF NOT EXISTS `silver`.`medical_product_catalog_silver` (
   `sfda_mdma_number` VARCHAR(50) NOT NULL,
   `storage_condition` VARCHAR(255) NOT NULL,
   `unit_of_measure` VARCHAR(255) NOT NULL,
+  `uom_code` VARCHAR(20) NULL,
+  `pack_conversion_qty` DECIMAL(14,2) NULL,
+  `base_unit_code` VARCHAR(20) NULL,
   `unit_cost_sar` DECIMAL(18,2) NOT NULL,
   `unit_price_sar` DECIMAL(18,2) NOT NULL,
   `quantity_on_hand` DECIMAL(14,2) NOT NULL,
@@ -124,6 +127,7 @@ CREATE TABLE IF NOT EXISTS `silver`.`medical_biomedical_service_log_silver` (
   `calibration_standard` VARCHAR(255) NOT NULL,
   `inspection_result` VARCHAR(255) NOT NULL,
   `biomedical_engineer_name` VARCHAR(255) NOT NULL,
+  `biomedical_engineer_designation` VARCHAR(100) NULL,
   `sfda_cert_number` VARCHAR(50) NOT NULL,
   `ingested_at` DATETIME(6) NOT NULL,
   `updated_at` DATETIME(6) NOT NULL,
@@ -141,6 +145,9 @@ CREATE TABLE IF NOT EXISTS `silver`.`medical_order_and_deployment_lines_silver` 
   `batch_lot_number` VARCHAR(255) NOT NULL,
   `quantity_or_duration` DECIMAL(14,2) NOT NULL,
   `unit_of_measure` VARCHAR(255) NOT NULL,
+  `uom_code` VARCHAR(20) NULL,
+  `pack_conversion_qty` DECIMAL(14,2) NULL,
+  `base_unit_code` VARCHAR(20) NULL,
   `unit_rate_sar` DECIMAL(18,2) NOT NULL,
   `line_total_sar` DECIMAL(18,2) NOT NULL,
   `deployment_location` VARCHAR(255) NOT NULL,
@@ -164,6 +171,7 @@ CREATE TABLE IF NOT EXISTS `silver`.`medical_dispatch_delivery_note_silver` (
   `transport_vehicle_plate` VARCHAR(255) NOT NULL,
   `driver_name` VARCHAR(255) NOT NULL,
   `temperature_datalogger_check` DECIMAL(5,2) NOT NULL,
+  `temperature_datalogger_status` VARCHAR(255) NULL,
   `handover_inspection_status` VARCHAR(50) NOT NULL,
   `ingested_at` DATETIME(6) NOT NULL,
   `updated_at` DATETIME(6) NOT NULL,
@@ -191,4 +199,40 @@ CREATE TABLE IF NOT EXISTS `silver`.`medical_sales_invoice_silver` (
   `source_table` VARCHAR(128) NOT NULL,
   `row_hash` CHAR(64) NOT NULL,
   PRIMARY KEY (`invoice_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`medical_category_client_type_silver` (
+  `category_id` VARCHAR(50) NOT NULL,
+  `client_type` VARCHAR(255) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `source_record_id` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`category_id`, `client_type`),
+  KEY `ix_medical_category_client_type` (`client_type`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`medical_fleet_unit_equipment_silver` (
+  `unit_id` VARCHAR(50) NOT NULL,
+  `equipment_name` VARCHAR(255) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `source_record_id` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`unit_id`, `equipment_name`),
+  KEY `ix_medical_fleet_equipment_name` (`equipment_name`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`medical_service_test_equipment_silver` (
+  `service_log_id` VARCHAR(50) NOT NULL,
+  `test_equipment_name` VARCHAR(255) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `source_record_id` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`service_log_id`, `test_equipment_name`),
+  KEY `ix_medical_test_equipment_name` (`test_equipment_name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
