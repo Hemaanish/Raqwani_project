@@ -53,26 +53,23 @@ Schema mismatches, failed batches, archive failures, and failed pipeline runs ar
 
 This is raw Bronze ingestion only. It does not create Silver/Gold models, cleanse values, enforce business keys, reject duplicates, or apply checksum based skipping. Business column names follow each division's data dictionary, with explicit supplemental schemas for operational CSVs absent from a dictionary and columns present in source headers but missing from a dictionary. Bronze storage types are `VARCHAR` to preserve source text. The Enterprise Data Dictionary folder is reference material and is not extracted into Bronze.
 
-## Metro Bronze-to-Silver ETL
+## Silver ETL modules
 
-The separate Metro Silver loader reads only the Metro-related tables from MySQL `bronze`; it does not read CSV data or change the Bronze loader. It creates typed target tables in MySQL `silver`. All Silver operational logs, entity logs, rejects, errors, and load checkpoints are created in the explicitly requested `silver_stagging` schema. This spelling is intentional and distinct from the existing Bronze audit schema.
+Each division has its own Silver pipeline module and matching `<division>_transformation.py` module under `src/raqwani_etl/silver/`. The existing `metro.py` remains the Metro entry point. All six pipelines read MySQL Bronze tables, write typed tables to `silver`, and store ETL logs, checkpoints, rejects, and errors in `silver_stagging`.
 
-Configure the connection using `DB_HOST`, `DB_PORT`, `DB_USER`, and `DB_PASSWORD`. The database defaults are `BRONZE_DB_NAME=bronze`, `SILVER_DB_NAME=silver`, and `SILVER_STAGING_DB_NAME=silver_stagging`; these may be set in the environment without changing the Bronze ETL's `DB_NAME` or `AUDIT_DB_NAME` settings. The configured MySQL user needs read access to Bronze and create/write access to Silver and `silver_stagging`.
+Before running a Silver pipeline, apply the SQL-only DDL scripts in `sql/silver/` in filename order. From the `etl/` directory, run `python scripts/apply_silver_ddl.py`; it uses the same `.env` MySQL credentials as the loaders and verifies the shared/control tables afterward. The scripts create the two databases, shared `client_master_silver` and `project_site_master_silver` targets, control tables, and division targets. Each table has only its configured primary key; business columns that look like foreign keys remain ordinary columns and are not checked for parent existence. The two shared master Bronze tables load into the same shared Silver targets from any division.
 
-From the `etl/` directory, install the updated package and run:
+From the `etl/` directory, install the updated package and run a division command:
 
 ```powershell
 uv sync
-uv run metro-bronze-to-silver
+uv run ecotech-shutdown-silver
+uv run healthcare-medical-supplies-silver
+uv run heavy-equipment-rental-silver
+uv run piping-fabrication-silver
+uv run industrial-trading-silver
 ```
 
-Useful options:
+Each command supports `--dry-run`, `--resume`, `--entity <table_stem>`, and `--chunk-size <rows>`. The existing Metro command is still `uv run metro-bronze-to-silver`.
 
-```powershell
-uv run metro-bronze-to-silver --dry-run
-uv run metro-bronze-to-silver --entity metro_progress_measurement_lines
-uv run metro-bronze-to-silver --resume
-uv run metro-bronze-to-silver --chunk-size 2000
-```
-
-The runner uses the Metro data dictionary plus supplemental schemas for shared client/site tables. It verifies source columns and candidate business keys, applies typed conversion and Metro validation, checks declared foreign-key references against already loaded Silver parents, and upserts by the selected key. Rows failing validation are written to `silver_stagging.etl_silver_reject_log`; unexpected failures go to `etl_silver_error_log`. Key candidates for entities without a declared primary key are explicit in the Metro runner and should be confirmed against actual data before production loads. For exact duplicate business keys, the first deterministic row can load and additional rows are counted and rejected. If rows with the same key have conflicting normalized values, all rows in that key group are rejected for review.
+Common processing standardizes dictionary-mapped types, preserves identifiers as text, validates required values and keys, and records exact duplicate extras and all rows in conflicting duplicate-key groups in `silver_stagging.etl_silver_reject_log`. Division-specific transformations and business checks live in their `<division>_transformation.py` modules. No division needs another division's Silver load to pass foreign-key checks. Piping QA uses the source `inspection_id`, supplemental to the original dictionary; the Bronze table must include that field before loading it to Silver.

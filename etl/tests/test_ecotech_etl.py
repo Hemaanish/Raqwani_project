@@ -2,6 +2,7 @@
 import os
 from pathlib import Path
 import sys
+import tempfile
 import types
 import unittest
 from unittest.mock import MagicMock, patch
@@ -20,7 +21,7 @@ if "pymysql" not in sys.modules:
     sys.modules["pymysql"] = pymysql_stub
     sys.modules["pymysql.cursors"] = cursors_stub
 
-from raqwani_etl.cli import load_dictionary  # noqa: E402
+from raqwani_etl.cli import archive_file, load_dictionary  # noqa: E402
 from raqwani_etl.config.settings import Settings  # noqa: E402
 from raqwani_etl.divisions import get_division  # noqa: E402
 from raqwani_etl.divisions.ecotech.entities import DIVISION_NAME, SOURCE_FILES, SOURCE_SYSTEM  # noqa: E402
@@ -54,6 +55,22 @@ class TestEcotechDivisionConfig(unittest.TestCase):
 
 
 class TestEcotechSchemaAndDiscovery(unittest.TestCase):
+    def test_archive_file_always_adds_a_utc_timestamp(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            source = root / "client_master.csv"
+            processed = root / "processed"
+            source.write_text("client_id\nC-001\n", encoding="utf-8")
+
+            archived = archive_file(source, processed)
+
+            self.assertFalse(source.exists())
+            self.assertTrue(archived.is_file())
+            self.assertRegex(
+                archived.name,
+                r"^client_master__\d{8}T\d{6}\.\d{6}Z\.csv$",
+            )
+
     def test_discover_sources_finds_all_11_ecotech_csvs(self):
         if not ECOTECH_DATA_DIR.is_dir():
             self.skipTest("Ecotech data directory not present")

@@ -1,0 +1,220 @@
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_category_master_silver` (
+  `dimension_id` VARCHAR(50) NOT NULL,
+  `dimension_name` VARCHAR(255) NOT NULL,
+  `tagline` VARCHAR(255) NOT NULL,
+  `description` VARCHAR(255) NOT NULL,
+  `key_elements` VARCHAR(255) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`dimension_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_piping_metallurgy_master_silver` (
+  `material_code` VARCHAR(50) NOT NULL,
+  `material_family` VARCHAR(255) NOT NULL,
+  `standard_spec` VARCHAR(255) NOT NULL,
+  `aramco_spec_class` VARCHAR(100) NOT NULL,
+  `flange_spec` VARCHAR(255) NOT NULL,
+  `fitting_spec` VARCHAR(255) NOT NULL,
+  `service_temperature_range` DECIMAL(5,2) NOT NULL,
+  `corrosion_allowance_mm` VARCHAR(255) NOT NULL,
+  `typical_application` VARCHAR(255) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`material_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_welding_procedure_wps_master_silver` (
+  `wps_id` VARCHAR(255) NOT NULL,
+  `procedure_title` VARCHAR(255) NOT NULL,
+  `welding_process` VARCHAR(255) NOT NULL,
+  `base_material_p_number` VARCHAR(255) NOT NULL,
+  `filler_metal_aws_class` VARCHAR(255) NOT NULL,
+  `thickness_range_qualified_mm` VARCHAR(255) NOT NULL,
+  `diameter_range_qualified_inch` DECIMAL(10,2) NOT NULL,
+  `preheat_temperature_c` DECIMAL(5,2) NOT NULL,
+  `pwht_required` VARCHAR(255) NOT NULL,
+  `aramco_approval_code` VARCHAR(100) NOT NULL,
+  `qualified_standard` VARCHAR(255) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`wps_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_facility_master_silver` (
+  `facility_id` VARCHAR(50) NOT NULL,
+  `facility_name` VARCHAR(255) NOT NULL,
+  `city` VARCHAR(255) NOT NULL,
+  `region` VARCHAR(255) NOT NULL,
+  `location_address` VARCHAR(255) NOT NULL,
+  `covered_shop_area_sqm` VARCHAR(255) NOT NULL,
+  `open_laydown_yard_sqm` VARCHAR(255) NOT NULL,
+  `monthly_spool_capacity_dia_inch` VARCHAR(255) NOT NULL,
+  `overhead_crane_capacity_tons` VARCHAR(255) NOT NULL,
+  `certified_welding_bays` VARCHAR(255) NOT NULL,
+  `hydrostatic_test_bays` VARCHAR(255) NOT NULL,
+  `facility_manager` VARCHAR(255) NOT NULL,
+  `aramco_approved_shop` VARCHAR(100) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`facility_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_piping_product_catalog_silver` (
+  `dimension_id` VARCHAR(50) NULL,
+  `item_sku` VARCHAR(50) NOT NULL,
+  `component_category` VARCHAR(255) NOT NULL,
+  `brand_manufacturer` VARCHAR(255) NOT NULL,
+  `item_description` VARCHAR(255) NOT NULL,
+  `part_model_number` VARCHAR(255) NOT NULL,
+  `material_grade` VARCHAR(255) NOT NULL,
+  `nominal_pipe_size` VARCHAR(255) NOT NULL,
+  `pressure_rating_schedule` VARCHAR(255) NOT NULL,
+  `end_connection_type` VARCHAR(255) NOT NULL,
+  `unit_cost_sar` DECIMAL(18,2) NOT NULL,
+  `unit_selling_price_sar` DECIMAL(18,2) NOT NULL,
+  `quantity_on_hand` DECIMAL(14,2) NOT NULL,
+  `quantity_allocated` DECIMAL(14,2) NOT NULL,
+  `quantity_available` DECIMAL(14,2) NOT NULL,
+  `quantity_sold_ytd` DECIMAL(14,2) NOT NULL,
+  `total_sales_value_sar` DECIMAL(18,2) NOT NULL,
+  `reorder_level_qty` DECIMAL(14,2) NOT NULL,
+  `stock_status` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`item_sku`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_job_order_header_silver` (
+  `job_order_id` VARCHAR(50) NOT NULL,
+  `job_order_number` VARCHAR(255) NOT NULL,
+  `client_id` VARCHAR(50) NOT NULL,
+  `client_name` VARCHAR(255) NOT NULL,
+  `project_site_id` VARCHAR(50) NOT NULL,
+  `project_title` VARCHAR(255) NOT NULL,
+  `application_category` VARCHAR(255) NOT NULL,
+  `primary_metallurgy_code` VARCHAR(255) NOT NULL,
+  `qualified_wps_id` VARCHAR(255) NOT NULL,
+  `fabrication_facility_id` VARCHAR(255) NOT NULL,
+  `total_diameter_inches` DECIMAL(10,2) NOT NULL,
+  `contract_value_sar` DECIMAL(18,2) NOT NULL,
+  `client_po_contract_ref` VARCHAR(255) NOT NULL,
+  `start_date` DATE NOT NULL,
+  `target_completion_date` DATE NOT NULL,
+  `job_order_status` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`job_order_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_pipe_spool_tracking_lines_silver` (
+  `spool_id` VARCHAR(50) NOT NULL,
+  `job_order_id` VARCHAR(50) NOT NULL,
+  `spool_tag_number` VARCHAR(255) NOT NULL,
+  `isometric_drawing_number` VARCHAR(255) NOT NULL,
+  `nominal_pipe_size` VARCHAR(255) NOT NULL,
+  `schedule_wall_thickness` VARCHAR(255) NOT NULL,
+  `material_code` VARCHAR(255) NOT NULL,
+  `total_weld_joints` INT NOT NULL,
+  `spool_diameter_inches` DECIMAL(10,2) NOT NULL,
+  `cutting_date` DATE NOT NULL,
+  `fitup_date` DATE NOT NULL,
+  `welding_completion_date` DATE NOT NULL,
+  `assigned_welder_id` VARCHAR(255) NOT NULL,
+  `ndt_inspection_result` VARCHAR(255) NOT NULL,
+  `hydrostatic_test_pressure_bar` DECIMAL(10,2) NOT NULL,
+  `spool_status` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`spool_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_pipe_spool_bom_component_lines_silver` (
+  `bom_line_id` VARCHAR(255) NOT NULL,
+  `spool_id` VARCHAR(1024) NULL,
+  `item_sku` VARCHAR(1024) NULL,
+  `component_category` VARCHAR(1024) NULL,
+  `component_quantity` DECIMAL(14,2) NULL,
+  `unit_cost_sar` DECIMAL(18,2) NULL,
+  `extended_cost_sar` DECIMAL(18,2) NULL,
+  `weld_joint_number` VARCHAR(1024) NULL,
+  `installation_status` VARCHAR(1024) NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`bom_line_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_spool_qa_inspection_log_silver` (
+  `inspection_id` VARCHAR(255) NOT NULL,
+  `spool_id` VARCHAR(50) NOT NULL,
+  `job_order_id` VARCHAR(50) NOT NULL,
+  `inspection_type` VARCHAR(255) NOT NULL,
+  `applicable_code_standard` VARCHAR(255) NOT NULL,
+  `inspector_certification_badge` VARCHAR(255) NOT NULL,
+  `test_result` VARCHAR(255) NOT NULL,
+  `clearance_date` DATE NOT NULL,
+  `client_tpi_signoff` VARCHAR(255) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`inspection_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_delivery_note_silver` (
+  `delivery_note_id` VARCHAR(50) NOT NULL,
+  `delivery_note_number` VARCHAR(255) NOT NULL,
+  `job_order_id` VARCHAR(50) NOT NULL,
+  `client_id` VARCHAR(50) NOT NULL,
+  `destination_project_site_id` VARCHAR(50) NOT NULL,
+  `dispatch_facility_id` VARCHAR(255) NOT NULL,
+  `delivery_date` DATE NOT NULL,
+  `carrier_lowbed_plate` VARCHAR(255) NOT NULL,
+  `driver_name` VARCHAR(255) NOT NULL,
+  `delivered_spools_count` INT NOT NULL,
+  `total_diameter_inches_delivered` DECIMAL(10,2) NOT NULL,
+  `delivery_status` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`delivery_note_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `silver`.`fabrication_sales_invoice_silver` (
+  `invoice_id` VARCHAR(50) NOT NULL,
+  `invoice_number` VARCHAR(255) NOT NULL,
+  `invoice_date` DATE NOT NULL,
+  `job_order_id` VARCHAR(50) NOT NULL,
+  `client_id` VARCHAR(50) NOT NULL,
+  `client_name` VARCHAR(255) NOT NULL,
+  `project_site_id` VARCHAR(50) NOT NULL,
+  `milestone_description` VARCHAR(255) NOT NULL,
+  `diameter_inches_billed` DECIMAL(10,2) NOT NULL,
+  `subtotal_amount_sar` DECIMAL(18,2) NOT NULL,
+  `vat_15_percent_sar` DECIMAL(18,2) NOT NULL,
+  `total_invoice_amount_sar` DECIMAL(18,2) NOT NULL,
+  `client_ses_or_po_reference` VARCHAR(50) NOT NULL,
+  `payment_status` VARCHAR(50) NOT NULL,
+  `ingested_at` DATETIME(6) NOT NULL,
+  `updated_at` DATETIME(6) NOT NULL,
+  `source_table` VARCHAR(128) NOT NULL,
+  `row_hash` CHAR(64) NOT NULL,
+  PRIMARY KEY (`invoice_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
