@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import inspect
 import logging
 import os
 import re
@@ -18,7 +19,7 @@ from pymysql.cursors import DictCursor
 
 from raqwani_etl.config.settings import Settings
 from raqwani_etl.divisions import DivisionConfig, get_division
-from raqwani_etl.silver import metro as shared
+from raqwani_etl.silver import common as shared
 from raqwani_etl.silver.shared_entities import SHARED_MASTER_COLUMNS
 
 
@@ -40,12 +41,6 @@ def _dictionary(division: DivisionConfig, path: Path, transform) -> dict[str, li
                 known.add(extra["column_name"])
     for filename, columns in division.supplemental_entities.items():
         grouped.setdefault(filename, [dict(column) for column in columns])
-    for filename, overrides in getattr(transform, "COLUMN_TYPE_OVERRIDES", {}).items():
-        by_name = {column["column_name"]: column for column in grouped.get(filename, [])}
-        for column_name, data_type in overrides.items():
-            if column_name not in by_name:
-                raise ValueError(f"Silver type override references unknown column {filename}.{column_name}")
-            by_name[column_name]["data_type"] = data_type
     for filename, columns in SHARED_MASTER_COLUMNS.items():
         merged = [dict(column) for column in columns]
         known = {column["column_name"] for column in merged}
@@ -55,14 +50,17 @@ def _dictionary(division: DivisionConfig, path: Path, transform) -> dict[str, li
                 merged.insert(max(0, min(position, len(merged))), dict(extra))
                 known.add(extra["column_name"])
         source_only = getattr(transform, "SOURCE_ONLY_COLUMNS", {}).get(filename, set())
-        merged = [column for column in merged if column["column_name"] not in source_only]
-        grouped[filename] = merged
+        grouped[filename] = [column for column in merged if column["column_name"] not in source_only]
     for filename, source_only in getattr(transform, "SOURCE_ONLY_COLUMNS", {}).items():
         if filename in grouped and filename not in SHARED_MASTER_COLUMNS:
-            grouped[filename] = [
-                column for column in grouped[filename]
-                if column["column_name"] not in source_only
-            ]
+            grouped[filename] = [column for column in grouped[filename]
+                                 if column["column_name"] not in source_only]
+    for filename, overrides in getattr(transform, "COLUMN_TYPE_OVERRIDES", {}).items():
+        by_name = {column["column_name"]: column for column in grouped.get(filename, [])}
+        for column_name, data_type in overrides.items():
+            if column_name not in by_name:
+                raise ValueError(f"Silver type override references unknown column {filename}.{column_name}")
+            by_name[column_name]["data_type"] = data_type
     return grouped
 
 
@@ -86,39 +84,131 @@ def _target(transform, filename: str) -> tuple[str, str]:
     return source, f"{target_stem}_silver"
 
 
-def _normalize(raw: dict[str, Any], filename: str, columns: list[dict[str, str]], keys: tuple[str, ...], transform):
+def _normalize(raw: dict[str, Any], filename: str, columns: list[dict[str, str]], keys: tuple[str, ...], transform,
+               references=None):
     values: dict[str, Any] = {}
     findings: list[tuple[str, str, str]] = []
+    derived = set(getattr(transform, "DERIVED_COLUMNS", {}).get(filename, ()))
+    boolean_fields = getattr(transform, "BOOL_FIELDS", set())
     for column in columns:
         name = column["column_name"]
+        is_boolean = (Path(filename).stem, name) in boolean_fields
         try:
             value = transform.transform_value(raw.get(name), column["data_type"], name)
         except (ValueError, ArithmeticError, OverflowError) as exc:
-            findings.append(("TYPE_CONVERSION", "ERROR", f"{name}: {exc}"))
+            rule_id = "RULE_INVALID_BOOLEAN" if is_boolean else "TYPE_CONVERSION"
+            findings.append((rule_id, "ERROR", f"{name}: {exc}"))
             continue
-        if value is None and column["is_nullable"].strip().upper() != "YES":
-            findings.append(("REQUIRED_VALUE", "ERROR", f"required column {name} is empty"))
+        if value is None and name not in derived and column["is_nullable"].strip().upper() != "YES":
+            rule_id = "RULE_INVALID_BOOLEAN" if is_boolean else "REQUIRED_VALUE"
+            findings.append((rule_id, "ERROR", f"required column {name} is empty or invalid"))
         if name in keys and isinstance(value, str):
             match = re.fullmatch(r"VARCHAR\((\d+)\)", shared.target_column_type(column, True))
             if match and len(value) > int(match.group(1)):
                 findings.append(("BUSINESS_KEY_TOO_LONG", "ERROR",
                                  f"{name} length {len(value)} exceeds Silver key capacity {match.group(1)}"))
         values[name] = value
-    if any(
-        values.get(name) is None
-        or not str(values.get(name)).strip()
-        or str(values.get(name)).strip().casefold() == "null"
-        for name in keys
-    ):
-        findings.append(("BUSINESS_KEY_REQUIRED", "ERROR", f"missing business key: {', '.join(keys)}"))
+    if any(values.get(name) is None or (isinstance(values.get(name), str) and values[name].strip().casefold() in {"", "null"}) for name in keys):
+        findings.append(("RULE_PK_NULL", "CRITICAL", f"missing or blank primary key: {', '.join(keys)}"))
+    values["__source_table"] = f"{Path(filename).stem}_bronze"
     transform_row = getattr(transform, "transform_row", None)
     if transform_row:
         findings.extend(transform_row(values, raw, filename))
-    values["__source_table"] = f"{Path(filename).stem}_bronze"
-    findings.extend(transform.validate_row(values, filename))
-    if any(severity == "ERROR" for _, severity, _ in findings):
+    validator = transform.validate_row
+    parameters = inspect.signature(validator).parameters.values()
+    accepts_references = any(parameter.name == "references" or
+                             parameter.kind == inspect.Parameter.VAR_KEYWORD
+                             for parameter in parameters)
+    if accepts_references:
+        findings.extend(validator(values, filename, references=references))
+    else:
+        findings.extend(validator(values, filename))
+    if any(severity in {"ERROR", "CRITICAL"} for _, severity, _ in findings):
         return None, findings
     return values, findings
+
+
+def _sync_configured_target_types(connection, silver_db: str, target: str, columns, keys) -> None:
+    """Align business columns to the transformation manifest; preserve all metadata."""
+    technical = {"ingested_at", "updated_at", "source_table", "row_hash",
+                 "_source_file_name", "_source_system", "_division_name", "_load_id", "_ingested_at"}
+    with connection.cursor() as cursor:
+        cursor.execute(
+            "SELECT COLUMN_NAME AS column_name, DATA_TYPE AS data_type, COLUMN_TYPE AS column_type "
+            "FROM information_schema.columns WHERE table_schema=%s AND table_name=%s", (silver_db, target))
+        existing = {row["column_name"]: row for row in cursor.fetchall()}
+        if not existing:
+            return
+        for column in columns:
+            name = column["column_name"]
+            if name in technical:
+                continue
+            desired = shared.target_column_type(column, is_key=name in keys)
+            nullable = name not in keys and column.get("is_nullable", "").strip().upper() == "YES"
+            if name not in existing:
+                cursor.execute(
+                    f"ALTER TABLE {shared.qualified(silver_db, target)} ADD COLUMN "
+                    f"{shared.quote_identifier(name)} {desired} {'NULL' if nullable else 'NOT NULL DEFAULT 0'}")
+                continue
+            actual = existing[name]["column_type"].upper()
+            if actual != desired.upper():
+                if desired.upper() == "TINYINT(1)" and actual.startswith("VARCHAR"):
+                    column_sql = shared.quote_identifier(name)
+                    cursor.execute(
+                        f"UPDATE {shared.qualified(silver_db, target)} SET {column_sql}=CASE "
+                        f"WHEN LOWER(TRIM({column_sql})) IN ('true','t','yes','y','1','active') THEN 1 "
+                        f"WHEN LOWER(TRIM({column_sql})) IN ('false','f','no','n','0','inactive') THEN 0 "
+                        "ELSE 0 END")
+                cursor.execute(
+                    f"ALTER TABLE {shared.qualified(silver_db, target)} MODIFY COLUMN "
+                    f"{shared.quote_identifier(name)} {desired} "
+                    f"{'NULL' if nullable else 'NOT NULL'}")
+
+
+def _load_references(connection, filename, transform, bronze_db: str, silver_db: str) -> dict[str, Any]:
+    references: dict[str, Any] = {}
+    specs = getattr(transform, "REFERENCE_SPECS", {}).get(filename, {})
+    with connection.cursor() as cursor:
+        for ref_name, spec in specs.items():
+            table, key, *attributes = spec
+            fields = (key, *attributes)
+            cursor.execute(f"SELECT {','.join(shared.quote_identifier(field) for field in fields)} "
+                           f"FROM {shared.qualified(silver_db, table)}")
+            rows = cursor.fetchall()
+            references[ref_name] = ({row[key]: row for row in rows} if attributes
+                                    else {row[key] for row in rows})
+
+        if filename == "pipe_spool_tracking_lines.csv":
+            cursor.execute(f"SELECT spool_id,test_result,client_tpi_signoff FROM "
+                           f"{shared.qualified(bronze_db, 'spool_qa_inspection_log_bronze')}")
+            passing = set()
+            for row in cursor.fetchall():
+                try:
+                    signed = transform.transform_value(row["client_tpi_signoff"], "BOOLEAN", "client_tpi_signoff")
+                except (ValueError, ArithmeticError):
+                    continue
+                if str(row["test_result"] or "").strip().casefold() == "pass" and signed == 1:
+                    passing.add(row["spool_id"])
+            references["qa_passed_signed_spools"] = passing
+
+        if filename == "fabrication_sales_invoice.csv":
+            cursor.execute(f"SELECT TRIM(invoice_number) AS invoice_number,COUNT(*) AS n FROM "
+                           f"{shared.qualified(bronze_db, 'fabrication_sales_invoice_bronze')} "
+                           "GROUP BY TRIM(invoice_number) HAVING COUNT(*)>1")
+            references["duplicate_invoice_numbers"] = {row["invoice_number"] for row in cursor.fetchall()}
+            cursor.execute(f"SELECT job_order_id,diameter_inches_billed,TRIM(invoice_number) AS invoice_number FROM "
+                           f"{shared.qualified(bronze_db, 'fabrication_sales_invoice_bronze')}")
+            totals: dict[str, Any] = {}
+            for row in cursor.fetchall():
+                if row["job_order_id"] is None or row["invoice_number"] in references["duplicate_invoice_numbers"]:
+                    continue
+                try:
+                    value = transform.transform_value(row["diameter_inches_billed"], "DECIMAL(10,2)", "diameter_inches_billed")
+                except (ValueError, ArithmeticError, OverflowError):
+                    continue
+                totals[row["job_order_id"]] = totals.get(row["job_order_id"], 0) + value
+            references["billed_diameter_totals"] = totals
+    return references
 
 
 def _save_state(cursor, control_db: str, source: str, target: str, batch_id: str,
@@ -136,7 +226,9 @@ def _save_state(cursor, control_db: str, source: str, target: str, batch_id: str
     )
 
 
-def _preflight(connection, bronze_db: str, source: str, columns, keys, filename, transform):
+def _preflight(connection, bronze_db: str, source: str, columns, keys, filename, transform, references=None):
+    derived = set(getattr(transform, "DERIVED_COLUMNS", {}).get(filename, ()))
+    source_columns = [column for column in columns if column["column_name"] not in derived]
     key_sql = ",".join(shared.quote_identifier(key) for key in keys)
     with connection.cursor() as cursor:
         cursor.execute(
@@ -146,27 +238,35 @@ def _preflight(connection, bronze_db: str, source: str, columns, keys, filename,
         groups = cursor.fetchall()
         duplicate_count = sum(int(row["n"]) - 1 for row in groups)
         conflicting = set()
-        derived = getattr(transform, "DERIVED_COLUMNS", {}).get(filename, set())
-        source_only = getattr(transform, "SOURCE_ONLY_COLUMNS", {}).get(filename, set())
-        source_columns = list(dict.fromkeys(
-            [col["column_name"] for col in columns if col["column_name"] not in derived]
-            + list(source_only)
-        ))
-        fields = ",".join(shared.quote_identifier(name) for name in source_columns)
+        latest_survivors = {}
+        fields = ",".join(shared.quote_identifier(col["column_name"]) for col in source_columns)
+        if Path(filename).stem == "pipe_spool_tracking_lines":
+            fields += ",`_ingested_at`,`_load_id`"
         where = " AND ".join(f"{shared.quote_identifier(key)}=%s" for key in keys)
         for group in groups:
             cursor.execute(
                 f"SELECT {fields} FROM {shared.qualified(bronze_db, source)} WHERE {where}",
                 tuple(group[key] for key in keys),
             )
+            rows = cursor.fetchall()
+            if Path(filename).stem == "pipe_spool_tracking_lines":
+                candidates = []
+                for raw in rows:
+                    row_hash = shared.canonical_hash(raw, source_columns)
+                    rank = (raw.get("_ingested_at"), str(raw.get("_load_id") or ""), row_hash)
+                    candidates.append((rank, row_hash))
+                if candidates:
+                    rank, row_hash = max(candidates, key=lambda item: item[0])
+                    latest_survivors[tuple(group[key] for key in keys)] = (rank[0], rank[1], row_hash)
+                continue
             hashes = set()
-            for raw in cursor.fetchall():
-                values, _ = _normalize(raw, filename, columns, keys, transform)
+            for raw in rows:
+                values, _ = _normalize(raw, filename, columns, keys, transform, references)
                 if values is not None:
                     hashes.add(shared.canonical_hash(values, columns))
             if len(hashes) > 1:
                 conflicting.add(tuple(group[key] for key in keys))
-        return duplicate_count, conflicting
+        return duplicate_count, conflicting, latest_survivors
 
 
 def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, silver_db,
@@ -177,11 +277,11 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
     state_source = f"{transform.TARGET_PREFIX}:{source}"
     keys = _key(filename, columns, transform)
     # Validate the deployed Bronze schema before creating or changing the Silver target.
-    derived = getattr(transform, "DERIVED_COLUMNS", {}).get(filename, set())
-    source_only = getattr(transform, "SOURCE_ONLY_COLUMNS", {}).get(filename, set())
-    expected = {col["column_name"] for col in columns if col["column_name"] not in derived} | {
+    derived = set(getattr(transform, "DERIVED_COLUMNS", {}).get(filename, ()))
+    source_columns = [column for column in columns if column["column_name"] not in derived]
+    expected = {col["column_name"] for col in source_columns} | {
         "_source_file_name", "_source_system", "_division_name", "_load_id", "_ingested_at"
-    } | set(source_only)
+    }
     with connection.cursor() as cursor:
         cursor.execute("SELECT COLUMN_NAME FROM information_schema.columns WHERE table_schema=%s AND table_name=%s", (bronze_db, source))
         actual = {row["COLUMN_NAME"] for row in cursor.fetchall()}
@@ -189,8 +289,11 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
         raise ValueError(f"Bronze source table not found: {bronze_db}.{source}")
     if expected - actual:
         raise ValueError(f"Bronze schema drift in {source}; missing columns: {sorted(expected-actual)}")
-    duplicate_keys, conflicting = _preflight(connection, bronze_db, source, columns, keys, filename, transform)
+    references = _load_references(connection, filename, transform, bronze_db, silver_db)
+    duplicate_keys, conflicting, latest_survivors = _preflight(
+        connection, bronze_db, source, columns, keys, filename, transform, references)
     if not dry_run:
+        _sync_configured_target_types(connection, silver_db, target, columns, keys)
         shared.verify_target_table(connection, silver_db, target, columns, keys)
     with connection.cursor() as cursor:
         cursor.execute(f"SELECT COUNT(*) AS n FROM {shared.qualified(bronze_db, source)}")
@@ -200,7 +303,8 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
             cursor.execute(f"SELECT * FROM {shared.qualified(control_db, 'etl_silver_load_state')} WHERE source_table=%s", (state_source,))
             state = cursor.fetchone()
     offset = 0
-    if state and state["load_status"] in {"FAILED", "RUNNING"}:
+    latest_spool_mode = Path(filename).stem == "pipe_spool_tracking_lines"
+    if state and state["load_status"] in {"FAILED", "RUNNING"} and not latest_spool_mode:
         if int(state["snapshot_row_count"]) != total_rows:
             raise ValueError(f"Cannot resume {source}: Bronze row count changed; run without --resume")
         if state["transformation_version"] == transform.TRANSFORMATION_VERSION:
@@ -209,14 +313,12 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
               "source_duplicate_rows": 0, "rows_rejected": 0, "rows_warned": 0,
               "duplicate_keys": duplicate_keys}
     field_names = [col["column_name"] for col in columns]
-    source_field_names = list(dict.fromkeys(
-        [name for name in field_names if name not in derived] + list(source_only)
-    ))
-    selected = source_field_names + ["_source_file_name", "_source_system", "_division_name", "_load_id", "_ingested_at"]
+    selected = [col["column_name"] for col in source_columns] + ["_source_file_name", "_source_system", "_division_name", "_load_id", "_ingested_at"]
     order = list(dict.fromkeys(["_ingested_at", "_load_id", *keys]))
     order_sql = ",".join(shared.quote_identifier(name) for name in order)
     seen = set()
-    if offset:
+    latest_seen = set()
+    if offset and not latest_spool_mode:
         with connection.cursor() as cursor:
             cursor.execute(
                 f"SELECT DISTINCT {','.join(shared.quote_identifier(key) for key in keys)} FROM "
@@ -241,15 +343,29 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
         for raw in rows:
             counts["rows_scanned"] += 1
             key = tuple(raw.get(name) for name in keys)
+            if latest_spool_mode and key in latest_survivors:
+                token = (raw.get("_ingested_at"), str(raw.get("_load_id") or ""),
+                         shared.canonical_hash(raw, source_columns))
+                if token != latest_survivors[key] or key in latest_seen:
+                    rejected.append((raw, "DUPLICATE_SUPERSEDED", "INFO", "older duplicate spool row; latest ingested row retained"))
+                    counts["source_duplicate_rows"] += 1
+                    continue
+                latest_seen.add(key)
+            elif latest_spool_mode and key in latest_seen:
+                rejected.append((raw, "DUPLICATE_SUPERSEDED", "INFO", "older duplicate spool row; latest ingested row retained"))
+                counts["source_duplicate_rows"] += 1
+                continue
+            elif latest_spool_mode:
+                latest_seen.add(key)
             if key in conflicting:
                 rejected.append((raw, "DUPLICATE_CONFLICT", "ERROR", "same business key has different normalized values"))
                 counts["source_duplicate_rows"] += 1
                 counts["rows_rejected"] += 1
                 continue
-            values, findings = _normalize(raw, filename, columns, keys, transform)
+            values, findings = _normalize(raw, filename, columns, keys, transform, references)
             for rule_id, severity, reason in findings:
-                (rejected if severity == "ERROR" else warned).append((raw, rule_id, severity, reason))
-                if severity != "ERROR":
+                (rejected if severity in {"ERROR", "CRITICAL"} else warned).append((raw, rule_id, severity, reason))
+                if severity not in {"ERROR", "CRITICAL"}:
                     counts["rows_warned"] += 1
             if values is None:
                 counts["rows_rejected"] += 1
@@ -263,7 +379,7 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
                         shared.write_reject(cursor, control_db, batch_id, source, target, raw, keys, rule_id, severity, reason)
                     for raw, values, row_hash in accepted:
                         key = tuple(values[k] for k in keys)
-                        if key in seen:
+                        if not latest_spool_mode and key in seen:
                             counts["source_duplicate_rows"] += 1
                             counts["rows_rejected"] += 1
                             shared.write_reject(cursor, control_db, batch_id, source, target, raw, keys,
@@ -273,21 +389,27 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
                         key_where = " AND ".join(f"{shared.quote_identifier(k)}=%s" for k in keys)
                         cursor.execute(f"SELECT row_hash FROM {shared.qualified(silver_db, target)} WHERE {key_where}", key)
                         existing = cursor.fetchone()
+                        if existing and existing["row_hash"] == row_hash:
+                            counts["rows_unchanged"] += 1
+                            continue
                         now = shared.utcnow()
                         insert_columns = field_names + ["ingested_at", "updated_at", "source_table", "row_hash"]
                         insert_values = [values.get(name) for name in field_names] + [now, now, source, row_hash]
-                        updates = [f"{shared.quote_identifier(name)}=VALUES({shared.quote_identifier(name)})" for name in field_names if name not in keys]
-                        updates += ["`updated_at`=IF(`row_hash`<>VALUES(`row_hash`),VALUES(`updated_at`),`updated_at`)",
-                                    "`row_hash`=VALUES(`row_hash`)", "`source_table`=VALUES(`source_table`)"]
-                        sql = (f"INSERT INTO {shared.qualified(silver_db, target)} "
-                               f"({','.join(shared.quote_identifier(name) for name in insert_columns)}) "
-                               f"VALUES ({','.join(['%s']*len(insert_columns))}) ON DUPLICATE KEY UPDATE {','.join(updates)}")
-                        cursor.execute(sql, insert_values)
                         if not existing:
+                            sql = (f"INSERT INTO {shared.qualified(silver_db, target)} "
+                                   f"({','.join(shared.quote_identifier(name) for name in insert_columns)}) "
+                                   f"VALUES ({','.join(['%s']*len(insert_columns))})")
+                            cursor.execute(sql, insert_values)
                             counts["rows_inserted"] += 1
-                        elif existing["row_hash"] == row_hash:
-                            counts["rows_unchanged"] += 1
                         else:
+                            changed_columns = [name for name in field_names if name not in keys]
+                            assignments = [f"{shared.quote_identifier(name)}=%s" for name in changed_columns]
+                            assignments += ["`updated_at`=%s", "`row_hash`=%s", "`source_table`=%s"]
+                            update_values = [values.get(name) for name in changed_columns]
+                            update_values += [now, row_hash, source, *key]
+                            cursor.execute(
+                                f"UPDATE {shared.qualified(silver_db, target)} SET {','.join(assignments)} "
+                                f"WHERE {key_where}", update_values)
                             counts["rows_updated"] += 1
                     next_offset = offset + len(rows)
                     _save_state(cursor, control_db, state_source, target, batch_id, next_offset, total_rows,
@@ -309,7 +431,7 @@ def _load_entity(connection, batch_id, filename, columns, transform, bronze_db, 
         else:
             for raw, values, _ in accepted:
                 key = tuple(values[k] for k in keys)
-                if key in seen:
+                if not latest_spool_mode and key in seen:
                     counts["source_duplicate_rows"] += 1
                     counts["rows_rejected"] += 1
                 else:
